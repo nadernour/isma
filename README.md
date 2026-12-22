@@ -37,7 +37,9 @@ The app never cuts or times any sound itself. Every phrase is a small Opus file 
 
 ## The recitation
 
-The sound is not in this repository. `tools/prepare_recitation.py` makes it: it fetches the recording from [mp3quran.net](https://mp3quran.net), finds the sheikh's stops, and writes a ZIP file for each surah.
+The sound is in the [releases](https://github.com/nadernour/talqeen/releases) of this repository, with one ZIP file for each surah. `gradle.properties` names the release that the app downloads from.
+
+`tools/prepare_recitation.py` makes these files: it fetches the recording from [mp3quran.net](https://mp3quran.net), finds the sheikh's stops, and cuts it there.
 
 ```sh
 pip install numpy                                       # it also needs ffmpeg
@@ -45,9 +47,13 @@ python tools/prepare_recitation.py build/surahs         # all 114 surahs
 cp build/surahs/download_bytes.xml app/src/main/res/values/
 ```
 
-Put the ZIP files on a web server and set its address in `gradle.properties` as `talqeen.recitationUrl`. The server should support range requests, so that an interrupted download can continue.
+Publish new files as a new release and set it in `gradle.properties`. Installed apps keep downloading from the release they were built with, so never change or delete an old one, and keep this repository public.
 
-To try the app without a server on the internet, start one on your computer. Only the debug version accepts it, because it isn't encrypted.
+```sh
+gh release create sound-v2 build/surahs/*.zip --title "Sound files, version 2" --latest=false
+```
+
+To try new files before that, start a server on your computer. Only the debug version accepts it, because it isn't encrypted.
 
 ```sh
 python -m http.server 8000 --directory build/surahs
