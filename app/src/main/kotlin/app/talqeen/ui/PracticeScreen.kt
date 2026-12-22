@@ -149,14 +149,16 @@ private fun PracticeChoices(
 ) {
     var isChoosingVerses by rememberSaveable { mutableStateOf(false) }
     var isChangingLongPhrases by rememberSaveable { mutableStateOf(false) }
+    val verses = uiState.verses
     val rounds = uiState.longPhrases.rounds
 
     Column(verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)) {
         Choice(
             label = stringResource(R.string.practised_verses),
-            value = when (uiState.verses) {
-                1..surah.verseCount -> stringResource(R.string.whole_surah)
-                else -> stringResource(R.string.range, uiState.verses.first, uiState.verses.last)
+            value = when {
+                verses == 1..surah.verseCount -> stringResource(R.string.whole_surah)
+                verses.first == verses.last -> stringResource(R.string.number, verses.first)
+                else -> stringResource(R.string.range, verses.first, verses.last)
             },
             shapes = ListItemDefaults.segmentedShapes(index = 0, count = 2),
             onClick = { isChoosingVerses = true },
@@ -172,7 +174,7 @@ private fun PracticeChoices(
     if (isChoosingVerses) {
         VersesSheet(
             verseCount = surah.verseCount,
-            selected = uiState.verses,
+            selected = verses,
             onSelect = onVersesChange,
             onDismiss = { isChoosingVerses = false },
         )
