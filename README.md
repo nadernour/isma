@@ -56,12 +56,12 @@ python -m http.server 8000 --directory build/surahs
 An emulator reaches your computer at the address `10.0.2.2`:
 
 ```sh
-./gradlew installDebug -Ptalqeen.recitationUrl=http://10.0.2.2:8000/
+./gradlew installDebug "-Ptalqeen.recitationUrl=http://10.0.2.2:8000/"
 ```
 
 A phone reaches it through a USB cable. `adb` is in the `platform-tools` folder of the Android SDK.
 
 ```sh
 adb reverse tcp:8000 tcp:8000
-./gradlew installDebug -Ptalqeen.recitationUrl=http://localhost:8000/
+./gradlew installDebug "-Ptalqeen.recitationUrl=http://localhost:8000/"
 ```
