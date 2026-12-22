@@ -1,0 +1,18 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+
+# This computer only
+.idea/
+*.iml
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+
+# Test recordings: the audio is not ours to share
+/*.mp3
+
+__pycache__/

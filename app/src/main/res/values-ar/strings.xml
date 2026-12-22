@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تلقين</string>
+    <string name="reciter">محمد صديق المنشاوي</string>
+
+    <!-- The list of surahs -->
+    <string name="surahs">السور</string>
+    <plurals name="verse_count">
+        <item quantity="zero">%1$d آية</item>
+        <item quantity="one">آية واحدة</item>
+        <item quantity="two">آيتان</item>
+        <item quantity="few">%1$d آيات</item>
+        <item quantity="many">%1$d آية</item>
+        <item quantity="other">%1$d آية</item>
+    </plurals>
+    <string name="download">تنزيل</string>
+    <string name="cancel_download">إلغاء التنزيل</string>
+    <string name="waiting_for_internet">في انتظار الاتصال بالإنترنت</string>
+    <string name="download_failed">تعذّر التنزيل. اضغط للمحاولة مرة أخرى.</string>
+    <string name="storage_full">لا توجد مساحة كافية. اضغط للمحاولة مرة أخرى.</string>
+    <string name="downloaded">تم التنزيل</string>
+    <string name="choose_surah">اختر سورة للتدرّب عليها</string>
+
+    <!-- Practising -->
+    <string name="back">رجوع</string>
+    <string name="listen">استمع</string>
+    <string name="your_turn">دورك</string>
+    <string name="round">المرة %1$d من %2$d</string>
+    <string name="basmala">البسملة</string>
+    <string name="verse">الآية %1$d</string>
+    <string name="verses">الآيات %1$d–%2$d</string>
+    <string name="phrase">المقطع %1$d من %2$d</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="repeat_phrase">إعادة المقطع</string>
+    <string name="next_phrase">المقطع التالي</string>
+    <string name="surah_and_verse">%1$s %2$d</string>
+
+    <!-- Choosing what to practise -->
+    <string name="range">%1$d–%2$d</string>
+    <string name="practised_verses">الآيات</string>
+    <string name="whole_surah">السورة كاملة</string>
+    <string name="tap_first_verse">اضغط على أول آية</string>
+    <string name="tap_last_verse">اضغط على آخر آية</string>
+    <string name="long_phrases">المقاطع الطويلة</string>
+    <string name="longer_than">أطول من</string>
+    <string name="practise_each">تكرار كل مقطع</string>
+    <plurals name="seconds">
+        <item quantity="zero">%1$d ثانية</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%1$d ثوانٍ</item>
+        <item quantity="many">%1$d ثانية</item>
+        <item quantity="other">%1$d ثانية</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="zero">%1$d مرة</item>
+        <item quantity="one">مرة واحدة</item>
+        <item quantity="two">مرتان</item>
+        <item quantity="few">%1$d مرات</item>
+        <item quantity="many">%1$d مرة</item>
+        <item quantity="other">%1$d مرة</item>
+    </plurals>
+    <string name="less">%1$s: أقل</string>
+    <string name="more">%1$s: أكثر</string>
+</resources>
