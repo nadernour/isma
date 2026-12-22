@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Talqeen</string>
+    <string name="reciter">Muhammad Siddiq al-Minshawi</string>
+    <string name="number" translatable="false">%1$d</string>
+
+    <!-- The list of surahs -->
+    <string name="surahs">Surahs</string>
+    <plurals name="verse_count">
+        <item quantity="one">%1$d verse</item>
+        <item quantity="other">%1$d verses</item>
+    </plurals>
+    <string name="download">Download</string>
+    <string name="cancel_download">Cancel the download</string>
+    <string name="waiting_for_internet">Waiting for the internet</string>
+    <string name="download_failed">Download failed. Tap to try again.</string>
+    <string name="storage_full">Not enough space. Tap to try again.</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="choose_surah">Choose a surah to practise</string>
+
+    <!-- Practising -->
+    <string name="back">Back</string>
+    <string name="listen">Listen</string>
+    <string name="your_turn">Your turn</string>
+    <string name="round">Round %1$d of %2$d</string>
+    <string name="basmala">Basmala</string>
+    <string name="verse">Verse %1$d</string>
+    <string name="verses">Verses %1$d–%2$d</string>
+    <string name="phrase">Phrase %1$d of %2$d</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="repeat_phrase">Repeat the phrase</string>
+    <string name="next_phrase">Next phrase</string>
+    <string name="surah_and_verse">%1$s %2$d</string>
+
+    <!-- Choosing what to practise -->
+    <string name="range">%1$d–%2$d</string>
+    <string name="practised_verses">Verses</string>
+    <string name="whole_surah">Whole surah</string>
+    <string name="tap_first_verse">Tap the first verse</string>
+    <string name="tap_last_verse">Tap the last verse</string>
+    <string name="long_phrases">Long phrases</string>
+    <string name="longer_than">Longer than</string>
+    <string name="practise_each">Practise each</string>
+    <plurals name="seconds">
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+    <plurals name="times">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d times</item>
+    </plurals>
+    <string name="less">%1$s: less</string>
+    <string name="more">%1$s: more</string>
+</resources>
