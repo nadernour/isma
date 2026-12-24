@@ -20,12 +20,15 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.runningReduce
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 /** @property player null until the surah is loaded. */
 data class PracticeUiState(
     val verses: IntRange,
+    val isListening: Boolean,
     val longPhrases: LongPhrases,
     val player: PlayerState?,
 )
@@ -43,18 +46,17 @@ class PracticeViewModel(
         practiceRepository.reciter,
         ::Pair,
     ).flatMapLatest { (surah, reciter) ->
+        val surahState = playerState.map { state ->
+            state?.takeIf { it.phrase.reciter == reciter.id && it.phrase.surah == surah.number }
+        }
         combine(
             practiceRepository.practice(reciter.id, surah),
+            practiceRepository.isListening,
             practiceRepository.longPhrases,
-            playerState,
-        ) { practice, longPhrases, playerState ->
-            PracticeUiState(
-                practice.verses,
-                longPhrases,
-                playerState?.takeIf {
-                    it.phrase.reciter == reciter.id && it.phrase.surah == surah.number
-                },
-            )
+            // Keeps the end of a surah on the screen until the screen follows to the next one
+            surahState.runningReduce { last, state -> state ?: last },
+        ) { practice, isListening, longPhrases, player ->
+            PracticeUiState(practice.verses, isListening, longPhrases, player)
         }
     }.stateWhileUsed()
 
@@ -73,6 +75,15 @@ class PracticeViewModel(
         }
     }
 
+    /** The current phrase starts again in the other mode. */
+    fun setListening(isListening: Boolean) {
+        val surah = openSurah.value ?: return
+        viewModelScope.launch {
+            practiceRepository.setListening(isListening)
+            player.reload(surah.number, keepPlaying = true)
+        }
+    }
+
     fun setLongPhrases(longPhrases: LongPhrases) {
         viewModelScope.launch { practiceRepository.setLongPhrases(longPhrases) }
     }
@@ -81,8 +92,8 @@ class PracticeViewModel(
         viewModelScope.launch { player.playOrPause() }
     }
 
-    fun repeatPhrase() {
-        viewModelScope.launch { player.repeatPhrase() }
+    fun previousPhrase() {
+        viewModelScope.launch { player.previousPhrase() }
     }
 
     fun nextPhrase() {

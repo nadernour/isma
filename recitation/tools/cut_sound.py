@@ -20,13 +20,16 @@ from pathlib import Path
 
 import numpy as np
 
-from recitation import FFMPEG, SAMPLES_PER_MS, SURAHS, Phrase, Reciter, decode, describe
+from recitation import FFMPEG, SURAHS, Phrase, Reciter, decode, describe
 
 # A clip starts a little before his voice, and his voice has a little time to fade away.
 LEAD_MS = 150
 TAIL_MS = 350
 
-OPUS_OPTIONS = ["-application", "voip", "-frame_duration", "60", "-page_duration", "10000000"]
+SOUND_SAMPLES_PER_MS = 48  # what the listener gets; fewer make his voice dull
+
+# The mode for speech ("voip") would be smaller, but it adds a noise that is easy to hear
+OPUS_OPTIONS = ["-application", "audio", "-page_duration", "10000000"]
 
 
 def main() -> None:
@@ -40,7 +43,7 @@ def main() -> None:
         phrases = reciter.read_stops(surah)
         archive = reciter.archive(surah)
         archive.parent.mkdir(parents=True, exist_ok=True)
-        write_archive(archive, phrases, decode(reciter.audio(surah)), reciter.settings["opus_kbps"])
+        write_archive(archive, phrases, decode(reciter.audio(surah), SOUND_SAMPLES_PER_MS), reciter.settings["opus_kbps"])
         print(f"Surah {surah}: {len(phrases)} phrases, {archive.stat().st_size / 1e6:.1f} MB", flush=True)
 
     archives = [reciter.archive(surah) for surah in SURAHS]
@@ -50,7 +53,7 @@ def main() -> None:
 
 
 def write_archive(archive: Path, phrases: list[Phrase], samples: np.ndarray, kbps: int) -> None:
-    padded = np.pad(samples, (LEAD_MS * SAMPLES_PER_MS, TAIL_MS * SAMPLES_PER_MS))
+    padded = np.pad(samples, (LEAD_MS * SOUND_SAMPLES_PER_MS, TAIL_MS * SOUND_SAMPLES_PER_MS))
     with ThreadPoolExecutor(os.cpu_count()) as pool:
         clips = list(pool.map(lambda phrase: encode(practice_clip(padded, phrase), kbps), phrases))
     partial = archive.with_suffix(".part")
@@ -64,17 +67,17 @@ def write_archive(archive: Path, phrases: list[Phrase], samples: np.ndarray, kbp
 def practice_clip(padded: np.ndarray, phrase: Phrase) -> np.ndarray:
     """Return his voice, with a soft start and end, and silence until the clip is twice as long."""
     voice_end_ms = phrase.end_ms + LEAD_MS + TAIL_MS
-    voice = padded[phrase.start_ms * SAMPLES_PER_MS : voice_end_ms * SAMPLES_PER_MS].astype(np.float64)
-    fade_in, fade_out = LEAD_MS * SAMPLES_PER_MS // 2, TAIL_MS * SAMPLES_PER_MS // 2
+    voice = padded[phrase.start_ms * SOUND_SAMPLES_PER_MS : voice_end_ms * SOUND_SAMPLES_PER_MS].astype(np.float64)
+    fade_in, fade_out = LEAD_MS * SOUND_SAMPLES_PER_MS // 2, TAIL_MS * SOUND_SAMPLES_PER_MS // 2
     voice[:fade_in] *= np.linspace(0, 1, fade_in)
     voice[-fade_out:] *= np.linspace(1, 0, fade_out)
-    clip = np.zeros(2 * (phrase.end_ms - phrase.start_ms) * SAMPLES_PER_MS, dtype=np.int16)
+    clip = np.zeros(2 * (phrase.end_ms - phrase.start_ms) * SOUND_SAMPLES_PER_MS, dtype=np.int16)
     clip[: len(voice)] = voice
     return clip
 
 
 def encode(clip: np.ndarray, kbps: int) -> bytes:
-    command = [FFMPEG, "-v", "error", "-f", "s16le", "-ar", str(SAMPLES_PER_MS * 1000), "-ac", "1", "-i", "-"]
+    command = [FFMPEG, "-v", "error", "-f", "s16le", "-ar", str(SOUND_SAMPLES_PER_MS * 1000), "-ac", "1", "-i", "-"]
     # Without "bitexact" every run would put other random numbers into the files
     command += ["-c:a", "libopus", "-b:a", f"{kbps}k", *OPUS_OPTIONS, "-fflags", "+bitexact", "-f", "ogg", "-"]
     return subprocess.run(command, input=clip.tobytes(), capture_output=True, check=True).stdout

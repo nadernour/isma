@@ -38,7 +38,9 @@ class PlaybackService : MediaLibraryService() {
     private lateinit var session: MediaLibrarySession
 
     private val currentPhrase: Phrase?
-        get() = session.player.currentMediaItem?.mediaId?.let(container.recitationFiles::phrase)
+        get() = session.player.currentMediaItem?.phrase
+
+    private val MediaItem.phrase: Phrase? get() = container.recitationFiles.phrase(mediaId)
 
     override fun onCreate() {
         super.onCreate()
@@ -49,6 +51,7 @@ class PlaybackService : MediaLibraryService() {
         val repeater = LongPhraseRepeater(player, ::currentPhrase)
         player.addListener(repeater)
         player.addListener(PlaceKeeper())
+        player.addListener(NextSurahLoader())
         scope.launch {
             container.practiceRepository.longPhrases.collect { repeater.longPhrases = it }
         }
@@ -74,17 +77,57 @@ class PlaybackService : MediaLibraryService() {
         PendingIntent.FLAG_IMMUTABLE,
     )
 
+    /** The surah of the current phrase may come after the surah that was played before it. */
+    private val startOfSurah: Int
+        get() {
+            val player = session.player
+            val surah = currentPhrase?.surah
+            // Without any phrases, the player also ends and returns to the start
+            return (0..<player.mediaItemCount)
+                .firstOrNull { player.getMediaItemAt(it).phrase?.surah == surah } ?: 0
+        }
+
     /** Remembers the phrase the user reached, and returns to the first one at the end. */
     private inner class PlaceKeeper : Player.Listener {
+        private var lastPhrase: Phrase? = null
+
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             val phrase = currentPhrase ?: return
-            scope.launch { container.practiceRepository.setReachedPhrase(phrase) }
+            val finished = lastPhrase?.takeIf {
+                it.surah != phrase.surah && reason != Player.MEDIA_ITEM_TRANSITION_REASON_PLAYLIST_CHANGED
+            }
+            lastPhrase = phrase
+            scope.launch {
+                val practice = container.practiceRepository
+                finished?.let { practice.startAgain(it.reciter, it.surah) }
+                practice.setReachedPhrase(phrase)
+            }
         }
 
         override fun onPlaybackStateChanged(playbackState: Int) {
             if (playbackState != Player.STATE_ENDED) return
             session.player.pause()
-            session.player.seekToDefaultPosition(/* mediaItemIndex = */ 0)
+            session.player.seekToDefaultPosition(startOfSurah)
+        }
+    }
+
+    /**
+     * Adds the next surah while the last phrase of a surah plays, so that it follows without a
+     * gap. Only the surah before it stays, because a long playlist would slow down a weak phone.
+     */
+    private inner class NextSurahLoader : Player.Listener {
+        override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
+            val player = session.player
+            val phrase = currentPhrase
+            if (phrase == null || player.hasNextMediaItem()) return
+            scope.launch {
+                val nextSurah = library.phrasesOfNextSurah(phrase)
+                // The user may have done something else in the meantime
+                val isStillLast = currentPhrase == phrase && !player.hasNextMediaItem()
+                if (nextSurah.isEmpty() || !isStillLast) return@launch
+                player.addMediaItems(nextSurah)
+                player.removeMediaItems(/* fromIndex = */ 0, startOfSurah)
+            }
         }
     }
 

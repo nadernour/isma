@@ -10,14 +10,20 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.ButtonGroupDefaults
 import androidx.compose.material3.CircularWavyProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.ToggleButton
+import androidx.compose.material3.ToggleButtonDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
@@ -31,8 +37,12 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import app.talqeen.R
@@ -42,13 +52,18 @@ import app.talqeen.playback.PlayerState
 
 private val RingThickness = 10.dp
 private val RingWavelength = 56.dp
+private val MaxSwitchWidth = 280.dp
 
 /** A ring that fills during a turn: as a wave while he recites, and as a calm line for the user. */
 @Composable
 fun TurnRing(player: PlayerState, rounds: Int, modifier: Modifier = Modifier) {
     val colors = MaterialTheme.colorScheme
     val color = if (player.isUsersTurn) colors.tertiary else colors.primary
-    val turn = if (player.isUsersTurn) R.string.your_turn else R.string.listen
+    val text = when {
+        player.isListening -> versesName(player.phrase.verses)
+        player.isUsersTurn -> stringResource(R.string.your_turn)
+        else -> stringResource(R.string.listen)
+    }
     Box(modifier, contentAlignment = Alignment.Center) {
         // A new turn starts with an empty ring instead of winding the old one back
         key(player.phrase, player.round, player.isUsersTurn) { Ring(player, color) }
@@ -57,11 +72,12 @@ fun TurnRing(player: PlayerState, rounds: Int, modifier: Modifier = Modifier) {
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Text(
-                text = stringResource(turn),
+                text = text,
                 color = color,
+                textAlign = TextAlign.Center,
                 style = MaterialTheme.typography.headlineLarge,
             )
-            if (rounds > 1) RoundDots(player.round, rounds, color)
+            if (rounds > 1 && !player.isListening) RoundDots(player.round, rounds, color)
         }
     }
 }
@@ -103,6 +119,40 @@ private fun RoundDots(round: Int, rounds: Int, color: Color) {
     }
 }
 
+/** Switches between practising and only listening. */
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
+@Composable
+fun ModeSwitch(
+    isListening: Boolean,
+    onChange: (isListening: Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val modes = listOf(false to R.string.practise, true to R.string.listen)
+    Row(
+        modifier = modifier.widthIn(max = MaxSwitchWidth).selectableGroup(),
+        horizontalArrangement = Arrangement.spacedBy(ButtonGroupDefaults.ConnectedSpaceBetween),
+    ) {
+        modes.forEach { (isListeningMode, name) ->
+            ToggleButton(
+                checked = isListening == isListeningMode,
+                onCheckedChange = { if (it) onChange(isListeningMode) },
+                modifier = Modifier.weight(1f).semantics { role = Role.RadioButton },
+                colors = ToggleButtonDefaults.colors(
+                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                ),
+                shapes = if (isListeningMode) {
+                    ButtonGroupDefaults.connectedTrailingButtonShapes()
+                } else {
+                    ButtonGroupDefaults.connectedLeadingButtonShapes()
+                },
+            ) {
+                Text(stringResource(name))
+            }
+        }
+    }
+}
+
 @Composable
 fun PhraseName(phrase: Phrase, modifier: Modifier = Modifier) {
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
@@ -123,7 +173,7 @@ fun PhraseName(phrase: Phrase, modifier: Modifier = Modifier) {
 fun PlayerControls(
     player: PlayerState,
     onPlayOrPause: () -> Unit,
-    onRepeatPhrase: () -> Unit,
+    onPreviousPhrase: () -> Unit,
     onNextPhrase: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -138,11 +188,14 @@ fun PlayerControls(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             FilledTonalIconButton(
-                onClick = onRepeatPhrase,
+                onClick = onPreviousPhrase,
                 shapes = IconButtonDefaults.shapes(),
                 modifier = Modifier.size(IconButtonDefaults.mediumContainerSize()),
             ) {
-                Icon(painterResource(R.drawable.ic_replay), stringResource(R.string.repeat_phrase))
+                Icon(
+                    painter = painterResource(R.drawable.ic_previous),
+                    contentDescription = stringResource(R.string.previous_phrase),
+                )
             }
             FilledIconButton(
                 onClick = onPlayOrPause,

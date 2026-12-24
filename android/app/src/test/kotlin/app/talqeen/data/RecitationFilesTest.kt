@@ -40,6 +40,20 @@ class RecitationFilesTest {
     }
 
     @Test
+    fun deletedSurahLeavesNothingBehind() {
+        writeArchive(files.archive(minshawi, 1), "phrases.txt" to "1 1 1 1 600\n", "0.opus" to "sound")
+        files.unpack(minshawi, 1)
+        val (deleted) = files.phrases(minshawi, 1)
+
+        files.delete(minshawi, 1)
+
+        assertNull(files.phrase(deleted.id))
+
+        assertEquals(emptySet(), files.downloadedSurahs(minshawi))
+        assertEquals(emptyList(), folder.root.resolve(minshawi).list().orEmpty().toList())
+    }
+
+    @Test
     fun recitersAreKeptApart() {
         for ((reciter, sound) in listOf(minshawi to "his voice", "husary" to "another voice")) {
             writeArchive(

@@ -8,8 +8,8 @@ from pathlib import Path
 
 import numpy as np
 
-from cut_sound import write_archive
-from recitation import SAMPLES_PER_MS, Phrase
+from cut_sound import SOUND_SAMPLES_PER_MS, write_archive
+from recitation import Phrase
 
 PAUSE_MS = 1_000
 VERSES_AND_LENGTHS_MS = [(0, 600), (1, 600), (2, 600), (2, 1_200), (3, 600)]  # verse 0 is the basmala
@@ -24,15 +24,15 @@ def main() -> None:
     start_ms = 0
     for index, (verse, length_ms) in enumerate(VERSES_AND_LENGTHS_MS):
         phrases.append(Phrase(verse, verse, start_ms, start_ms + length_ms))
-        sound += [tone(300 + 100 * index, length_ms), np.zeros(PAUSE_MS * SAMPLES_PER_MS)]
+        sound += [tone(300 + 100 * index, length_ms), np.zeros(PAUSE_MS * SOUND_SAMPLES_PER_MS)]
         start_ms += length_ms + PAUSE_MS
 
     args.archive.parent.mkdir(parents=True, exist_ok=True)
-    write_archive(args.archive, phrases, np.concatenate(sound).astype(np.int16), kbps=16)
+    write_archive(args.archive, phrases, np.concatenate(sound).astype(np.int16), kbps=32)
 
 
 def tone(hz: int, length_ms: int) -> np.ndarray:
-    seconds = np.arange(length_ms * SAMPLES_PER_MS) / (SAMPLES_PER_MS * 1000)
+    seconds = np.arange(length_ms * SOUND_SAMPLES_PER_MS) / (SOUND_SAMPLES_PER_MS * 1000)
     return 8_000 * np.sin(2 * np.pi * hz * seconds)
 
 

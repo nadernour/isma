@@ -40,11 +40,15 @@ interface PracticePlayer {
     suspend fun open(reciter: String, surah: Int)
 
     /** Loads the practice of a surah again, after the user has chosen something else. */
-    suspend fun reload(surah: Int)
+    suspend fun reload(surah: Int, keepPlaying: Boolean = false)
+
+    /** Stops playing a surah before it is deleted. */
+    suspend fun unload(reciter: String, surah: Int)
 
     suspend fun playOrPause()
 
-    suspend fun repeatPhrase()
+    /** Starts the phrase again, or goes to the one before it when it has just started. */
+    suspend fun previousPhrase()
 
     suspend fun nextPhrase()
 }
@@ -71,17 +75,31 @@ class MediaControllerPracticePlayer(
 
     override suspend fun open(reciter: String, surah: Int) = withController {
         val isLoaded = currentPhrase?.let { it.reciter == reciter && it.surah == surah } ?: false
-        if (!isLoaded) load(surah)
+        if (!isLoaded) {
+            pause()
+            load(surah)
+        }
     }
 
-    override suspend fun reload(surah: Int) = withController { load(surah) }
+    override suspend fun reload(surah: Int, keepPlaying: Boolean) = withController {
+        if (!keepPlaying) pause()
+        load(surah)
+    }
+
+    override suspend fun unload(reciter: String, surah: Int) = withController {
+        fun isIn(item: MediaItem) = item.mediaId.startsWith("$reciter/$surah/")
+        val items = (0..<mediaItemCount).filter { isIn(getMediaItemAt(it)) }
+        if (currentMediaItem?.let(::isIn) == true) {
+            pause()
+            clearMediaItems()
+        } else if (items.isNotEmpty()) { // It was going to be the next surah
+            removeMediaItems(items.first(), items.last() + 1)
+        }
+    }
 
     override suspend fun playOrPause() = withController { Util.handlePlayPauseButtonAction(this) }
 
-    override suspend fun repeatPhrase() = withController {
-        seekToDefaultPosition()
-        Util.handlePlayButtonAction(this)
-    }
+    override suspend fun previousPhrase() = withController { seekToPrevious() }
 
     override suspend fun nextPhrase() = withController { seekToNextMediaItem() }
 
@@ -90,7 +108,6 @@ class MediaControllerPracticePlayer(
 
     /** The service replaces the surah by the phrases to practise. */
     private fun MediaController.load(surah: Int) {
-        pause()
         setMediaItem(MediaItem.Builder().setMediaId(surah.toString()).build())
     }
 
@@ -114,6 +131,7 @@ class MediaControllerPracticePlayer(
             positionMs = currentPosition,
             isPlaying = !Util.shouldShowPlayButton(this),
             hasNextPhrase = hasNextMediaItem(),
+            isListening = currentMediaItem?.isForListening == true,
         )
     }
 }

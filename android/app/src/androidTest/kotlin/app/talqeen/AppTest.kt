@@ -1,14 +1,22 @@
 package app.talqeen
 
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.waitUntilDoesNotExist
 import androidx.test.core.app.ActivityScenario
+import app.talqeen.data.surahName
 import kotlin.test.Test
+import kotlin.test.assertFalse
+import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 
+@OptIn(ExperimentalTestApi::class)
 class AppTest {
     @get:Rule(order = 0)
     val freshApp = FreshAppRule()
@@ -34,6 +42,40 @@ class AppTest {
     }
 
     @Test
+    fun downloadIsRemovedWhileItPlays() = with(steps) {
+        openTestSurah()
+        press(R.string.play)
+        waitFor(hasContentDescription(text(R.string.pause)))
+        val back = compose.onAllNodesWithContentDescription(text(R.string.back))
+        if (back.fetchSemanticsNodes().isNotEmpty()) {
+            back[0].performClick()
+            // Until then the practice still covers the list
+            compose.waitUntilDoesNotExist(hasContentDescription(text(R.string.back)), 20_000)
+        }
+        waitFor(downloadedSurah)
+
+        scrollPastTestSurah()
+        press(R.string.remove_download)
+        waitForText(R.string.keep)
+        compose.onNodeWithText(text(R.string.keep)).performClick()
+        compose.waitForIdle()
+        waitFor(downloadedSurah)
+
+        press(R.string.remove_download)
+        compose.onNodeWithText(text(R.string.remove)).performClick()
+        compose.waitUntilDoesNotExist(downloadedSurah, 20_000)
+        assertFalse(testApp.noBackupFilesDir.resolve("recitation/${testReciter.id}/$TEST_SURAH").exists())
+        // On a tablet the practice of the surah closes too
+        compose.waitUntilDoesNotExist(hasContentDescription(text(R.string.pause)), 20_000)
+
+        // It can be downloaded and practised again
+        openTestSurah()
+        press(R.string.play)
+        waitForText(R.string.your_turn)
+        press(R.string.pause)
+    }
+
+    @Test
     fun appOpensWhereTheUserLeftOff() = with(steps) {
         openTestSurah()
         press(R.string.next_phrase)
@@ -45,6 +87,35 @@ class AppTest {
             waitForText(R.string.verse, 2)
             waitFor(hasContentDescription(text(R.string.play))) // It waits for the user
         }
+    }
+
+    @Test
+    fun modeIsSwitched() = with(steps) {
+        openTestSurah()
+
+        chooseMode(R.string.listen)
+        compose.waitUntilDoesNotExist(hasText(text(R.string.long_phrases)), 20_000)
+        press(R.string.next_phrase)
+        waitForText(R.string.verse, 1)
+
+        chooseMode(R.string.practise)
+        waitForText(R.string.long_phrases)
+        waitForText(R.string.verse, 1)
+        press(R.string.previous_phrase)
+        waitForText(R.string.basmala)
+    }
+
+    @Test
+    fun screenFollowsToTheNextSurah() = with(steps) {
+        runBlocking { downloadTestSurah(NEXT_SURAH) }
+        openTestSurah()
+        chooseMode(R.string.listen)
+        press(R.string.play)
+
+        // The title, and on a tablet also the list, where it is the surah with the other title
+        waitFor(hasText(testApp.resources.surahName(NEXT_SURAH)) and !hasClickAction())
+        waitForText(R.string.verse, 1)
+        press(R.string.pause)
     }
 
     @Test

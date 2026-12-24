@@ -31,9 +31,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -46,7 +48,9 @@ import app.talqeen.playback.PlayerState
 import java.io.File
 
 private val MaxContentWidth = 480.dp
+private val MinRingSize = 160.dp
 private val MaxRingSize = 280.dp
+private val HeightWithoutRing = 432.dp
 private val ShortScreenHeight = 480.dp
 
 /** Practises one surah: the sheikh recites a phrase, then the user. */
@@ -64,8 +68,9 @@ fun PracticeScreen(
         uiState = uiState,
         onBack = onBack,
         onPlayOrPause = viewModel::playOrPause,
-        onRepeatPhrase = viewModel::repeatPhrase,
+        onPreviousPhrase = viewModel::previousPhrase,
         onNextPhrase = viewModel::nextPhrase,
+        onListeningChange = viewModel::setListening,
         onVersesChange = viewModel::setVerses,
         onLongPhrasesChange = viewModel::setLongPhrases,
     )
@@ -78,8 +83,9 @@ private fun PracticeScreen(
     uiState: PracticeUiState?,
     onBack: (() -> Unit)?,
     onPlayOrPause: () -> Unit,
-    onRepeatPhrase: () -> Unit,
+    onPreviousPhrase: () -> Unit,
     onNextPhrase: () -> Unit,
+    onListeningChange: (Boolean) -> Unit,
     onVersesChange: (IntRange) -> Unit,
     onLongPhrasesChange: (LongPhrases) -> Unit,
 ) {
@@ -99,8 +105,8 @@ private fun PracticeScreen(
         BoxWithConstraints(Modifier.fillMaxSize().padding(innerPadding)) {
             // A phone that is held sideways has no room for the ring above the controls
             val isSideways = maxHeight < ShortScreenHeight && maxWidth > maxHeight
-            val ringHeight = maxHeight * if (isSideways) 0.8f else 0.4f
-            val ringSize = minOf(maxWidth * 0.7f, ringHeight, MaxRingSize)
+            val ringHeight = if (isSideways) maxHeight * 0.8f else maxHeight - HeightWithoutRing
+            val ringSize = minOf(maxWidth * 0.7f, ringHeight).coerceIn(MinRingSize, MaxRingSize)
 
             val ring = @Composable {
                 val rounds = uiState.longPhrases.roundsOf(player.phrase)
@@ -122,9 +128,10 @@ private fun PracticeScreen(
                     verticalArrangement = Arrangement.spacedBy(24.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
+                    ModeSwitch(uiState.isListening, onListeningChange)
                     if (!isSideways) ring()
-                    PhraseName(player.phrase)
-                    PlayerControls(player, onPlayOrPause, onRepeatPhrase, onNextPhrase)
+                    PhraseName(player.phrase, Modifier.hiddenIf(player.isListening))
+                    PlayerControls(player, onPlayOrPause, onPreviousPhrase, onNextPhrase)
                     PracticeChoices(surah, uiState, onVersesChange, onLongPhrasesChange)
                 }
             }
@@ -160,7 +167,7 @@ private fun PracticeChoices(
                 verses.first == verses.last -> stringResource(R.string.number, verses.first)
                 else -> stringResource(R.string.range, verses.first, verses.last)
             },
-            shapes = ListItemDefaults.segmentedShapes(index = 0, count = 2),
+            shapes = ListItemDefaults.segmentedShapes(0, count = if (uiState.isListening) 1 else 2),
             onClick = { isChoosingVerses = true },
         )
         Choice(
@@ -168,6 +175,7 @@ private fun PracticeChoices(
             value = pluralStringResource(R.plurals.times, rounds, rounds),
             shapes = ListItemDefaults.segmentedShapes(index = 1, count = 2),
             onClick = { isChangingLongPhrases = true },
+            modifier = Modifier.hiddenIf(uiState.isListening),
         )
     }
 
@@ -189,14 +197,29 @@ private fun PracticeChoices(
 }
 
 @Composable
-private fun Choice(label: String, value: String, shapes: ListItemShapes, onClick: () -> Unit) {
+private fun Choice(
+    label: String,
+    value: String,
+    shapes: ListItemShapes,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
     SegmentedListItem(
         onClick = onClick,
+        modifier = modifier,
         shapes = shapes,
         colors = listItemColors(),
         trailingContent = { Text(value, style = MaterialTheme.typography.bodyLarge) },
         content = { Text(label) },
     )
+}
+
+/** Leaves the space of something empty, so that nothing else moves when it disappears. */
+private fun Modifier.hiddenIf(isHidden: Boolean): Modifier = if (!isHidden) this else {
+    clearAndSetSemantics {}.layout { measurable, constraints ->
+        val size = measurable.measure(constraints)
+        layout(size.width, size.height) {}
+    }
 }
 
 @Composable
@@ -213,10 +236,11 @@ private fun PracticePreview() {
     TalqeenTheme {
         PracticeScreen(
             surah = Surah(2, 286, 17_000_000),
-            uiState = PracticeUiState(20..29, LongPhrases(), PlayerState(phrase, 2, 7_000, true)),
+            uiState = PracticeUiState(20..29, false, LongPhrases(), PlayerState(phrase, 2, 7_000, true)),
             onBack = {},
             onPlayOrPause = {},
-            onRepeatPhrase = {},
+            onPreviousPhrase = {},
+            onListeningChange = {},
             onNextPhrase = {},
             onVersesChange = {},
             onLongPhrasesChange = {},

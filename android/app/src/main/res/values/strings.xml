@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Talqeen</string>
+    <string name="app_name">Isma Raddid</string>
     <!-- The button to the other language is written in that language -->
     <string name="other_language">ar</string>
     <string name="other_language_name">العربية</string>
@@ -23,10 +23,16 @@
     <string name="download_failed">Download failed. Tap to try again.</string>
     <string name="storage_full">Not enough space. Tap to try again.</string>
     <string name="downloaded">Downloaded</string>
+    <string name="remove_download">Remove the download</string>
+    <string name="remove_surah">Remove %1$s?</string>
+    <string name="remove_explanation">This frees about %1$s on your phone. You can download it again at any time.</string>
+    <string name="remove">Remove</string>
+    <string name="keep">Keep</string>
     <string name="choose_surah">Choose a surah to practise</string>
 
     <!-- Practising -->
     <string name="back">Back</string>
+    <string name="practise">Practise</string>
     <string name="listen">Listen</string>
     <string name="your_turn">Your turn</string>
     <string name="round">Round %1$d of %2$d</string>
@@ -36,7 +42,7 @@
     <string name="phrase">Phrase %1$d of %2$d</string>
     <string name="play">Play</string>
     <string name="pause">Pause</string>
-    <string name="repeat_phrase">Repeat the phrase</string>
+    <string name="previous_phrase">Repeat, or previous phrase</string>
     <string name="next_phrase">Next phrase</string>
     <string name="surah_and_verse">%1$s %2$d</string>
 

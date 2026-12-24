@@ -56,6 +56,24 @@ class PracticeRepositoryTest {
     }
 
     @Test
+    fun finishedSurahStartsAgain() = runTest {
+        repository.setReachedPhrase(phrase(surah = 67, index = 7))
+
+        repository.startAgain(minshawi, 67)
+
+        assertEquals(0, repository.practice(minshawi, alMulk).first().reachedPhrase)
+    }
+
+    @Test
+    fun modeIsRemembered() = runTest {
+        assertEquals(false, repository.isListening.first())
+
+        repository.setListening(true)
+
+        assertEquals(true, repository.isListening.first())
+    }
+
+    @Test
     fun longPhrasesAreRemembered() = runTest {
         assertEquals(LongPhrases(seconds = 15, rounds = 3), repository.longPhrases.first())
 

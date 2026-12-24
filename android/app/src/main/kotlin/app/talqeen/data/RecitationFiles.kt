@@ -26,10 +26,14 @@ class RecitationFiles(private val folder: File) {
         readPhrases(reciter, surah, folder.resolve("$reciter/$surah"))
     }
 
-    /** Returns the phrase with this [Phrase.id], or null if no phrase has such an id. */
+    /** Returns the phrase with this [Phrase.id], or null if it doesn't exist or was deleted. */
     fun phrase(id: String): Phrase? {
         val (reciter, surah, index) = id.split("/").takeIf { it.size == 3 } ?: return null
-        return phrases(reciter, surah.toInt()).getOrNull(index.toInt())
+        return try {
+            phrases(reciter, surah.toInt()).getOrNull(index.toInt())
+        } catch (_: IOException) {
+            null // The player can still name a phrase of a surah that was just deleted
+        }
     }
 
     /** The file to download a surah into. It stays there until the surah is complete. */
@@ -64,6 +68,15 @@ class RecitationFiles(private val folder: File) {
         if (!isComplete || !unpacked.renameTo(folder.resolve("$reciter/$surah"))) {
             throw IOException("Can't keep surah $surah")
         }
+    }
+
+    /** The folder loses its name first, so that a surah is never there with only some files. */
+    fun delete(reciter: String, surah: Int) {
+        val unpacked = folder.resolve("$reciter/$surah.unpacked")
+        unpacked.deleteRecursively()
+        folder.resolve("$reciter/$surah").renameTo(unpacked)
+        phrases -= reciter to surah
+        unpacked.deleteRecursively()
     }
 
     private fun readPhrases(reciter: String, surah: Int, surahFolder: File): List<Phrase> =

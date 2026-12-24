@@ -11,8 +11,10 @@ import androidx.work.WorkRequest
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flowOn
-import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
 
 sealed interface DownloadState {
@@ -32,14 +34,15 @@ class RecitationRepository(
     private val workManager: WorkManager,
     private val files: RecitationFiles,
 ) {
+    /** Changes when a surah is deleted, because the [WorkManager] doesn't know about that. */
+    private val deletions = MutableStateFlow(0)
+
     /** The state of every surah that is not [DownloadState.Missing]. */
     fun downloads(reciter: String): Flow<Map<Int, DownloadState>> =
-        workManager.getWorkInfosByTagFlow(reciter)
-            .map { works ->
-                works.associate { it.surah to it.downloadState() } +
-                    files.downloadedSurahs(reciter).associateWith { DownloadState.Ready }
-            }
-            .flowOn(Dispatchers.IO)
+        combine(workManager.getWorkInfosByTagFlow(reciter), deletions) { works, _ ->
+            works.associate { it.surah to it.downloadState() } +
+                files.downloadedSurahs(reciter).associateWith { DownloadState.Ready }
+        }.flowOn(Dispatchers.IO)
 
     fun download(reciter: String, surah: Int) {
         val request = OneTimeWorkRequestBuilder<SurahDownloadWorker>()
@@ -58,6 +61,11 @@ class RecitationRepository(
 
     fun cancelDownload(reciter: String, surah: Int) {
         workManager.cancelUniqueWork("$reciter/$surah")
+    }
+
+    suspend fun delete(reciter: String, surah: Int) {
+        withContext(Dispatchers.IO) { files.delete(reciter, surah) }
+        deletions.update { it + 1 }
     }
 
     /** Returns the phrases of a surah that is [DownloadState.Ready]. */

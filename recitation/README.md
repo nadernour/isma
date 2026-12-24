@@ -56,7 +56,7 @@ Add numbers to the first three to work on some surahs only, for example `find_st
    | `audio_url`, `verse_times_url` | Where a surah and the times of its verses are; `read=` is the number in the list above |
    | `surahs_with_opening` | Surahs that he opens with "a'udhu billah", which is left out because it isn't part of the Quran |
    | `late_verse_times` | Corrections, where the published times don't fit the recording |
-   | `opus_kbps` | The size of the sound. 16 is enough for an old recording; a modern one may need more |
+   | `opus_kbps` | The size of the sound. In a listening test with al-Minshawi, 32 was the smallest that sounded like the original; 24 had a trace of noise, and 16 clearly had noise |
    | `quiet_db` | How much quieter than his voice a stop is |
    | `shortest_stop_ms`, `shortest_stop_after_verse_ms` | How long it is at least |
 
