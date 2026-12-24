@@ -1,0 +1,8 @@
+numpy
+imageio-ffmpeg
+
+# Only for check_stops.py
+faster-whisper
+rapidfuzz
+nvidia-cublas-cu12; sys_platform != "darwin"
+nvidia-cudnn-cu12==9.*; sys_platform != "darwin"

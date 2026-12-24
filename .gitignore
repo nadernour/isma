@@ -12,7 +12,9 @@ local.properties
 *.jks
 *.keystore
 
-# Test recordings: the audio is not ours to share
-/*.mp3
+# Recordings: the audio is not ours to share
+*.mp3
 
+# Python
+.venv/
 __pycache__/
