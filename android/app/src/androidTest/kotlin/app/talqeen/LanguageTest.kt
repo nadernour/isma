@@ -29,7 +29,7 @@ class LanguageTest {
         compose.onNodeWithText("العربية").performClick()
         steps.waitFor(hasText("الفاتحة"))
         steps.waitFor(hasText("٧ آيات"))
-        steps.waitFor(hasText("٠٫١ م.ب"))
+        steps.waitFor(hasText("٠٫٢ م.ب"))
 
         compose.onNodeWithText("English").performClick()
         steps.waitFor(hasText("Al-Fatihah"))

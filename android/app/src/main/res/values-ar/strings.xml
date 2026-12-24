@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">تلقين</string>
+    <string name="app_name">اسمع ردد</string>
     <string name="other_language">en</string>
     <string name="other_language_name">English</string>
 
@@ -24,11 +24,17 @@
     <string name="download_failed">تعذّر التنزيل. اضغط للمحاولة مرة أخرى.</string>
     <string name="storage_full">لا توجد مساحة كافية. اضغط للمحاولة مرة أخرى.</string>
     <string name="downloaded">تم التنزيل</string>
+    <string name="remove_download">حذف التنزيل</string>
+    <string name="remove_surah">حذف %1$s؟</string>
+    <string name="remove_explanation">سيوفّر هذا نحو %1$s من مساحة هاتفك. يمكنك تنزيلها مرة أخرى في أي وقت.</string>
+    <string name="remove">حذف</string>
+    <string name="keep">إبقاء</string>
     <string name="choose_surah">اختر سورة للتدرّب عليها</string>
 
     <!-- Practising -->
     <string name="back">رجوع</string>
-    <string name="listen">استمع</string>
+    <string name="practise">ردّد</string>
+    <string name="listen">اسمع</string>
     <string name="your_turn">دورك</string>
     <string name="round">المرة %1$d من %2$d</string>
     <string name="basmala">البسملة</string>
@@ -37,7 +43,7 @@
     <string name="phrase">المقطع %1$d من %2$d</string>
     <string name="play">تشغيل</string>
     <string name="pause">إيقاف مؤقت</string>
-    <string name="repeat_phrase">إعادة المقطع</string>
+    <string name="previous_phrase">إعادة المقطع أو المقطع السابق</string>
     <string name="next_phrase">المقطع التالي</string>
     <string name="surah_and_verse">%1$s %2$d</string>
 

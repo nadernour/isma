@@ -69,6 +69,14 @@ class SurahListViewModel(
         }
     }
 
+    fun deleteDownload(surah: Surah) {
+        viewModelScope.launch {
+            val reciter = practiceRepository.reciter.first().id
+            player.unload(reciter, surah.number)
+            recitationRepository.delete(reciter, surah.number)
+        }
+    }
+
     /** Loads the practice again, so that the media controls get it in the new language. */
     fun languageChanged() {
         viewModelScope.launch {

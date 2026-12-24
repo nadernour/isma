@@ -1,9 +1,12 @@
-# Talqeen
+# Isma Raddid (اسمع ردد)
+
+Its name means "listen, repeat". The project itself is called Talqeen.
 
 An Android app for memorizing the Quran with Sheikh Muhammad Siddiq al-Minshawi. He recites a phrase, then the app is silent for as long as he needed, so that you can recite it back.
 
 - **His own stops.** A phrase ends only where he stops in his murattal of 1967, so its last word always sounds the way it should at a stop.
 - **Long phrases are not cut.** They are practised three times instead. You choose how often, and what counts as long.
+- **Practise or listen.** One switch turns the silence off, for when you only want to listen. A whole surah is followed by the next one you have downloaded.
 - **Small, and offline after the download.** The app has about 2 MB. Each surah is downloaded once, and plays without internet from then on.
 - **Arabic and English**, with a button to switch.
 - **Android 7.0 and newer**, on phones and tablets, and in the car with Android Auto.

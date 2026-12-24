@@ -14,6 +14,7 @@ import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
@@ -28,6 +29,8 @@ import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.material3.TopAppBarState
+import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -62,11 +65,14 @@ fun SurahListScreen(
     onOpen: (Surah) -> Unit,
     onDownload: (Surah) -> Unit,
     onCancelDownload: (Surah) -> Unit,
+    onDeleteDownload: (Surah) -> Unit,
     modifier: Modifier = Modifier,
     listState: LazyListState = rememberLazyListState(),
+    topBarState: TopAppBarState = rememberTopAppBarState(),
 ) {
     var isChoosingReciter by rememberSaveable { mutableStateOf(false) }
-    val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior()
+    var surahToDelete by rememberSaveable { mutableStateOf<Int?>(null) }
+    val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior(topBarState)
     Scaffold(
         modifier = modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
         topBar = {
@@ -110,6 +116,7 @@ fun SurahListScreen(
                         if (download == DownloadState.Ready) onOpen(surah) else onDownload(surah)
                     },
                     onCancelDownload = { onCancelDownload(surah) },
+                    onDeleteDownload = { surahToDelete = surah.number },
                 )
             }
         }
@@ -123,6 +130,32 @@ fun SurahListScreen(
             onDismiss = { isChoosingReciter = false },
         )
     }
+    surahToDelete?.let { number ->
+        val surah = surahs[number - 1].surah
+        DeleteDialog(
+            surah = surah,
+            onConfirm = {
+                surahToDelete = null
+                onDeleteDownload(surah)
+            },
+            onDismiss = { surahToDelete = null },
+        )
+    }
+}
+
+@Composable
+private fun DeleteDialog(surah: Surah, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.remove_surah, surahName(surah.number))) },
+        text = { Text(stringResource(R.string.remove_explanation, megabytes(surah.downloadBytes))) },
+        confirmButton = {
+            TextButton(onClick = onConfirm) { Text(stringResource(R.string.remove)) }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) { Text(stringResource(R.string.keep)) }
+        },
+    )
 }
 
 /** The name of the sheikh. It looks like a button only when there is somebody else to choose. */
@@ -147,6 +180,7 @@ private fun SurahItem(
     isOpen: Boolean,
     onClick: () -> Unit,
     onCancelDownload: () -> Unit,
+    onDeleteDownload: () -> Unit,
 ) {
     SegmentedListItem(
         selected = isOpen,
@@ -159,7 +193,12 @@ private fun SurahItem(
             when (download) {
                 DownloadState.Missing, is DownloadState.Failed -> DownloadSize(surah.downloadBytes)
                 is DownloadState.Downloading -> CancelButton(download.progress, onCancelDownload)
-                DownloadState.Ready -> Unit
+                DownloadState.Ready -> IconButton(onClick = onDeleteDownload) {
+                    Icon(
+                        painter = painterResource(R.drawable.ic_downloaded),
+                        contentDescription = stringResource(R.string.remove_download),
+                    )
+                }
             }
         },
         content = { Text(surahName(surah.number)) },
@@ -201,12 +240,16 @@ private fun DownloadSize(bytes: Long) {
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
-            text = stringResource(R.string.megabytes, (bytes / 1e6).coerceAtLeast(0.1)),
+            text = megabytes(bytes),
             style = MaterialTheme.typography.bodyMedium,
         )
         Icon(painterResource(R.drawable.ic_download), stringResource(R.string.download))
     }
 }
+
+@Composable
+private fun megabytes(bytes: Long): String =
+    stringResource(R.string.megabytes, (bytes / 1e6).coerceAtLeast(0.1))
 
 /** Cancels a download, and shows in a ring around the button how much has arrived. */
 @Composable
@@ -244,6 +287,7 @@ private fun SurahListPreview() {
             onOpen = {},
             onDownload = {},
             onCancelDownload = {},
+            onDeleteDownload = {},
         )
     }
 }

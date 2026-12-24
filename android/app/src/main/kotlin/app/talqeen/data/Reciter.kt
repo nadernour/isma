@@ -23,7 +23,7 @@ val reciters = listOf(
     Reciter(
         id = "minshawi-1967",
         name = R.string.minshawi,
-        release = "sound-v1",
+        release = "sound-minshawi-1967-v2",
         downloadBytes = R.array.download_bytes_minshawi_1967,
     ),
 )

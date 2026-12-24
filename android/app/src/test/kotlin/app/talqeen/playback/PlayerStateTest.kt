@@ -26,6 +26,14 @@ class PlayerStateTest {
     }
 
     @Test
+    fun listenerHasNoTurn() {
+        val state = start.copy(positionMs = 4_500, isListening = true)
+
+        assertFalse(state.isUsersTurn)
+        assertEquals(1f, state.turnProgress)
+    }
+
+    @Test
     fun turnIsNeverMoreThanOver() {
         assertEquals(1f, start.copy(positionMs = 8_060).turnProgress)
     }

@@ -5,6 +5,7 @@ import android.os.ParcelFileDescriptor
 import androidx.annotation.StringRes
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasStateDescription
@@ -36,16 +37,33 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
     val downloadedSurah = surah and hasStateDescription(text(R.string.downloaded))
 
     fun openTestSurah() {
-        waitFor(hasScrollToNodeAction())
-        compose.onNode(hasScrollToNodeAction()).performScrollToNode(surah)
-        compose.onNode(surah).performClick()
-        waitFor(downloadedSurah)
+        downloadTestSurahFromList()
         compose.onNode(surah).performClick()
         waitFor(hasContentDescription(text(R.string.play)))
     }
 
+    fun downloadTestSurahFromList() {
+        waitFor(hasScrollToNodeAction())
+        compose.onNode(hasScrollToNodeAction()).performScrollToNode(surah)
+        // A tap on a downloaded surah would open it
+        val isDownloaded = compose.onAllNodes(downloadedSurah).fetchSemanticsNodes().isNotEmpty()
+        if (!isDownloaded) compose.onNode(surah).performClick()
+        waitFor(downloadedSurah)
+    }
+
+    /** The surah can be half outside the screen, where its button can't be pressed. */
+    fun scrollPastTestSurah() {
+        val laterSurah = hasText(context.resources.surahName(TEST_SURAH + 2))
+        compose.onNode(hasScrollToNodeAction()).performScrollToNode(laterSurah)
+    }
+
     fun press(@StringRes button: Int) {
         compose.onNodeWithContentDescription(text(button)).performClick()
+    }
+
+    fun chooseMode(@StringRes mode: Int) {
+        // The word is in the ring as well
+        compose.onNode(hasText(text(mode)) and hasClickAction()).performClick()
     }
 
     fun waitFor(matcher: SemanticsMatcher) =

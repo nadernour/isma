@@ -23,6 +23,8 @@ VERSE_TIME_ERROR_MS = 900  # how far a published verse time can be from his real
 LONGEST_CLICK_MS = 50  # sounds up to this long inside a pause are clicks
 SHORTEST_PHRASE_MS = 500  # shorter sounds between two stops are breaths
 
+SURAHS_WITHOUT_VERSE_0 = (1, 9)  # the basmala is verse 1 of surah 1, and surah 9 has none
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -42,6 +44,8 @@ def find_stops(reciter_name: str, surah: int) -> int:
     samples = decode(reciter.audio(surah))
     late = reciter.settings["late_verse_times"].get(str(surah))
     verse_starts = read_verse_starts(reciter.verse_times(surah), late, len(samples) // SAMPLES_PER_MS)
+    if 0 not in verse_starts and surah not in SURAHS_WITHOUT_VERSE_0:  # some published times leave it out
+        verse_starts = {0: 0, **verse_starts}
     phrases = find_phrases(samples, verse_starts, reciter.settings)
     if surah in reciter.settings["surahs_with_opening"]:
         del phrases[0]

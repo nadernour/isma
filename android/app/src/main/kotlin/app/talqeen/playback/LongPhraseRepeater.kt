@@ -45,7 +45,8 @@ class LongPhraseRepeater(
 
     private fun update() {
         val phrase = currentPhrase() ?: return
-        val isLastRound = player.round >= longPhrases.roundsOf(phrase)
+        val isListening = player.currentMediaItem?.isForListening == true
+        val isLastRound = isListening || player.round >= longPhrases.roundsOf(phrase)
         player.repeatMode = if (isLastRound) Player.REPEAT_MODE_OFF else Player.REPEAT_MODE_ONE
     }
 }

@@ -41,7 +41,16 @@ Everything is in `app/src/main/kotlin/app/talqeen`:
 
 `AppContainer` connects them, and `AppLanguage` switches between Arabic and English.
 
-The app never cuts or times any sound itself. Every phrase is a small Opus file with his voice in the first half and silence in the second half, so "Listen" and "Your turn" are the two halves of a file.
+Every phrase is a small Opus file with his voice in the first half and silence in the second half, so "Listen" and "Your turn" are the two halves of a file. The listening mode ends each file a second after his voice, which is about as long as he pauses himself.
+
+## The names of the app
+
+| | English | Arabic |
+| --- | --- | --- |
+| On the phone (`app_name` in `strings.xml`) | Isma Raddid | اسمع ردد |
+| In the store | Quran Listen & Repeat | القرآن اسمع ردد |
+
+The project and the package keep the name talqeen. The page in the store is in both languages, and says that the app is for people who speak Arabic and for people who don't.
 
 ## Adding a reciter
 

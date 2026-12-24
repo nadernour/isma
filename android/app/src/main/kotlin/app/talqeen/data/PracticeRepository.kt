@@ -2,6 +2,7 @@ package app.talqeen.data
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.core.intPreferencesKey
@@ -35,6 +36,10 @@ class PracticeRepository(private val dataStore: DataStore<Preferences>) {
     /** The surah that was practised last, or null before the first practice. */
     val lastSurah: Flow<Int?> = preferences.map { it[lastSurahKey] }.distinctUntilChanged()
 
+    /** Whether the user only listens, without a silence to recite in. */
+    val isListening: Flow<Boolean> =
+        preferences.map { it[listeningKey] ?: false }.distinctUntilChanged()
+
     val longPhrases: Flow<LongPhrases> = preferences.map {
         val default = LongPhrases()
         LongPhrases(it[longSecondsKey] ?: default.seconds, it[longRoundsKey] ?: default.rounds)
@@ -67,6 +72,15 @@ class PracticeRepository(private val dataStore: DataStore<Preferences>) {
         }
     }
 
+    /** Forgets the place in a surah that is finished, so that it starts again the next time. */
+    suspend fun startAgain(reciter: String, surah: Int) {
+        dataStore.edit { it -= reachedPhraseKey(reciter, surah) }
+    }
+
+    suspend fun setListening(isListening: Boolean) {
+        dataStore.edit { it[listeningKey] = isListening }
+    }
+
     suspend fun setLongPhrases(longPhrases: LongPhrases) {
         dataStore.edit {
             it[longSecondsKey] = longPhrases.seconds
@@ -77,6 +91,7 @@ class PracticeRepository(private val dataStore: DataStore<Preferences>) {
     private companion object {
         val reciterKey = stringPreferencesKey("reciter")
         val lastSurahKey = intPreferencesKey("last_surah")
+        val listeningKey = booleanPreferencesKey("listening")
         val longSecondsKey = intPreferencesKey("long_phrase_seconds")
         val longRoundsKey = intPreferencesKey("long_phrase_rounds")
 

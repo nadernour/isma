@@ -87,10 +87,13 @@ def setup(devices: list[str]) -> None:
             continue
         print(f"{device}: creating {name}", flush=True)
         if not (sdk() / system.replace(";", "/")).is_dir():
-            subprocess.run([tool("cmdline-tools/latest/bin/sdkmanager"), system], check=True)
+            subprocess.run([tool("cmdline-tools/latest/bin/android"), "sdk", "install", system.replace(";", "/")], check=True)
+        # avdmanager is deprecated, but its successor, "android emulator create", can't choose the Android version yet
         command = [tool("cmdline-tools/latest/bin/avdmanager"), "create", "avd"]
         command += ["--name", name, "--device", hardware, "--package", system]
-        subprocess.run(command, check=True, stdout=subprocess.DEVNULL)
+        # Without the quotes, Windows cuts the name of the system at every semicolon
+        windows = " ".join(f'"{part}"' for part in command)
+        subprocess.run(windows if os.name == "nt" else command, check=True, stdout=subprocess.DEVNULL)
 
 
 def run(device: str, variant: str) -> None:
@@ -207,7 +210,9 @@ def start(device: str, window: bool = False) -> str:
         sys.exit(f'{device} is missing. Create it with "dev.py setup {device}".')
     if existing[name]:
         return existing[name]
-    android("emulator", "start", *([] if window else ["--headless"]), name)
+    # The emulator keeps the output of this command open, so waiting for the end of it would never end
+    command = [tool("cmdline-tools/latest/bin/android"), "emulator", "start", *([] if window else ["--headless"]), name]
+    subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return emulators()[name] or sys.exit(f"{name} didn't start.")
 
 

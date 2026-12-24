@@ -12,6 +12,7 @@ import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
+import kotlin.test.assertTrue
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -43,7 +44,7 @@ class PracticeViewModelTest {
 
         assertEquals(listOf("open 67"), player.calls)
         val beforeLoading = viewModel.uiState.filterNotNull().first()
-        assertEquals(PracticeUiState(1..30, LongPhrases(), player = null), beforeLoading)
+        assertEquals(PracticeUiState(1..30, isListening = false, LongPhrases(), player = null), beforeLoading)
 
         val loaded = PlayerState(phrase(surah = 67))
         player.state.value = loaded
@@ -61,6 +62,28 @@ class PracticeViewModelTest {
     }
 
     @Test
+    fun switchingTheModeGoesOnPlaying() = runTest {
+        viewModel.open(alMulk)
+
+        viewModel.setListening(true)
+
+        assertTrue(viewModel.uiState.filterNotNull().first { it.isListening }.isListening)
+        assertEquals(listOf("open 67", "reload 67 and keep playing"), player.calls)
+    }
+
+    @Test
+    fun endStaysOnTheScreenUntilTheNextSurahIsOpened() = runTest {
+        viewModel.open(alMulk)
+        val end = PlayerState(phrase(surah = 67))
+        player.state.value = end
+        viewModel.uiState.filterNotNull().first { it.player == end }
+
+        player.state.value = PlayerState(phrase(surah = 68))
+
+        assertEquals(end, viewModel.uiState.filterNotNull().first().player)
+    }
+
+    @Test
     fun nothingIsShownBeforeASurahIsOpened() = runTest {
         assertNull(viewModel.uiState.value)
     }
@@ -74,13 +97,15 @@ private class FakePracticePlayer : PracticePlayer {
         calls += "open $surah"
     }
 
-    override suspend fun reload(surah: Int) {
-        calls += "reload $surah"
+    override suspend fun reload(surah: Int, keepPlaying: Boolean) {
+        calls += "reload $surah" + if (keepPlaying) " and keep playing" else ""
     }
+
+    override suspend fun unload(reciter: String, surah: Int) = Unit
 
     override suspend fun playOrPause() = Unit
 
-    override suspend fun repeatPhrase() = Unit
+    override suspend fun previousPhrase() = Unit
 
     override suspend fun nextPhrase() = Unit
 }

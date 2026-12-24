@@ -15,7 +15,7 @@ import numpy as np
 FOLDER = Path(__file__).resolve().parents[1]
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 SURAHS = range(1, 115)
-SAMPLES_PER_MS = 16  # the recordings have almost nothing above 8 kHz
+SAMPLES_PER_MS = 16  # enough to find the stops and to recognize the words
 
 
 @dataclass(frozen=True)
@@ -91,8 +91,8 @@ def sha256(file: Path) -> str:
         return hashlib.file_digest(source, "sha256").hexdigest()
 
 
-def decode(audio: Path) -> np.ndarray:
-    command = [FFMPEG, "-v", "error", "-i", audio, "-ac", "1", "-ar", str(SAMPLES_PER_MS * 1000)]
+def decode(audio: Path, samples_per_ms: int = SAMPLES_PER_MS) -> np.ndarray:
+    command = [FFMPEG, "-v", "error", "-i", audio, "-ac", "1", "-ar", str(samples_per_ms * 1000)]
     command += ["-f", "s16le", "-"]
     return np.frombuffer(subprocess.run(command, capture_output=True, check=True).stdout, dtype=np.int16)
 

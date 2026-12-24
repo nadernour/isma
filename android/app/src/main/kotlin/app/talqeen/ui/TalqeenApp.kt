@@ -8,9 +8,11 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -41,13 +43,22 @@ fun TalqeenApp(viewModel: SurahListViewModel = viewModel(factory = SurahListView
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun TalqeenApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
     // Another reciter starts with the list, unless this phone has the same surah by him
     var openSurah by rememberSaveable(uiState.reciter.id) { mutableStateOf(uiState.lastSurah) }
+    // The player goes on to the next surah by itself, also while this screen is closed
+    var lastSurah by rememberSaveable(uiState.reciter.id) { mutableStateOf(uiState.lastSurah) }
+    if (lastSurah != uiState.lastSurah) {
+        if (openSurah != null && openSurah == lastSurah) openSurah = uiState.lastSurah
+        lastSurah = uiState.lastSurah
+    }
     val activity = LocalActivity.current
     val otherLanguage = stringResource(R.string.other_language)
+    // Kept here, so the list looks the same after a practice. With a taller title, the surah could be out of sight.
     val listState = rememberLazyListState()
+    val topBarState = rememberTopAppBarState()
     val hasTwoPanes = LocalWindowInfo.current.containerDpSize.width >= TwoPanesMinWidth
 
     val surahList = @Composable { modifier: Modifier ->
@@ -64,8 +75,10 @@ private fun TalqeenApp(uiState: SurahListUiState, viewModel: SurahListViewModel)
             onOpen = { openSurah = it.number },
             onDownload = viewModel::download,
             onCancelDownload = viewModel::cancelDownload,
+            onDeleteDownload = viewModel::deleteDownload,
             modifier = modifier,
             listState = listState,
+            topBarState = topBarState,
         )
     }
     val practice = @Composable { number: Int, onBack: (() -> Unit)? ->
@@ -81,7 +94,7 @@ private fun TalqeenApp(uiState: SurahListUiState, viewModel: SurahListViewModel)
         }
     } else {
         BackHandler(enabled = openSurah != null) { openSurah = null }
-        AnimatedContent(openSurah, label = "screen") { number ->
+        AnimatedContent(openSurah, label = "screen", contentKey = { it != null }) { number ->
             if (number == null) surahList(Modifier) else practice(number) { openSurah = null }
         }
     }

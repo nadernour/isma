@@ -62,6 +62,12 @@ class ScreenshotsTest {
             steps.waitForText(R.string.app_name)
             takePicture("$name-1-surahs")
 
+            steps.downloadTestSurahFromList()
+            steps.scrollPastTestSurah()
+            steps.press(R.string.remove_download)
+            takePicture("$name-7-remove-download")
+            compose.onNodeWithText(steps.text(R.string.keep)).performClick()
+
             steps.openTestSurah()
             takePicture("$name-2-listen")
 
@@ -77,6 +83,13 @@ class ScreenshotsTest {
 
             compose.onNodeWithText(steps.text(R.string.long_phrases)).performClick()
             takePicture("$name-5-long-phrases")
+            Espresso.pressBack()
+            compose.waitForIdle()
+
+            steps.chooseMode(R.string.listen)
+            takePicture("$name-6-listening-mode")
+            steps.chooseMode(R.string.practise) // The player keeps the mode for the next pictures
+            steps.waitForText(R.string.long_phrases)
         }
     }
 

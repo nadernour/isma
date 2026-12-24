@@ -11,9 +11,12 @@ import androidx.media3.session.MediaSession.MediaItemsWithStartPosition
 import app.talqeen.R
 import app.talqeen.data.DownloadState
 import app.talqeen.data.Phrase
+import app.talqeen.data.Practice
 import app.talqeen.data.PracticeRepository
 import app.talqeen.data.RecitationRepository
 import app.talqeen.data.Reciter
+import app.talqeen.data.Surah
+import app.talqeen.data.reciter
 import app.talqeen.data.surahName
 import app.talqeen.data.surahs
 import kotlinx.coroutines.flow.first
@@ -54,20 +57,44 @@ class PracticeLibrary(
     suspend fun phrases(id: String): MediaItemsWithStartPosition {
         val number = id.toIntOrNull() ?: practiceRepository.lastSurah.first()
         val reciter = practiceRepository.reciter.first()
-        if (number !in downloadedSurahs(reciter)) {
+        if (number == null || number !in downloadedSurahs(reciter)) {
             return MediaItemsWithStartPosition(emptyList(), /* startIndex = */ 0, C.TIME_UNSET)
         }
-        val resources = resources
-        val surah = resources.surahs(reciter).first { it.number == number }
-        val practice = practiceRepository.practice(reciter.id, surah).first()
-        val phrases = recitationRepository.phrases(reciter.id, surah.number)
-            .filter { it.isIn(practice.verses) }
+        val practice = practice(reciter, number)
+        val phrases = practisedPhrases(reciter, number, practice)
         val reached = phrases.indexOfFirst { it.index == practice.reachedPhrase }.coerceAtLeast(0)
-        return MediaItemsWithStartPosition(
-            phrases.map { phrase(it, reciter, resources) },
-            reached,
-            C.TIME_UNSET,
-        )
+        return MediaItemsWithStartPosition(items(phrases, reciter), reached, C.TIME_UNSET)
+    }
+
+    /**
+     * Returns the phrases of the next downloaded surah, or none if the practice ends with the surah
+     * of [phrase]. It ends there when the user has chosen some of its verses.
+     */
+    suspend fun phrasesOfNextSurah(phrase: Phrase): List<MediaItem> {
+        val reciter = reciter(phrase.reciter)
+        val isWholeSurah =
+            practice(reciter, phrase.surah).verses == 1..surah(reciter, phrase.surah).verseCount
+        val next = downloadedSurahs(reciter).firstOrNull { it > phrase.surah }
+        if (!isWholeSurah || next == null) return emptyList()
+        return items(practisedPhrases(reciter, next, practice(reciter, next)), reciter)
+    }
+
+    private fun surah(reciter: Reciter, number: Int): Surah = resources.surahs(reciter)[number - 1]
+
+    private suspend fun practice(reciter: Reciter, surah: Int): Practice =
+        practiceRepository.practice(reciter.id, surah(reciter, surah)).first()
+
+    private suspend fun practisedPhrases(
+        reciter: Reciter,
+        surah: Int,
+        practice: Practice,
+    ): List<Phrase> =
+        recitationRepository.phrases(reciter.id, surah).filter { it.isIn(practice.verses) }
+
+    private suspend fun items(phrases: List<Phrase>, reciter: Reciter): List<MediaItem> {
+        val isListening = practiceRepository.isListening.first()
+        val resources = resources
+        return phrases.map { phrase(it, reciter, resources, isListening) }
     }
 
     private suspend fun surahs(): List<MediaItem> {
@@ -88,7 +115,12 @@ class PracticeLibrary(
     private fun surah(number: Int, reciter: Reciter): MediaItem =
         item(number.toString(), playable(resources.surahName(number), reciter, resources))
 
-    private fun phrase(phrase: Phrase, reciter: Reciter, resources: Resources): MediaItem {
+    private fun phrase(
+        phrase: Phrase,
+        reciter: Reciter,
+        resources: Resources,
+        isListening: Boolean,
+    ): MediaItem {
         val surahName = resources.surahName(phrase.surah)
         val verse = phrase.verses.last
         val title = when (verse) {
@@ -97,6 +129,7 @@ class PracticeLibrary(
         }
         return item(phrase.id, playable(title, reciter, resources)).buildUpon()
             .setUri(Uri.fromFile(phrase.audio))
+            .apply { if (isListening) setForListening(phrase.recitedMs) }
             .build()
     }
 
