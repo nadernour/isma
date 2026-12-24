@@ -1,0 +1,57 @@
+package app.talqeen
+
+import android.content.Context
+import android.os.ParcelFileDescriptor
+import androidx.annotation.StringRes
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasScrollToNodeAction
+import androidx.compose.ui.test.hasStateDescription
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.ComposeTestRule
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.waitUntilAtLeastOneExists
+import androidx.test.platform.app.InstrumentationRegistry
+import app.talqeen.data.surahName
+import java.io.ByteArrayOutputStream
+
+private const val TIMEOUT_MS = 20_000L
+
+/** Runs a command like "adb shell" does, and waits until it is finished. */
+fun runShellCommand(command: String) {
+    val output = InstrumentationRegistry.getInstrumentation().uiAutomation
+        .executeShellCommand(command)
+    ParcelFileDescriptor.AutoCloseInputStream(output).use {
+        it.copyTo(ByteArrayOutputStream())
+    }
+}
+
+/** What a user does in the app. The texts of [context] tell in which language the app is. */
+@OptIn(ExperimentalTestApi::class)
+class Steps(private val compose: ComposeTestRule, private val context: Context = testApp) {
+    private val surah = hasText(context.resources.surahName(TEST_SURAH))
+    val downloadedSurah = surah and hasStateDescription(text(R.string.downloaded))
+
+    fun openTestSurah() {
+        waitFor(hasScrollToNodeAction())
+        compose.onNode(hasScrollToNodeAction()).performScrollToNode(surah)
+        compose.onNode(surah).performClick()
+        waitFor(downloadedSurah)
+        compose.onNode(surah).performClick()
+        waitFor(hasContentDescription(text(R.string.play)))
+    }
+
+    fun press(@StringRes button: Int) {
+        compose.onNodeWithContentDescription(text(button)).performClick()
+    }
+
+    fun waitFor(matcher: SemanticsMatcher) =
+        compose.waitUntilAtLeastOneExists(matcher, TIMEOUT_MS)
+
+    fun waitForText(@StringRes id: Int, vararg values: Any) = waitFor(hasText(text(id, *values)))
+
+    fun text(@StringRes id: Int, vararg values: Any): String = context.getString(id, *values)
+}
