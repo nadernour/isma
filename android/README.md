@@ -29,6 +29,12 @@ The devices are `android7`, `android10`, `android13`, `android17`, `tablet`, and
 
 The tests never use the internet. They download a short recitation of plain tones from a server that runs inside the test.
 
+## The signing key
+
+Android only updates an app when the new version is signed with the same key. The key is `talqeen_keystore.jks`, and its password is in `local.properties`. Both are in this folder but not in git, because this repository is public. **Keep a copy of both files somewhere safe.** To work on another computer, copy them into this folder.
+
+Without them, the final version is signed with the test key of your computer. It works, but it can't update an app that was signed with the real key, so the old one has to be removed first. The same is true when you change between the debug and the final version on one device.
+
 ## The code
 
 Everything is in `app/src/main/kotlin/app/talqeen`:
