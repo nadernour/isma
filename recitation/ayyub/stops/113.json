@@ -1,0 +1,11 @@
+{
+  "audio_sha256": "5814f30dcf0ab70357219ba1ce26f9284d989e5732096b39b1ca0a3872c368b1",
+  "phrases": [
+    {"verses": [0, 0], "start_ms": 490, "end_ms": 5910},
+    {"verses": [1, 1], "start_ms": 7210, "end_ms": 10330},
+    {"verses": [2, 2], "start_ms": 11300, "end_ms": 14510},
+    {"verses": [3, 3], "start_ms": 15470, "end_ms": 20200},
+    {"verses": [4, 4], "start_ms": 21200, "end_ms": 26890},
+    {"verses": [5, 5], "start_ms": 27970, "end_ms": 32590}
+  ]
+}

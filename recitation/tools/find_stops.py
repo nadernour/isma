@@ -70,6 +70,7 @@ def find_phrases(samples: np.ndarray, verse_starts: dict[int, int], settings: di
     pauses = find_pauses(level, list(starts.values()), settings["quiet_db"])
 
     stops = {pause for pause in pauses if length_ms(pause) >= settings["shortest_stop_ms"]}
+    stops |= {pause for pause in pauses if pause[0] == 0 or pause[1] == len(level)}  # before and after he recites
     for verse in starts.keys() - {first_verse}:
         pause = pause_near(starts[verse], pauses, settings["shortest_stop_after_verse_ms"])
         if pause:

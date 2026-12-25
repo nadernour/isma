@@ -1,0 +1,17 @@
+{
+  "name": "Muhammad Ayyub, King Fahd Complex",
+  "release": "sound-ayyub-v1",
+  "pages_url": "https://archive.org/download/MuhammadAyyubPageByPageQuraan/{page:03d}.mp3",
+  "surahs_url": "https://download.quranicaudio.com/quran/muhammad_ayyoob/{surah:03d}.mp3",
+  "basmala": {"page": 595, "start_ms": 12990, "end_ms": 18390},
+  "missing_from_pages": [
+    {"surah": 36, "after_page": 440, "start_ms": 35630, "end_ms": 136400},
+    {"surah": 46, "after_page": 502, "start_ms": 44280, "end_ms": 101245}
+  ],
+  "surahs_with_opening": [],
+  "late_verse_times": {},
+  "opus_kbps": 32,
+  "quiet_db": 20,
+  "shortest_stop_ms": 500,
+  "shortest_stop_after_verse_ms": 300
+}

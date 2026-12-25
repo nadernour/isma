@@ -4,6 +4,7 @@ import hashlib
 import json
 import shutil
 import subprocess
+import sys
 import urllib.request
 from collections import Counter
 from dataclasses import dataclass
@@ -35,12 +36,42 @@ class Reciter:
         self.settings = json.loads((self.folder / "reciter.json").read_text(encoding="utf-8"))
 
     def audio(self, surah: int) -> Path:
-        url = self.settings["audio_url"].format(surah=surah)
-        return fetch(url, self.build / "sources" / f"{surah:03d}.mp3")
+        file = self.audio_file(surah)
+        if "audio_url" in self.settings:
+            recording = fetch(self.settings["audio_url"].format(surah=surah), file)
+            if surah in self.settings.get("surahs_without_basmala", []):
+                return self.with_basmala(surah, recording)
+            return recording
+        return file if file.exists() else sys.exit(f"{file} is missing. Run join_pages.py first.")
+
+    def with_basmala(self, surah: int, recording: Path) -> Path:
+        """Put his basmala from another surah before this one."""
+        file = self.build / "sources" / f"{surah:03d}-with-basmala.flac"
+        if not file.exists():
+            clip = self.settings["basmala"]
+            command = [FFMPEG, "-v", "error", "-y", "-ss", f"{clip['start_ms']}ms", "-to", f"{clip['end_ms']}ms"]
+            command += ["-i", self.audio(clip["surah"]), "-i", recording, "-filter_complex"]
+            command += ["[0:a]apad=pad_dur=500ms[basmala];[basmala][1:a]concat=v=0:a=1", "-fflags", "+bitexact"]
+            partial = file.with_suffix(".part.flac")
+            subprocess.run([*command, partial], check=True)
+            partial.replace(file)
+        return file
+
+    def audio_file(self, surah: int) -> Path:
+        extension = "mp3" if "audio_url" in self.settings else "flac"
+        return self.build / "sources" / f"{surah:03d}.{extension}"
+
+    def page(self, page: int) -> Path:
+        return fetch(self.settings["pages_url"].format(page=page), self.build / "pages" / f"{page:03d}.mp3")
 
     def verse_times(self, surah: int) -> Path:
-        url = self.settings["verse_times_url"].format(surah=surah)
-        return fetch(url, self.build / "sources" / f"{surah:03d}.json")
+        file = self.verse_times_file(surah)
+        if "verse_times_url" in self.settings:
+            return fetch(self.settings["verse_times_url"].format(surah=surah), file)
+        return file if file.exists() else sys.exit(f"{file} is missing. Run find_verse_times.py first.")
+
+    def verse_times_file(self, surah: int) -> Path:
+        return self.build / "sources" / f"{surah:03d}.json"
 
     def stops_file(self, surah: int) -> Path:
         return self.folder / "stops" / f"{surah:03d}.json"

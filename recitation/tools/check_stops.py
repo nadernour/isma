@@ -1,4 +1,5 @@
 """Check the stops without listening to them: does every phrase end where a word ends, and in the right verse?
+And does he recite every word?
 
 A speech recognition model writes down what it hears in every phrase, and that is compared with the text of
 the Quran. The phrases that don't fit go to build/RECITER/odd_phrases.txt. Look at each of them: the model
@@ -36,7 +37,8 @@ LETTER_NAMES = {
 
 LEAD_MS = 150
 TAIL_MS = 250
-LONGEST_CLIP_MS = 29_950  # the model listens to 30 seconds at most
+DIFFERENT_LETTERS = 16  # so many letters in a row that hardly fit are missing words
+LONGEST_CLIP_MS = 29_950  # the model listens to 30 seconds at most, so longer phrases are cut into parts
 
 
 def main() -> None:
@@ -112,20 +114,24 @@ def load_nvidia_libraries() -> None:
 def listen(model, samples: np.ndarray, phrases: list[Phrase]) -> dict[str, str]:
     duration_ms = len(samples) // SAMPLES_PER_MS
     clips = []
-    for phrase in phrases:
+    phrase_of_clip = []
+    for index, phrase in enumerate(phrases):
         start_ms = max(0, phrase.start_ms - LEAD_MS)
-        end_ms = min(duration_ms, phrase.end_ms + TAIL_MS, start_ms + LONGEST_CLIP_MS)
-        clips.append({"start": start_ms / 1000, "end": end_ms / 1000})
+        end_ms = min(duration_ms, phrase.end_ms + TAIL_MS)
+        parts = (end_ms - start_ms) // LONGEST_CLIP_MS + 1
+        edges = np.linspace(start_ms, end_ms, parts + 1) / 1000
+        clips += [{"start": float(start), "end": float(end)} for start, end in zip(edges, edges[1:])]
+        phrase_of_clip += [index] * parts
     # The model takes the length of the sound for the limit of all clips together, with a gap for each
     sound = np.pad(samples.astype(np.float32) / 32768, (0, (len(clips) + 4) * 500 * SAMPLES_PER_MS))
     segments, _ = model.transcribe(
         sound, language="ar", beam_size=5, temperature=0, condition_on_previous_text=False,
         vad_filter=False, clip_timestamps=clips, batch_size=16,
     )  # fmt: skip
-    texts = [""] * len(clips)
+    texts = [""] * len(phrases)
     for segment in segments:
         nearest = min(range(len(clips)), key=lambda index: abs(clips[index]["start"] - segment.start))
-        texts[nearest] += segment.text
+        texts[phrase_of_clip[nearest]] += f" {segment.text}"
     return {key(phrase): text.strip() for phrase, text in zip(phrases, texts)}
 
 
@@ -142,6 +148,9 @@ def find_odd_phrases(reciter_name: str, surah: int) -> list[str]:
     in_text = align("".join(heard), text)
 
     odd = []
+    for start, end in find_missing_parts("".join(heard), text):
+        verses = sorted({words[min(bisect_left(word_ends, letter + 1), len(words) - 1)][0] for letter in (start, end - 1)})
+        odd.append(f"Surah {surah}, verse {verses}: nobody recites this\n  text:  {text[start:end]}\n")
     letters = 0
     for index, phrase in enumerate(phrases):
         letters += len(heard[index])
@@ -186,6 +195,27 @@ def simplify(text: str) -> str:
     text = re.sub("[\u0622\u0623\u0625\u0671]", "\u0627", text)
     text = text.translate(str.maketrans("ىةؤئ", "يهوي"))
     return re.sub("[^\u0621-\u064a ]", "", text)
+
+
+def find_missing_parts(heard: str, text: str) -> list[tuple[int, int]]:
+    """Return where hardly any letter of the text was heard for a while. A few always fit by chance.
+
+    What he says twice is no problem: after a stop, reciters go back a few words to connect the meaning.
+    """
+    fits = np.zeros(len(text))
+    for block in Levenshtein.opcodes(heard, text):
+        if block.tag == "equal":
+            fits[block.dest_start : block.dest_end] = 1
+    parts: list[tuple[int, int]] = []
+    size = DIFFERENT_LETTERS
+    if len(fits) < size:
+        return parts
+    for start in np.flatnonzero(np.convolve(fits, np.ones(size), "valid") <= size // 4).tolist():
+        if parts and start <= parts[-1][1]:
+            parts[-1] = (parts[-1][0], start + size)
+        else:
+            parts.append((start, start + size))
+    return parts
 
 
 def align(heard: str, text: str) -> list[int]:
