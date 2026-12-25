@@ -46,6 +46,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -58,6 +59,8 @@ import app.isma.data.DownloadState
 import app.isma.data.Reciter
 import app.isma.data.Surah
 import app.isma.data.reciters
+import app.isma.openPrivacyPolicy
+import app.isma.writeToDeveloper
 
 /** Lists all surahs. A tap downloads a surah, or opens it when it is on the phone. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -194,6 +197,7 @@ fun SurahListScreen(
 /** What is rarely needed. The app speaks the language of the phone until the user switches it. */
 @Composable
 private fun MoreMenu(onLanguageSwitch: () -> Unit) {
+    val context = LocalContext.current
     var isOpen by rememberSaveable { mutableStateOf(false) }
     Box {
         IconButton(onClick = { isOpen = true }) {
@@ -205,16 +209,19 @@ private fun MoreMenu(onLanguageSwitch: () -> Unit) {
             shape = MaterialTheme.shapes.large,
             containerColor = MaterialTheme.colorScheme.surfaceBright, // The list has this color too
         ) {
-            DropdownMenuItem(
-                text = { Text(stringResource(R.string.other_language_name)) },
-                onClick = {
-                    isOpen = false
-                    onLanguageSwitch()
-                },
-                leadingIcon = {
-                    Icon(painterResource(R.drawable.ic_language), contentDescription = null)
-                },
-            )
+            val item = @Composable { icon: Int, text: Int, onClick: () -> Unit ->
+                DropdownMenuItem(
+                    text = { Text(stringResource(text)) },
+                    onClick = {
+                        isOpen = false
+                        onClick()
+                    },
+                    leadingIcon = { Icon(painterResource(icon), contentDescription = null) },
+                )
+            }
+            item(R.drawable.ic_language, R.string.other_language_name, onLanguageSwitch)
+            item(R.drawable.ic_mail, R.string.contact_us, context::writeToDeveloper)
+            item(R.drawable.ic_privacy, R.string.privacy_policy, context::openPrivacyPolicy)
         }
     }
 }

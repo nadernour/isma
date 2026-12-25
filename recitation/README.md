@@ -60,6 +60,7 @@ Add numbers to the first three to work on some surahs only, for example `find_st
    | `surahs_with_opening` | Surahs that he opens with "a'udhu billah", which is left out because it isn't part of the Quran |
    | `late_verse_times` | Corrections, where the published times don't fit the recording |
    | `opus_kbps` | The size of the sound. In a listening test with al-Minshawi, 32 was the smallest that sounded like the original; 24 had a trace of noise, and 16 clearly had noise |
+   | `opus_highest_hz` | Leaves out the sound above this pitch, which can be 4000, 6000, 8000, 12000 or 20000. For al-Husary, 24 with 12000 sounded the same as 32; the other recordings lost quality |
    | `quiet_db` | How much quieter than his voice a stop is |
    | `shortest_stop_ms`, `shortest_stop_after_verse_ms` | How long it is at least. A slow reciter also holds doubled letters, so a stop inside a word in `odd_phrases.txt` means that this is too short, or that the two phrases must be joined by hand |
 

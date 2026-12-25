@@ -1,6 +1,6 @@
 {
   "name": "Mahmoud Khalil al-Husary, murattal",
-  "release": "sound-husary-v1",
+  "release": "sound-husary-v2",
   "audio_url": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/{surah:03d}.mp3",
   "verse_times_url": "https://www.mp3quran.net/api/v3/ayat_timing?surah={surah}&read=118",
   "surahs_with_opening": [
@@ -14,7 +14,8 @@
     18
   ],
   "late_verse_times": {},
-  "opus_kbps": 32,
+  "opus_kbps": 24,
+  "opus_highest_hz": 12000,
   "quiet_db": 20,
   "shortest_stop_ms": 600,
   "shortest_stop_after_verse_ms": 300
