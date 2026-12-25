@@ -55,7 +55,7 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
     }
     val activity = LocalActivity.current
     val otherLanguage = stringResource(R.string.other_language)
-    // Kept here, so the list looks the same after a practice. With a taller title, the surah could be out of sight.
+    // Kept here, so the list is where the user left it after a practice
     val listState = rememberLazyListState()
     val hasTwoPanes = LocalWindowInfo.current.containerDpSize.width >= TwoPanesMinWidth
 

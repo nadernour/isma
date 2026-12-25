@@ -6,15 +6,12 @@ import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.util.UnstableApi
-import androidx.media3.datasource.FileDataSource
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.Renderer
 import androidx.media3.exoplayer.RenderersFactory
 import androidx.media3.exoplayer.audio.MediaCodecAudioRenderer
 import androidx.media3.exoplayer.mediacodec.MediaCodecSelector
-import androidx.media3.exoplayer.source.ClippingMediaSource
-import androidx.media3.exoplayer.source.MediaSource
-import androidx.media3.exoplayer.source.ProgressiveMediaSource
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.extractor.Extractor
 import androidx.media3.extractor.ExtractorsFactory
 import androidx.media3.extractor.ogg.OggExtractor
@@ -39,7 +36,7 @@ fun MediaItem.Builder.setForListening(recitedMs: Long): MediaItem.Builder =
 /**
  * Creates a player for the sound files of the phrases.
  *
- * It supports nothing but audio in Ogg files on the phone. Without this limit the app would be
+ * It supports nothing but audio in Ogg files. Without this limit the app would be
  * larger, see https://developer.android.com/media/media3/exoplayer/shrinking.
  */
 @OptIn(UnstableApi::class)
@@ -49,32 +46,15 @@ fun createPhrasePlayer(context: Context): ExoPlayer {
             MediaCodecAudioRenderer(context, MediaCodecSelector.DEFAULT, handler, audioListener),
         )
     }
-    val oggFiles = ProgressiveMediaSource.Factory(
-        FileDataSource.Factory(),
-        ExtractorsFactory { arrayOf<Extractor>(OggExtractor()) },
-    )
+    val oggFiles = ExtractorsFactory { arrayOf<Extractor>(OggExtractor()) }
     val speech = AudioAttributes.Builder()
         .setUsage(C.USAGE_MEDIA)
         .setContentType(C.AUDIO_CONTENT_TYPE_SPEECH)
         .build()
-    return ExoPlayer.Builder(context, audioOnly, PhraseSourceFactory(oggFiles))
+    return ExoPlayer.Builder(context, audioOnly, DefaultMediaSourceFactory(context, oggFiles))
         .setAudioAttributes(speech, /* handleAudioFocus = */ true)
         .setHandleAudioBecomingNoisy(true)
         .setWakeMode(C.WAKE_MODE_LOCAL)
         .setMaxSeekToPreviousPositionMs(JUST_STARTED_MS)
         .build()
-}
-
-/** Ends the phrases where their items say, which [ProgressiveMediaSource] doesn't do by itself. */
-@OptIn(UnstableApi::class)
-private class PhraseSourceFactory(
-    private val files: MediaSource.Factory,
-) : MediaSource.Factory by files {
-    override fun createMediaSource(mediaItem: MediaItem): MediaSource {
-        val file = files.createMediaSource(mediaItem)
-        if (!mediaItem.isForListening) return file
-        return ClippingMediaSource.Builder(file)
-            .setEndPositionMs(mediaItem.clippingConfiguration.endPositionMs)
-            .build()
-    }
 }
