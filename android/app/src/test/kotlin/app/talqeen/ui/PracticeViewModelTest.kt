@@ -101,7 +101,7 @@ private class FakePracticePlayer : PracticePlayer {
         calls += "reload $surah" + if (keepPlaying) " and keep playing" else ""
     }
 
-    override suspend fun unload(reciter: String, surah: Int) = Unit
+    override suspend fun unload(reciter: String, surahs: Set<Int>) = Unit
 
     override suspend fun playOrPause() = Unit
 

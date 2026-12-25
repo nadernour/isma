@@ -42,8 +42,8 @@ interface PracticePlayer {
     /** Loads the practice of a surah again, after the user has chosen something else. */
     suspend fun reload(surah: Int, keepPlaying: Boolean = false)
 
-    /** Stops playing a surah before it is deleted. */
-    suspend fun unload(reciter: String, surah: Int)
+    /** Stops playing these surahs before they are deleted. */
+    suspend fun unload(reciter: String, surahs: Set<Int>)
 
     suspend fun playOrPause()
 
@@ -86,8 +86,8 @@ class MediaControllerPracticePlayer(
         load(surah)
     }
 
-    override suspend fun unload(reciter: String, surah: Int) = withController {
-        fun isIn(item: MediaItem) = item.mediaId.startsWith("$reciter/$surah/")
+    override suspend fun unload(reciter: String, surahs: Set<Int>) = withController {
+        fun isIn(item: MediaItem) = surahs.any { item.mediaId.startsWith("$reciter/$it/") }
         val items = (0..<mediaItemCount).filter { isIn(getMediaItemAt(it)) }
         if (currentMediaItem?.let(::isIn) == true) {
             pause()

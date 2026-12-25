@@ -42,7 +42,7 @@ class RecitationFiles(private val folder: File) {
 
     /** How many bytes there is still room for. Android clears caches by itself when it gets low. */
     @get:SuppressLint("UsableSpace")
-    val freeSpace: Long get() = folder.usableSpace
+    val freeSpace: Long get() = folder.also(File::mkdirs).usableSpace // 0 without the folder
 
     /**
      * Unpacks a downloaded archive and deletes it, even if it turns out to be damaged.

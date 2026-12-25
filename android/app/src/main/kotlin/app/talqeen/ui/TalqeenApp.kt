@@ -66,6 +66,7 @@ private fun TalqeenApp(uiState: SurahListUiState, viewModel: SurahListViewModel)
             reciters = reciters,
             reciter = uiState.reciter,
             surahs = uiState.surahs,
+            downloadOfAll = uiState.downloadOfAll,
             openSurah = openSurah.takeIf { hasTwoPanes },
             onReciterChange = viewModel::setReciter,
             onLanguageSwitch = {
@@ -75,7 +76,9 @@ private fun TalqeenApp(uiState: SurahListUiState, viewModel: SurahListViewModel)
             onOpen = { openSurah = it.number },
             onDownload = viewModel::download,
             onCancelDownload = viewModel::cancelDownload,
-            onDeleteDownload = viewModel::deleteDownload,
+            onDownloadAll = viewModel::downloadAll,
+            onCancelDownloadOfAll = viewModel::cancelDownloadOfAll,
+            onDeleteDownloads = viewModel::deleteDownloads,
             modifier = modifier,
             listState = listState,
             topBarState = topBarState,

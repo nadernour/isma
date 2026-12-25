@@ -13,9 +13,15 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeDown
 import androidx.compose.ui.test.waitUntilAtLeastOneExists
+import androidx.compose.ui.test.waitUntilDoesNotExist
 import androidx.test.platform.app.InstrumentationRegistry
+import app.talqeen.data.Reciter
 import app.talqeen.data.surahName
 import java.io.ByteArrayOutputStream
 
@@ -61,9 +67,21 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
         compose.onNodeWithContentDescription(text(button)).performClick()
     }
 
+    /** The name of the reciter is above the list, and in the sheet that it opens. */
+    fun chooseReciter(from: Reciter, to: Reciter) {
+        compose.onNode(hasScrollToNodeAction()).performTouchInput { swipeDown() } // Shows the name
+        waitFor(hasText(text(from.name)) and hasClickAction())
+        compose.onNode(hasText(text(from.name)) and hasClickAction()).performClick()
+        waitForText(to.name)
+        compose.onNodeWithText(text(to.name)).performClick()
+        compose.waitUntilDoesNotExist(hasText(text(from.name)), TIMEOUT_MS)
+    }
+
     fun chooseMode(@StringRes mode: Int) {
         // The word is in the ring as well
-        compose.onNode(hasText(text(mode)) and hasClickAction()).performClick()
+        val button = hasText(text(mode)) and hasClickAction()
+        waitFor(button) // A sheet that is just closing can still cover it
+        compose.onNode(button).performScrollTo().performClick()
     }
 
     fun waitFor(matcher: SemanticsMatcher) =

@@ -5,7 +5,9 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import app.talqeen.data.DownloadState
 import app.talqeen.data.Reciter
+import app.talqeen.data.reciters
 import app.talqeen.ui.SurahListScreen
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -17,8 +19,7 @@ class ReciterTest {
 
     private val name = testApp.getString(testReciter.name)
 
-    // It borrows another text for its name, because the app has only one reciter so far
-    private val other = testReciter.copy(id = "other", name = R.string.basmala)
+    private val other = reciters[1]
 
     @Test
     fun anotherReciterCanBeChosen() {
@@ -45,13 +46,16 @@ class ReciterTest {
                 reciters = reciters,
                 reciter = testReciter,
                 surahs = emptyList(),
+                downloadOfAll = DownloadState.Missing,
                 openSurah = null,
                 onReciterChange = onReciterChange,
                 onLanguageSwitch = {},
                 onOpen = {},
                 onDownload = {},
                 onCancelDownload = {},
-                onDeleteDownload = {},
+                onDownloadAll = {},
+                onCancelDownloadOfAll = {},
+                onDeleteDownloads = {},
             )
         }
 }

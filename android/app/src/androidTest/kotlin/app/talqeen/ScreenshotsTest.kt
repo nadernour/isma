@@ -4,6 +4,7 @@ import android.content.res.Configuration
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
@@ -62,6 +63,16 @@ class ScreenshotsTest {
             steps.waitForText(R.string.app_name)
             takePicture("$name-1-surahs")
 
+            steps.press(R.string.more_options)
+            takePicture("$name-8-more-options")
+            Espresso.pressBack()
+            compose.waitForIdle()
+
+            compose.onNodeWithText(steps.text(testReciter.name)).performClick()
+            takePicture("$name-9-reciters")
+            Espresso.pressBack()
+            compose.waitForIdle()
+
             steps.downloadTestSurahFromList()
             steps.scrollPastTestSurah()
             steps.press(R.string.remove_download)
@@ -76,12 +87,12 @@ class ScreenshotsTest {
             steps.press(R.string.pause)
             takePicture("$name-3-your-turn")
 
-            compose.onNodeWithText(steps.text(R.string.practised_verses)).performClick()
+            compose.onNodeWithText(steps.text(R.string.practised_verses)).performScrollTo().performClick()
             takePicture("$name-4-verses")
             Espresso.pressBack()
             compose.waitForIdle()
 
-            compose.onNodeWithText(steps.text(R.string.long_phrases)).performClick()
+            compose.onNodeWithText(steps.text(R.string.long_phrases)).performScrollTo().performClick()
             takePicture("$name-5-long-phrases")
             Espresso.pressBack()
             compose.waitForIdle()

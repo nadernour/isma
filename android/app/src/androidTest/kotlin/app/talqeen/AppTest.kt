@@ -10,10 +10,15 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.waitUntilDoesNotExist
 import androidx.test.core.app.ActivityScenario
+import app.talqeen.data.reciters
 import app.talqeen.data.surahName
 import kotlin.test.Test
+import kotlin.test.assertEquals
 import kotlin.test.assertFalse
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import org.junit.Rule
 
 @OptIn(ExperimentalTestApi::class)
@@ -73,6 +78,57 @@ class AppTest {
         press(R.string.play)
         waitForText(R.string.your_turn)
         press(R.string.pause)
+    }
+
+    @Test
+    fun allSurahsAreDownloadedAndRemoved() = with(steps) {
+        waitForText(R.string.download_all)
+        compose.onNodeWithText(text(R.string.remove_all)).assertDoesNotExist()
+
+        compose.onNodeWithText(text(R.string.download_all)).performClick()
+        waitForText(R.string.not_now)
+        compose.onNodeWithText(text(R.string.not_now)).performClick()
+        waitForText(R.string.download_all)
+
+        compose.onNodeWithText(text(R.string.download_all)).performClick()
+        waitForText(R.string.download)
+        compose.onNodeWithText(text(R.string.download)).performClick()
+        val folder = testApp.noBackupFilesDir.resolve("recitation/${testReciter.id}")
+        compose.waitUntil(120_000) { folder.list().orEmpty().toSet() == (1..114).map(Int::toString).toSet() }
+        waitForText(R.string.remove_all)
+        compose.waitUntilDoesNotExist(hasText(text(R.string.download_all)), 20_000)
+
+        compose.onNodeWithText(text(R.string.remove_all)).performClick()
+        waitForText(R.string.remove)
+        compose.onNodeWithText(text(R.string.remove)).performClick()
+        waitForText(R.string.download_all)
+        compose.waitUntilDoesNotExist(hasText(text(R.string.remove_all)), 20_000)
+        assertEquals(emptyList(), folder.list().orEmpty().toList())
+    }
+
+    @Test
+    fun everyReciterHasHisOwnDownloads() = with(steps) {
+        openTestSurah()
+        press(R.string.play)
+        waitFor(hasContentDescription(text(R.string.pause)))
+        val back = compose.onAllNodesWithContentDescription(text(R.string.back))
+        if (back.fetchSemanticsNodes().isNotEmpty()) {
+            back[0].performClick()
+            compose.waitUntilDoesNotExist(hasContentDescription(text(R.string.back)), 20_000)
+        }
+
+        chooseReciter(from = testReciter, to = reciters[1])
+        compose.waitUntilDoesNotExist(downloadedSurah, 20_000)
+        val player = testApp.container.practicePlayer
+        runBlocking(Dispatchers.Main) {
+            withTimeout(20_000) { player.state.first { it?.isPlaying != true } }
+        }
+        downloadTestSurahFromList()
+        val path = "/${reciters[1].release}/$TEST_SURAH.zip"
+        assertEquals(path, testApp.server.requestedPaths.last())
+
+        chooseReciter(from = reciters[1], to = testReciter)
+        waitFor(downloadedSurah or hasContentDescription(text(R.string.play)))
     }
 
     @Test
