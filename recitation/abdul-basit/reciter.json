@@ -1,0 +1,14 @@
+{
+  "name": "Abdul Basit Abdul Samad, murattal",
+  "release": "sound-abdul-basit-v1",
+  "audio_url": "https://download.quranicaudio.com/quran/abdul_basit_murattal/{surah:03d}.mp3",
+  "verse_times_url": "https://www.mp3quran.net/api/v3/ayat_timing?surah={surah}&read=53",
+  "surahs_with_opening": [1, 8, 9, 11, 16, 20, 25, 30, 34, 38, 41, 45, 51, 58, 67, 78],
+  "surahs_without_basmala": [36],
+  "basmala": {"surah": 37, "start_ms": 130, "end_ms": 3600},
+  "late_verse_times": {},
+  "opus_kbps": 32,
+  "quiet_db": 20,
+  "shortest_stop_ms": 500,
+  "shortest_stop_after_verse_ms": 300
+}

@@ -2,7 +2,7 @@
 
 Its name means "listen, repeat". The project itself is called Isma.
 
-An Android app for memorizing the Quran with a great sheikh: Muhammad Siddiq al-Minshawi, Mahmoud Khalil al-Husary, Ali Jaber or Muhammad Ayyub. He recites a phrase, then the app is silent for as long as he needed, so that you can recite it back.
+An Android app for memorizing the Quran with a great sheikh: Muhammad Siddiq al-Minshawi, Mahmoud Khalil al-Husary, Abdul Basit Abdul Samad, Ali Jaber or Muhammad Ayyub. He recites a phrase, then the app is silent for as long as he needed, so that you can recite it back.
 
 - **His own stops.** A phrase ends only where he stops in his recording, so its last word always sounds the way it should at a stop.
 - **Long phrases are not cut.** They are practised three times instead. You choose how often, and what counts as long.

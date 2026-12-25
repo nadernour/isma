@@ -49,11 +49,6 @@ android {
         }
     }
 
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-
     bundle {
         // The app has its own switch, so every phone needs both languages
         language { enableSplit = false }

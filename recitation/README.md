@@ -61,7 +61,7 @@ Add numbers to the first three to work on some surahs only, for example `find_st
    | `late_verse_times` | Corrections, where the published times don't fit the recording |
    | `opus_kbps` | The size of the sound. In a listening test with al-Minshawi, 32 was the smallest that sounded like the original; 24 had a trace of noise, and 16 clearly had noise |
    | `quiet_db` | How much quieter than his voice a stop is |
-   | `shortest_stop_ms`, `shortest_stop_after_verse_ms` | How long it is at least |
+   | `shortest_stop_ms`, `shortest_stop_after_verse_ms` | How long it is at least. A slow reciter also holds doubled letters, so a stop inside a word in `odd_phrases.txt` means that this is too short, or that the two phrases must be joined by hand |
 
 2. Start with a few surahs, such as 1, 55 and 78: find the stops, check them, cut the sound and listen to it. Change the settings until the stops are right. Compare the sound with the recording too.
 3. Do the whole Quran, look at every odd phrase, and publish.

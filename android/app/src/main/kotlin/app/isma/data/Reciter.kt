@@ -33,6 +33,12 @@ val reciters = listOf(
         downloadBytes = R.array.download_bytes_husary,
     ),
     Reciter(
+        id = "abdul-basit",
+        name = R.string.abdul_basit,
+        release = "sound-abdul-basit-v1",
+        downloadBytes = R.array.download_bytes_abdul_basit,
+    ),
+    Reciter(
         id = "ali-jaber",
         name = R.string.ali_jaber,
         release = "sound-ali-jaber-v1",
