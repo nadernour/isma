@@ -39,11 +39,14 @@ def main() -> None:
     args = parser.parse_args()
 
     reciter = Reciter(args.reciter)
+    options = ["-b:a", f"{reciter.settings['opus_kbps']}k", *OPUS_OPTIONS]
+    if "opus_highest_hz" in reciter.settings:
+        options += ["-cutoff", str(reciter.settings["opus_highest_hz"])]
     for surah in args.surahs:
         phrases = reciter.read_stops(surah)
         archive = reciter.archive(surah)
         archive.parent.mkdir(parents=True, exist_ok=True)
-        write_archive(archive, phrases, decode(reciter.audio(surah), SOUND_SAMPLES_PER_MS), reciter.settings["opus_kbps"])
+        write_archive(archive, phrases, decode(reciter.audio(surah), SOUND_SAMPLES_PER_MS), options)
         print(f"Surah {surah}: {len(phrases)} phrases, {archive.stat().st_size / 1e6:.1f} MB", flush=True)
 
     archives = [reciter.archive(surah) for surah in SURAHS]
@@ -52,10 +55,10 @@ def main() -> None:
         write_sizes(reciter.build / f"{name}.xml", name, archives)
 
 
-def write_archive(archive: Path, phrases: list[Phrase], samples: np.ndarray, kbps: int) -> None:
+def write_archive(archive: Path, phrases: list[Phrase], samples: np.ndarray, options: list[str]) -> None:
     padded = np.pad(samples, (LEAD_MS * SOUND_SAMPLES_PER_MS, TAIL_MS * SOUND_SAMPLES_PER_MS))
     with ThreadPoolExecutor(os.cpu_count()) as pool:
-        clips = list(pool.map(lambda phrase: encode(practice_clip(padded, phrase), kbps), phrases))
+        clips = list(pool.map(lambda phrase: encode(practice_clip(padded, phrase), options), phrases))
     partial = archive.with_suffix(".part")
     with zipfile.ZipFile(partial, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as target:
         target.writestr("phrases.txt", describe(phrases))
@@ -76,10 +79,10 @@ def practice_clip(padded: np.ndarray, phrase: Phrase) -> np.ndarray:
     return clip
 
 
-def encode(clip: np.ndarray, kbps: int) -> bytes:
+def encode(clip: np.ndarray, options: list[str]) -> bytes:
     command = [FFMPEG, "-v", "error", "-f", "s16le", "-ar", str(SOUND_SAMPLES_PER_MS * 1000), "-ac", "1", "-i", "-"]
     # Without "bitexact" every run would put other random numbers into the files
-    command += ["-c:a", "libopus", "-b:a", f"{kbps}k", *OPUS_OPTIONS, "-fflags", "+bitexact", "-f", "ogg", "-"]
+    command += ["-c:a", "libopus", *options, "-fflags", "+bitexact", "-f", "ogg", "-"]
     return subprocess.run(command, input=clip.tobytes(), capture_output=True, check=True).stdout
 
 
