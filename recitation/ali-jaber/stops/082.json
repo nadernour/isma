@@ -1,0 +1,15 @@
+{
+  "audio_sha256": "53c8a860557ad41916d40a9ed4202cbd256b7aa297a6c0e64483539a6f5ac3ae",
+  "phrases": [
+    {"verses": [0, 0], "start_ms": 940, "end_ms": 4820},
+    {"verses": [1, 5], "start_ms": 6010, "end_ms": 23440},
+    {"verses": [6, 8], "start_ms": 25330, "end_ms": 41380},
+    {"verses": [9, 12], "start_ms": 42860, "end_ms": 56120},
+    {"verses": [13, 13], "start_ms": 57300, "end_ms": 61100},
+    {"verses": [14, 15], "start_ms": 61770, "end_ms": 69430},
+    {"verses": [16, 16], "start_ms": 70940, "end_ms": 75760},
+    {"verses": [17, 18], "start_ms": 76500, "end_ms": 85090},
+    {"verses": [19, 19], "start_ms": 85930, "end_ms": 91480},
+    {"verses": [19, 19], "start_ms": 92010, "end_ms": 95610}
+  ]
+}

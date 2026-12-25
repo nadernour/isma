@@ -1,0 +1,23 @@
+{
+  "audio_sha256": "8d23d2de9ced7068e6691c5e0e2ba9e2a6e5031129f9e2da122a6753d1355955",
+  "phrases": [
+    {"verses": [0, 0], "start_ms": 490, "end_ms": 6530},
+    {"verses": [1, 1], "start_ms": 8360, "end_ms": 13450},
+    {"verses": [2, 2], "start_ms": 14880, "end_ms": 20760},
+    {"verses": [3, 3], "start_ms": 21890, "end_ms": 25450},
+    {"verses": [4, 4], "start_ms": 26600, "end_ms": 35090},
+    {"verses": [5, 5], "start_ms": 36940, "end_ms": 44110},
+    {"verses": [6, 6], "start_ms": 45660, "end_ms": 52250},
+    {"verses": [7, 7], "start_ms": 53510, "end_ms": 61480},
+    {"verses": [8, 8], "start_ms": 62900, "end_ms": 69350},
+    {"verses": [9, 9], "start_ms": 72210, "end_ms": 76800},
+    {"verses": [10, 10], "start_ms": 78520, "end_ms": 86440},
+    {"verses": [11, 11], "start_ms": 89010, "end_ms": 94000},
+    {"verses": [12, 12], "start_ms": 95850, "end_ms": 99740},
+    {"verses": [13, 13], "start_ms": 101590, "end_ms": 106650},
+    {"verses": [14, 14], "start_ms": 108830, "end_ms": 112030},
+    {"verses": [15, 15], "start_ms": 113710, "end_ms": 119200},
+    {"verses": [16, 16], "start_ms": 120590, "end_ms": 123820},
+    {"verses": [17, 17], "start_ms": 125080, "end_ms": 133020}
+  ]
+}
