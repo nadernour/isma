@@ -1,6 +1,6 @@
 # Isma Raddid (اسمع ردد)
 
-Its name means "listen, repeat". The project itself is called Talqeen.
+Its name means "listen, repeat". The project itself is called Isma.
 
 An Android app for memorizing the Quran with a great sheikh: Muhammad Siddiq al-Minshawi, Mahmoud Khalil al-Husary, Ali Jaber or Muhammad Ayyub. He recites a phrase, then the app is silent for as long as he needed, so that you can recite it back.
 
@@ -16,4 +16,4 @@ An Android app for memorizing the Quran with a great sheikh: Muhammad Siddiq al-
 - [android/](android/README.md): the app, its tests, and one script to build, run and test it
 - [recitation/](recitation/README.md): where the sheikh stops, and the tools that find the stops, check them, cut the sound and publish it
 
-The two are separate. The app only needs the finished sound files, which it downloads from the [releases](https://github.com/nadernour/talqeen/releases) of this repository.
+The two are separate. The app only needs the finished sound files, which it downloads from the [releases](https://github.com/nadernour/isma/releases) of this repository.

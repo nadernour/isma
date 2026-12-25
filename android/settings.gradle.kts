@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "talqeen"
+rootProject.name = "isma"
 include(":app")

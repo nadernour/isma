@@ -12,21 +12,21 @@ val localProperties = Properties().apply {
 val signingKey: String? = localProperties.getProperty("signing.storeFile")
 
 android {
-    namespace = "app.talqeen"
+    namespace = "app.isma"
     compileSdk {
         version = release(37) { minorApiLevel = 1 }
     }
 
     defaultConfig {
-        applicationId = "app.talqeen"
+        applicationId = "app.isma"
         minSdk = 24
         // Android 17 can silence apps that target it while they play in the background
         targetSdk = 36
         versionCode = 1
         versionName = "0.1.0"
-        testInstrumentationRunner = "app.talqeen.TalqeenTestRunner"
+        testInstrumentationRunner = "app.isma.IsmaTestRunner"
 
-        val soundUrl = providers.gradleProperty("talqeen.soundUrl").get()
+        val soundUrl = providers.gradleProperty("isma.soundUrl").get()
         buildConfigField("String", "SOUND_URL", "\"$soundUrl\"")
     }
 
