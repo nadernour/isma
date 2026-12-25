@@ -37,7 +37,7 @@ Without them, the final version is signed with the test key of your computer. It
 
 ## The code
 
-Everything is in `app/src/main/kotlin/app/talqeen`:
+Everything is in `app/src/main/kotlin/app/isma`:
 
 | Package | What it does |
 | --- | --- |
@@ -56,7 +56,7 @@ Every phrase is a small Opus file with his voice in the first half and silence i
 | On the phone (`app_name` in `strings.xml`) | Isma Raddid | اسمع ردد |
 | In the store | Quran Listen & Repeat | القرآن اسمع ردد |
 
-The project and the package keep the name talqeen. The page in the store is in both languages, and says that the app is for people who speak Arabic and for people who don't.
+The project is called Isma, and the package `app.isma`. The package can never change once the app is in the store. The page in the store is in both languages, and says that the app is for people who speak Arabic and for people who don't.
 
 ## Adding a reciter
 
@@ -79,7 +79,7 @@ python3 -m http.server 8000 --directory build/releases
 An emulator reaches your computer at the address `10.0.2.2`:
 
 ```sh
-./gradlew installDebug -Ptalqeen.soundUrl=http://10.0.2.2:8000/
+./gradlew installDebug -Pisma.soundUrl=http://10.0.2.2:8000/
 ```
 
 A phone reaches it through a USB cable, after `adb reverse tcp:8000 tcp:8000`, at `http://localhost:8000/`.

@@ -29,10 +29,10 @@ from contextlib import contextmanager
 from pathlib import Path
 
 ANDROID = Path(__file__).resolve().parents[1]
-PACKAGE = "app.talqeen"
+PACKAGE = "app.isma"
 APK = "app/build/outputs/apk/{0}/app-{0}.apk"
 TEST_APK = "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
-PICTURES_ON_DEVICE = "/data/local/tmp/talqeen-screenshots"
+PICTURES_ON_DEVICE = "/data/local/tmp/isma-screenshots"
 PHONE = "phone"
 
 # Short name: name of the emulator, its hardware, its system. The project riyad uses the same emulators.
@@ -142,7 +142,7 @@ def take_pictures(device: str, serial: str) -> Path:
     adb(serial, "shell", f"rm -rf {PICTURES_ON_DEVICE} && mkdir {PICTURES_ON_DEVICE}")
     output = adb(
         serial, "shell", "am", "instrument", "-w", "-e", "class", f"{PACKAGE}.ScreenshotsTest",
-        "-e", "screenshots", PICTURES_ON_DEVICE, f"{PACKAGE}.test/{PACKAGE}.TalqeenTestRunner",
+        "-e", "screenshots", PICTURES_ON_DEVICE, f"{PACKAGE}.test/{PACKAGE}.IsmaTestRunner",
     )  # fmt: skip
     folder = ANDROID / "build/screenshots" / device
     shutil.rmtree(folder, ignore_errors=True)
