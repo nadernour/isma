@@ -1,7 +1,15 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
 }
+
+// This file is not in git, because this repository is public
+val localProperties = Properties().apply {
+    rootProject.file("local.properties").takeIf { it.exists() }?.inputStream()?.use(::load)
+}
+val signingKey: String? = localProperties.getProperty("signing.storeFile")
 
 android {
     namespace = "app.talqeen"
@@ -22,11 +30,22 @@ android {
         buildConfigField("String", "SOUND_URL", "\"$soundUrl\"")
     }
 
+    signingConfigs {
+        if (signingKey != null) {
+            create("release") {
+                storeFile = rootProject.file(signingKey)
+                storePassword = localProperties.getProperty("signing.storePassword")
+                keyAlias = localProperties.getProperty("signing.keyAlias")
+                keyPassword = localProperties.getProperty("signing.keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
             optimization { enable = true }
-            // Lets everyone install this version. Google Play needs a private key instead.
-            signingConfig = signingConfigs.getByName("debug")
+            // Without the key of the app, everyone can still build and install their own version
+            signingConfig = signingConfigs.getByName(if (signingKey != null) "release" else "debug")
         }
     }
 
