@@ -4,6 +4,7 @@ import androidx.work.BackoffPolicy
 import androidx.work.Constraints
 import androidx.work.ExistingWorkPolicy
 import androidx.work.NetworkType
+import androidx.work.OneTimeWorkRequest
 import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.WorkInfo
 import androidx.work.WorkManager
@@ -14,6 +15,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.withContext
 
@@ -29,6 +31,14 @@ sealed interface DownloadState {
     data object Ready : DownloadState
 }
 
+/**
+ * The download of all surahs that are missing.
+ *
+ * @property state is [DownloadState.Missing] when there is no such download.
+ * @property surah the number of the surah that is arriving, if there is one.
+ */
+data class DownloadOfAll(val state: DownloadState, val surah: Int? = null)
+
 /** The recitations, which are downloaded surah by surah. */
 class RecitationRepository(
     private val workManager: WorkManager,
@@ -39,32 +49,53 @@ class RecitationRepository(
 
     /** The state of every surah that is not [DownloadState.Missing]. */
     fun downloads(reciter: String): Flow<Map<Int, DownloadState>> =
-        combine(workManager.getWorkInfosByTagFlow(reciter), deletions) { works, _ ->
+        combine(
+            workManager.getWorkInfosByTagFlow(reciter),
+            downloadOfAll(reciter), // It brings new surahs too
+            deletions,
+        ) { works, _, _ ->
             works.associate { it.surah to it.downloadState() } +
                 files.downloadedSurahs(reciter).associateWith { DownloadState.Ready }
         }.flowOn(Dispatchers.IO)
 
+    fun downloadOfAll(reciter: String): Flow<DownloadOfAll> =
+        workManager.getWorkInfosForUniqueWorkFlow("$reciter/all").map { works ->
+            val work = works.firstOrNull() ?: return@map DownloadOfAll(DownloadState.Missing)
+            val surah = work.progress.getInt(SurahDownloadWorker.SURAH_KEY, 0)
+            DownloadOfAll(work.downloadState(), surah.takeIf { it > 0 })
+        }
+
     fun download(reciter: String, surah: Int) {
-        val request = OneTimeWorkRequestBuilder<SurahDownloadWorker>()
+        val request = request(reciter, surah).addTag(reciter).addTag(surah.toString()).build()
+        workManager.enqueueUniqueWork("$reciter/$surah", ExistingWorkPolicy.KEEP, request)
+    }
+
+    fun downloadAll(reciter: String) {
+        val request = request(reciter, SurahDownloadWorker.ALL_SURAHS).build()
+        workManager.enqueueUniqueWork("$reciter/all", ExistingWorkPolicy.KEEP, request)
+    }
+
+    private fun request(reciter: String, surah: Int): OneTimeWorkRequest.Builder =
+        OneTimeWorkRequestBuilder<SurahDownloadWorker>()
             .setInputData(SurahDownloadWorker.input(reciter, surah))
-            .addTag(reciter)
-            .addTag(surah.toString())
             .setConstraints(Constraints(requiredNetworkType = NetworkType.CONNECTED))
             .setBackoffCriteria(
                 BackoffPolicy.LINEAR,
                 WorkRequest.MIN_BACKOFF_MILLIS,
                 TimeUnit.MILLISECONDS,
             )
-            .build()
-        workManager.enqueueUniqueWork("$reciter/$surah", ExistingWorkPolicy.KEEP, request)
-    }
 
     fun cancelDownload(reciter: String, surah: Int) {
         workManager.cancelUniqueWork("$reciter/$surah")
     }
 
-    suspend fun delete(reciter: String, surah: Int) {
-        withContext(Dispatchers.IO) { files.delete(reciter, surah) }
+    fun cancelDownloadOfAll(reciter: String) {
+        workManager.cancelUniqueWork("$reciter/all")
+    }
+
+    suspend fun delete(reciter: String, surahs: Set<Int>) {
+        withContext(Dispatchers.IO) { surahs.forEach { files.delete(reciter, it) } }
+        workManager.pruneWork() // A download that failed for lack of space may work now
         deletions.update { it + 1 }
     }
 

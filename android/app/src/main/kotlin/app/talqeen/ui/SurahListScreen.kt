@@ -1,11 +1,16 @@
 package app.talqeen.ui
 
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.plus
 import androidx.compose.foundation.layout.size
@@ -15,17 +20,22 @@ import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LargeFlexibleTopAppBar
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.ListItemShapes
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedListItem
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
@@ -59,19 +69,26 @@ fun SurahListScreen(
     reciters: List<Reciter>,
     reciter: Reciter,
     surahs: List<SurahUiState>,
+    downloadOfAll: DownloadState,
     openSurah: Int?,
     onReciterChange: (Reciter) -> Unit,
     onLanguageSwitch: () -> Unit,
     onOpen: (Surah) -> Unit,
     onDownload: (Surah) -> Unit,
     onCancelDownload: (Surah) -> Unit,
-    onDeleteDownload: (Surah) -> Unit,
+    onDownloadAll: () -> Unit,
+    onCancelDownloadOfAll: () -> Unit,
+    onDeleteDownloads: (List<Surah>) -> Unit,
     modifier: Modifier = Modifier,
     listState: LazyListState = rememberLazyListState(),
     topBarState: TopAppBarState = rememberTopAppBarState(),
 ) {
     var isChoosingReciter by rememberSaveable { mutableStateOf(false) }
     var surahToDelete by rememberSaveable { mutableStateOf<Int?>(null) }
+    var isAskingToDownloadAll by rememberSaveable { mutableStateOf(false) }
+    var isAskingToDeleteAll by rememberSaveable { mutableStateOf(false) }
+    val (downloaded, missing) = surahs.partition { it.download == DownloadState.Ready }
+        .let { (ready, others) -> ready.map(SurahUiState::surah) to others.map(SurahUiState::surah) }
     val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior(topBarState)
     Scaffold(
         modifier = modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
@@ -84,11 +101,7 @@ fun SurahListScreen(
                         onClick = { isChoosingReciter = true }.takeIf { reciters.size > 1 },
                     )
                 },
-                actions = {
-                    TextButton(onClick = onLanguageSwitch) {
-                        Text(stringResource(R.string.other_language_name))
-                    }
-                },
+                actions = { MoreMenu(onLanguageSwitch) },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.surfaceContainer,
                 ),
@@ -103,6 +116,22 @@ fun SurahListScreen(
             contentPadding = innerPadding + PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
         ) {
+            item(key = "all") {
+                if (downloadOfAll is DownloadState.Downloading) {
+                    DownloadOfAllProgress(
+                        progress = downloadOfAll.progress,
+                        downloadedCount = downloaded.size,
+                        surahCount = surahs.size,
+                        onCancel = onCancelDownloadOfAll,
+                    )
+                } else {
+                    AllSurahsButtons(
+                        failure = downloadOfAll as? DownloadState.Failed,
+                        onDownload = { isAskingToDownloadAll = true }.takeIf { missing.isNotEmpty() },
+                        onDelete = { isAskingToDeleteAll = true }.takeIf { downloaded.isNotEmpty() },
+                    )
+                }
+            }
             itemsIndexed(
                 items = surahs,
                 key = { _, item -> item.surah.number },
@@ -132,29 +161,161 @@ fun SurahListScreen(
     }
     surahToDelete?.let { number ->
         val surah = surahs[number - 1].surah
-        DeleteDialog(
-            surah = surah,
-            onConfirm = {
-                surahToDelete = null
-                onDeleteDownload(surah)
-            },
+        QuestionDialog(
+            question = stringResource(R.string.remove_surah, surahName(number)),
+            explanation = stringResource(R.string.remove_explanation, megabytes(surah.downloadBytes)),
+            yes = stringResource(R.string.remove),
+            no = stringResource(R.string.keep),
+            onYes = { onDeleteDownloads(listOf(surah)) },
             onDismiss = { surahToDelete = null },
+        )
+    }
+    if (isAskingToDeleteAll) {
+        val size = megabytes(downloaded.sumOf(Surah::downloadBytes))
+        QuestionDialog(
+            question = stringResource(R.string.remove_all_question),
+            explanation = stringResource(
+                R.string.remove_all_explanation,
+                stringResource(reciter.name),
+                size,
+            ),
+            yes = stringResource(R.string.remove),
+            no = stringResource(R.string.keep),
+            onYes = { onDeleteDownloads(downloaded) },
+            onDismiss = { isAskingToDeleteAll = false },
+        )
+    }
+    if (isAskingToDownloadAll) {
+        val size = megabytes(missing.sumOf(Surah::downloadBytes))
+        QuestionDialog(
+            question = stringResource(R.string.download_all_question),
+            explanation = stringResource(R.string.download_all_explanation, size),
+            yes = stringResource(R.string.download),
+            no = stringResource(R.string.not_now),
+            onYes = onDownloadAll,
+            onDismiss = { isAskingToDownloadAll = false },
         )
     }
 }
 
+/** What is rarely needed. The app speaks the language of the phone until the user switches it. */
 @Composable
-private fun DeleteDialog(surah: Surah, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+private fun MoreMenu(onLanguageSwitch: () -> Unit) {
+    var isOpen by rememberSaveable { mutableStateOf(false) }
+    Box {
+        IconButton(onClick = { isOpen = true }) {
+            Icon(painterResource(R.drawable.ic_more), stringResource(R.string.more_options))
+        }
+        DropdownMenu(
+            expanded = isOpen,
+            onDismissRequest = { isOpen = false },
+            shape = MaterialTheme.shapes.large,
+            containerColor = MaterialTheme.colorScheme.surfaceBright, // The list has this color too
+        ) {
+            DropdownMenuItem(
+                text = { Text(stringResource(R.string.other_language_name)) },
+                onClick = {
+                    isOpen = false
+                    onLanguageSwitch()
+                },
+                leadingIcon = {
+                    Icon(painterResource(R.drawable.ic_language), contentDescription = null)
+                },
+            )
+        }
+    }
+}
+
+/** A button is there only when it has something to do. */
+@Composable
+private fun AllSurahsButtons(
+    failure: DownloadState.Failed?,
+    onDownload: (() -> Unit)?,
+    onDelete: (() -> Unit)?,
+) {
+    Column(Modifier.padding(bottom = 8.dp)) {
+        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            onDownload?.let { IconTextButton(R.drawable.ic_download, R.string.download_all, it) }
+            onDelete?.let { IconTextButton(R.drawable.ic_delete, R.string.remove_all, it) }
+        }
+        if (failure != null && onDownload != null) {
+            val reason =
+                if (failure.isStorageFull) R.string.all_storage_full else R.string.all_failed
+            Text(
+                text = stringResource(reason),
+                modifier = Modifier.padding(horizontal = 12.dp),
+                color = MaterialTheme.colorScheme.error,
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        }
+    }
+}
+
+@Composable
+private fun IconTextButton(@DrawableRes icon: Int, @StringRes text: Int, onClick: () -> Unit) {
+    TextButton(onClick = onClick, contentPadding = ButtonDefaults.TextButtonWithIconContentPadding) {
+        Icon(painterResource(icon), null, Modifier.size(20.dp))
+        Text(stringResource(text), Modifier.padding(start = 8.dp))
+    }
+}
+
+@Composable
+private fun DownloadOfAllProgress(
+    progress: Float?,
+    downloadedCount: Int,
+    surahCount: Int,
+    onCancel: () -> Unit,
+) {
+    Surface(
+        modifier = Modifier.padding(bottom = 8.dp),
+        shape = MaterialTheme.shapes.large,
+        color = MaterialTheme.colorScheme.primaryContainer,
+    ) {
+        Row(
+            modifier = Modifier.padding(start = 16.dp, end = 4.dp, top = 8.dp, bottom = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(
+                    if (progress == null) {
+                        stringResource(R.string.waiting_for_internet)
+                    } else {
+                        stringResource(R.string.downloading_all, downloadedCount, surahCount)
+                    },
+                )
+                LinearProgressIndicator(progress = { progress ?: 0f }, Modifier.fillMaxWidth())
+            }
+            IconButton(onClick = onCancel) {
+                Icon(painterResource(R.drawable.ic_close), stringResource(R.string.cancel_download))
+            }
+        }
+    }
+}
+
+@Composable
+private fun QuestionDialog(
+    question: String,
+    explanation: String,
+    yes: String,
+    no: String,
+    onYes: () -> Unit,
+    onDismiss: () -> Unit,
+) {
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.remove_surah, surahName(surah.number))) },
-        text = { Text(stringResource(R.string.remove_explanation, megabytes(surah.downloadBytes))) },
+        title = { Text(question) },
+        text = { Text(explanation) },
         confirmButton = {
-            TextButton(onClick = onConfirm) { Text(stringResource(R.string.remove)) }
+            TextButton(
+                onClick = {
+                    onDismiss()
+                    onYes()
+                },
+            ) {
+                Text(yes)
+            }
         },
-        dismissButton = {
-            TextButton(onClick = onDismiss) { Text(stringResource(R.string.keep)) }
-        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(no) } },
     )
 }
 
@@ -195,7 +356,7 @@ private fun SurahItem(
                 is DownloadState.Downloading -> CancelButton(download.progress, onCancelDownload)
                 DownloadState.Ready -> IconButton(onClick = onDeleteDownload) {
                     Icon(
-                        painter = painterResource(R.drawable.ic_downloaded),
+                        painter = painterResource(R.drawable.ic_delete),
                         contentDescription = stringResource(R.string.remove_download),
                     )
                 }
@@ -281,13 +442,16 @@ private fun SurahListPreview() {
             surahs = states.mapIndexed { index, state ->
                 SurahUiState(Surah(index + 1, verseCount = 7, downloadBytes = 900_000), state)
             },
+            downloadOfAll = DownloadState.Missing,
             openSurah = null,
             onReciterChange = {},
             onLanguageSwitch = {},
             onOpen = {},
             onDownload = {},
             onCancelDownload = {},
-            onDeleteDownload = {},
+            onDownloadAll = {},
+            onCancelDownloadOfAll = {},
+            onDeleteDownloads = {},
         )
     }
 }

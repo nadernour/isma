@@ -7,6 +7,9 @@
 
     <!-- The reciters -->
     <string name="minshawi">Muhammad Siddiq al-Minshawi</string>
+    <string name="husary">Mahmoud Khalil al-Husary</string>
+    <string name="ali_jaber">Ali Jaber</string>
+    <string name="ayyub">Muhammad Ayyub</string>
 
     <string name="number" translatable="false">%1$d</string>
 
@@ -28,6 +31,17 @@
     <string name="remove_explanation">This frees about %1$s on your phone. You can download it again at any time.</string>
     <string name="remove">Remove</string>
     <string name="keep">Keep</string>
+    <string name="more_options">More options</string>
+    <string name="download_all">Download all</string>
+    <string name="download_all_question">Download all surahs?</string>
+    <string name="download_all_explanation">This is about %1$s. Wi-Fi is best. After that, everything works without internet.</string>
+    <string name="not_now">Not now</string>
+    <string name="downloading_all">Downloading: %1$d of %2$d</string>
+    <string name="all_failed">The download stopped. Tap “Download all” to continue.</string>
+    <string name="all_storage_full">Not enough space on your phone for all surahs.</string>
+    <string name="remove_all">Remove all</string>
+    <string name="remove_all_question">Remove all surahs?</string>
+    <string name="remove_all_explanation">This removes the downloads of %1$s and frees about %2$s. You can download them again at any time.</string>
     <string name="choose_surah">Choose a surah to practise</string>
 
     <!-- Practising -->

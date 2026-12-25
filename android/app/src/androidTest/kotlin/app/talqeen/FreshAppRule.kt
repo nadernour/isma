@@ -25,7 +25,7 @@ class FreshAppRule : ExternalResource() {
         // The player outlives a test, and would go on with the phrases of the one before
         val player = testApp.container.practicePlayer
         withContext(Dispatchers.Main) {
-            for (surah in listOf(TEST_SURAH, NEXT_SURAH)) player.unload(testReciter.id, surah)
+            reciters.forEach { player.unload(it.id, setOf(TEST_SURAH, NEXT_SURAH)) }
             player.state.first { it == null }
         }
         WorkManager.getInstance(testApp).cancelAllWork().result.get()

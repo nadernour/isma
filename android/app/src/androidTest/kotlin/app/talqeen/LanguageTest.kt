@@ -2,6 +2,7 @@ package app.talqeen
 
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import java.util.Locale
@@ -26,11 +27,15 @@ class LanguageTest {
         steps.waitFor(hasText("Al-Fatihah"))
         steps.waitFor(hasText("7 verses"))
 
+        steps.press(R.string.more_options)
+        steps.waitFor(hasText("العربية"))
         compose.onNodeWithText("العربية").performClick()
         steps.waitFor(hasText("الفاتحة"))
         steps.waitFor(hasText("٧ آيات"))
         steps.waitFor(hasText("٠٫٢ م.ب"))
 
+        compose.onNodeWithContentDescription("خيارات أخرى").performClick()
+        steps.waitFor(hasText("English"))
         compose.onNodeWithText("English").performClick()
         steps.waitFor(hasText("Al-Fatihah"))
     }

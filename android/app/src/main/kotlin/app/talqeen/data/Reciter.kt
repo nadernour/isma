@@ -26,6 +26,24 @@ val reciters = listOf(
         release = "sound-minshawi-1967-v2",
         downloadBytes = R.array.download_bytes_minshawi_1967,
     ),
+    Reciter(
+        id = "husary",
+        name = R.string.husary,
+        release = "sound-husary-v1",
+        downloadBytes = R.array.download_bytes_husary,
+    ),
+    Reciter(
+        id = "ali-jaber",
+        name = R.string.ali_jaber,
+        release = "sound-ali-jaber-v1",
+        downloadBytes = R.array.download_bytes_ali_jaber,
+    ),
+    Reciter(
+        id = "ayyub",
+        name = R.string.ayyub,
+        release = "sound-ayyub-v1",
+        downloadBytes = R.array.download_bytes_ayyub,
+    ),
 )
 
 /** Returns the first reciter if there is none with this id. */

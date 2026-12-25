@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import app.talqeen.TalqeenApplication
+import app.talqeen.data.DownloadOfAll
 import app.talqeen.data.DownloadState
 import app.talqeen.data.PracticeRepository
 import app.talqeen.data.RecitationRepository
@@ -22,10 +23,14 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-/** @property lastSurah the number of the surah that was practised last, if it is on this phone. */
+/**
+ * @property downloadOfAll its progress counts everything that is on this phone.
+ * @property lastSurah the number of the surah that was practised last, if it is on this phone.
+ */
 data class SurahListUiState(
     val reciter: Reciter,
     val surahs: List<SurahUiState>,
+    val downloadOfAll: DownloadState,
     val lastSurah: Int?,
 )
 
@@ -43,18 +48,25 @@ class SurahListViewModel(
         val surahs = surahs(reciter)
         combine(
             recitationRepository.downloads(reciter.id),
+            recitationRepository.downloadOfAll(reciter.id),
             practiceRepository.lastSurah,
-        ) { downloads, lastSurah ->
+        ) { downloads, downloadOfAll, lastSurah ->
             SurahListUiState(
                 reciter,
                 surahs.map { SurahUiState(it, downloads[it.number] ?: DownloadState.Missing) },
+                downloadOfAll.withTotalProgress(surahs, downloads),
                 lastSurah.takeIf { downloads[it] == DownloadState.Ready },
             )
         }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
 
+    /** Whoever was reciting stops, because the screen now shows somebody else. */
     fun setReciter(reciter: Reciter) {
-        viewModelScope.launch { practiceRepository.setReciter(reciter) }
+        viewModelScope.launch {
+            val playing = player.state.first()?.takeIf { it.isPlaying }
+            if (playing != null && playing.phrase.reciter != reciter.id) player.playOrPause()
+            practiceRepository.setReciter(reciter)
+        }
     }
 
     fun download(surah: Surah) {
@@ -69,11 +81,24 @@ class SurahListViewModel(
         }
     }
 
-    fun deleteDownload(surah: Surah) {
+    fun downloadAll() {
+        viewModelScope.launch {
+            recitationRepository.downloadAll(practiceRepository.reciter.first().id)
+        }
+    }
+
+    fun cancelDownloadOfAll() {
+        viewModelScope.launch {
+            recitationRepository.cancelDownloadOfAll(practiceRepository.reciter.first().id)
+        }
+    }
+
+    fun deleteDownloads(surahs: List<Surah>) {
         viewModelScope.launch {
             val reciter = practiceRepository.reciter.first().id
-            player.unload(reciter, surah.number)
-            recitationRepository.delete(reciter, surah.number)
+            val numbers = surahs.map(Surah::number).toSet()
+            player.unload(reciter, numbers)
+            recitationRepository.delete(reciter, numbers)
         }
     }
 
@@ -97,4 +122,20 @@ class SurahListViewModel(
             }
         }
     }
+}
+
+/** Counts megabytes and not surahs, because al-Baqarah takes as long as many short ones. */
+private fun DownloadOfAll.withTotalProgress(
+    surahs: List<Surah>,
+    downloads: Map<Int, DownloadState>,
+): DownloadState {
+    val progress = (state as? DownloadState.Downloading)?.progress ?: return state
+    val received = surahs.sumOf {
+        when {
+            downloads[it.number] == DownloadState.Ready -> it.downloadBytes.toDouble()
+            it.number == surah -> it.downloadBytes * progress.toDouble()
+            else -> 0.0
+        }
+    }
+    return DownloadState.Downloading((received / surahs.sumOf(Surah::downloadBytes)).toFloat())
 }

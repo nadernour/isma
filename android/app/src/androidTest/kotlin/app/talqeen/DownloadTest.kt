@@ -9,8 +9,13 @@ import kotlin.test.Test
 import kotlin.test.assertContentEquals
 import kotlin.test.assertEquals
 import kotlin.test.assertNotEquals
+import kotlin.test.assertTrue
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import org.junit.Rule
 
 class DownloadTest {
@@ -99,10 +104,54 @@ class DownloadTest {
         assertEquals(0, files.archive(testReciter.id, TEST_SURAH).length())
     }
 
-    private suspend fun download(retries: Int = 0): Result =
+    @Test
+    fun downloadOfAllBringsOnlyTheMissingSurahs() = runBlocking {
+        downloadTestSurah()
+        server.requestedPaths.clear()
+
+        assertEquals(Result.success(), download(surah = SurahDownloadWorker.ALL_SURAHS))
+
+        val missing = (1..114) - TEST_SURAH
+        val paths = missing.map { "/${testReciter.release}/${it.toString().padStart(3, '0')}.zip" }
+        assertEquals(paths, server.requestedPaths.toList())
+        assertEquals((1..114).toSet(), files.downloadedSurahs(testReciter.id))
+    }
+
+    @Test
+    fun interruptedDownloadOfAllContinues() = runBlocking {
+        server.troubles += Trouble.RANGES_NOT_SUPPORTED // The first surah arrives
+        server.troubles += Trouble.SERVER_ERROR
+
+        val all = SurahDownloadWorker.ALL_SURAHS
+        assertEquals(Result.retry(), download(retries = 50, surah = all))
+        assertEquals(setOf(1), files.downloadedSurahs(testReciter.id))
+        assertEquals(Result.success(), download(retries = 51, surah = all))
+        assertEquals(114, files.downloadedSurahs(testReciter.id).size)
+    }
+
+    @Test
+    fun surahIsNotDownloadedTwiceAtTheSameTime() = runBlocking {
+        val results = List(2) { async(Dispatchers.IO) { download() } }.awaitAll()
+
+        assertEquals(listOf(Result.success(), Result.success()), results)
+        assertEquals(1, server.requestedStarts.size)
+    }
+
+    @Test
+    fun downloadOfAllIsCancelled() = runBlocking {
+        recitation.downloadAll(testReciter.id)
+        withTimeout(20_000) {
+            recitation.downloadOfAll(testReciter.id).first { it.state is DownloadState.Downloading }
+            recitation.cancelDownloadOfAll(testReciter.id)
+            recitation.downloadOfAll(testReciter.id).first { it.state == DownloadState.Missing }
+        }
+        assertTrue(files.downloadedSurahs(testReciter.id).size < 114)
+    }
+
+    private suspend fun download(retries: Int = 0, surah: Int = TEST_SURAH): Result =
         TestListenableWorkerBuilder<SurahDownloadWorker>(
             testApp,
-            SurahDownloadWorker.input(testReciter.id, TEST_SURAH),
+            SurahDownloadWorker.input(testReciter.id, surah),
             runAttemptCount = retries,
         ).build().doWork()
 }
