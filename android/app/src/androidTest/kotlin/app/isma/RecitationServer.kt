@@ -15,6 +15,7 @@ import okio.Buffer
 enum class Trouble {
     CONNECTION_LOST_HALFWAY,
     SERVER_ERROR,
+    MISSING_FILE,
     RANGES_NOT_SUPPORTED,
     LARGER_THAN_THE_PHONE,
 }
@@ -50,6 +51,7 @@ class RecitationServer {
         val trouble = troubles.poll()
         return when {
             trouble == Trouble.SERVER_ERROR -> MockResponse.Builder().code(500).build()
+            trouble == Trouble.MISSING_FILE -> MockResponse.Builder().code(404).build()
             trouble == Trouble.RANGES_NOT_SUPPORTED -> content(status = 200, start = 0).build()
             trouble == Trouble.LARGER_THAN_THE_PHONE -> content(status = 200, start = 0)
                 .setHeader("Content-Length", Long.MAX_VALUE / 2)

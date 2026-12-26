@@ -22,6 +22,7 @@ VOICE_HZ = (100, 4_000)  # old tapes hum below the voice, also when he is silent
 VERSE_TIME_ERROR_MS = 900  # how far a published verse time can be from his real stop
 LONGEST_CLICK_MS = 50  # sounds up to this long inside a pause are clicks
 SHORTEST_PHRASE_MS = 500  # shorter sounds between two stops are breaths
+LATEST_LETTER_MS = 700  # but this soon after his voice they are its last letter, like the Qaf of "al-Haqq"
 
 SURAHS_WITHOUT_VERSE_0 = (1, 9)  # the basmala is verse 1 of surah 1, and surah 9 has none
 
@@ -49,6 +50,8 @@ def find_stops(reciter_name: str, surah: int) -> int:
     phrases = find_phrases(samples, verse_starts, reciter.settings)
     if surah in reciter.settings["surahs_with_opening"]:
         del phrases[0]
+    if surah in reciter.settings.get("surahs_with_closing", []):  # "sadaqa Allahu al-Azim" isn't part of the Quran
+        del phrases[-1]
     reciter.write_stops(surah, phrases)
     return len(phrases)
 
@@ -125,7 +128,13 @@ def voices_between(stops: set[tuple[int, int]], length: int) -> list[tuple[int, 
     stopped = np.zeros(length, dtype=bool)
     for stop in stops:
         stopped[slice(*stop)] = True
-    return [voice for voice in runs(~stopped) if length_ms(voice) >= SHORTEST_PHRASE_MS]
+    voices: list[tuple[int, int]] = []
+    for sound in runs(~stopped):
+        if length_ms(sound) >= SHORTEST_PHRASE_MS:
+            voices.append(sound)
+        elif voices and length_ms((voices[-1][1], sound[0])) <= LATEST_LETTER_MS:
+            voices[-1] = (voices[-1][0], sound[1])
+    return voices
 
 
 def runs(mask: np.ndarray) -> list[tuple[int, int]]:

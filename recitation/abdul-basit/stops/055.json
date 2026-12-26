@@ -30,10 +30,10 @@
     {"verses": [26, 26], "start_ms": 168160, "end_ms": 171450},
     {"verses": [27, 27], "start_ms": 172290, "end_ms": 178480},
     {"verses": [28, 28], "start_ms": 179760, "end_ms": 186360},
-    {"verses": [29, 29], "start_ms": 187720, "end_ms": 193120},
+    {"verses": [29, 29], "start_ms": 187720, "end_ms": 193460},
     {"verses": [29, 29], "start_ms": 194400, "end_ms": 197620},
     {"verses": [30, 30], "start_ms": 198720, "end_ms": 205100},
-    {"verses": [31, 31], "start_ms": 206200, "end_ms": 210460},
+    {"verses": [31, 31], "start_ms": 206200, "end_ms": 210710},
     {"verses": [32, 32], "start_ms": 211450, "end_ms": 217880},
     {"verses": [33, 33], "start_ms": 219250, "end_ms": 235950},
     {"verses": [33, 33], "start_ms": 237180, "end_ms": 242220},
@@ -80,7 +80,7 @@
     {"verses": [73, 73], "start_ms": 567800, "end_ms": 574460},
     {"verses": [74, 74], "start_ms": 575390, "end_ms": 585910},
     {"verses": [75, 75], "start_ms": 586840, "end_ms": 593460},
-    {"verses": [76, 76], "start_ms": 595420, "end_ms": 603050},
+    {"verses": [76, 76], "start_ms": 594890, "end_ms": 603050},
     {"verses": [77, 77], "start_ms": 604050, "end_ms": 610590},
     {"verses": [78, 78], "start_ms": 611590, "end_ms": 617490}
   ]

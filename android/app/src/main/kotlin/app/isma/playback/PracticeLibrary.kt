@@ -62,13 +62,15 @@ class PracticeLibrary(
         }
         val practice = practice(reciter, number)
         val phrases = practisedPhrases(reciter, number, practice)
-        val reached = phrases.indexOfFirst { it.index == practice.reachedPhrase }.coerceAtLeast(0)
+        val reached = phrases.indexOfFirst { phrase ->
+            practice.reachedPhrase?.let { it == phrase.index } ?: (practice.reachedVerse in phrase.verses)
+        }.coerceAtLeast(0)
         return MediaItemsWithStartPosition(items(phrases, reciter), reached, C.TIME_UNSET)
     }
 
     /**
      * Returns the phrases of the next downloaded surah, or none if the practice ends with the surah
-     * of [phrase]. It ends there when the user has chosen some of its verses.
+     * of [phrase]. It ends there when the user practises only some of its verses.
      */
     suspend fun phrasesOfNextSurah(phrase: Phrase): List<MediaItem> {
         val reciter = reciter(phrase.reciter)
@@ -81,8 +83,14 @@ class PracticeLibrary(
 
     private fun surah(reciter: Reciter, number: Int): Surah = resources.surahs(reciter)[number - 1]
 
-    private suspend fun practice(reciter: Reciter, surah: Int): Practice =
-        practiceRepository.practice(reciter.id, surah(reciter, surah)).first()
+    private suspend fun practice(reciter: Reciter, surah: Int): Practice {
+        val surah = surah(reciter, surah)
+        val isListening = practiceRepository.isListening.first()
+        return when {
+            isListening -> practiceRepository.listening(reciter.id, surah)
+            else -> practiceRepository.practice(reciter.id, surah)
+        }.first()
+    }
 
     private suspend fun practisedPhrases(
         reciter: Reciter,

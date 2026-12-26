@@ -1,6 +1,7 @@
 package app.isma.data
 
 import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.MutablePreferences
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
@@ -16,16 +17,34 @@ import kotlinx.coroutines.flow.map
 /**
  * What the user practises in a surah.
  *
- * @property reachedPhrase the index of the phrase to continue with.
+ * @property reachedVerse the verse to continue with, or null to begin. Verse 0 is the basmala.
+ * @property reachedPhrase the index of the phrase to continue with, or null if another reciter
+ * recited it. He pauses at other places, so then only the verse is known.
  */
-data class Practice(val verses: IntRange, val reachedPhrase: Int)
+data class Practice(
+    val verses: IntRange,
+    val reachedVerse: Int? = null,
+    val reachedPhrase: Int? = null,
+)
 
-/** A phrase that takes the sheikh more than [seconds] is long, and is practised [rounds] times. */
-data class LongPhrases(val seconds: Int = 15, val rounds: Int = 3) {
-    fun roundsOf(phrase: Phrase): Int = if (phrase.recitedMs > seconds * 1000) rounds else 1
+/**
+ * How often the user practises.
+ *
+ * @property partRounds how often each part is practised, in a verse that the sheikh recites in parts.
+ * @property verseRounds how often each verse is practised, with all its parts.
+ * @property rangeRounds how often all the chosen verses are practised, or [WITHOUT_END].
+ */
+data class Repetition(
+    val partRounds: Int = 1,
+    val verseRounds: Int = 3,
+    val rangeRounds: Int = 1,
+) {
+    companion object {
+        const val WITHOUT_END = Int.MAX_VALUE
+    }
 }
 
-/** Remembers the user's choices, and for every surah of every reciter the place they reached. */
+/** Remembers the user's choices, and the one place in the Quran that they reached. */
 class PracticeRepository(private val dataStore: DataStore<Preferences>) {
     private val preferences: Flow<Preferences> = dataStore.data.catch { cause ->
         if (cause is IOException) emit(emptyPreferences()) else throw cause
@@ -40,66 +59,106 @@ class PracticeRepository(private val dataStore: DataStore<Preferences>) {
     val isListening: Flow<Boolean> =
         preferences.map { it[listeningKey] ?: false }.distinctUntilChanged()
 
-    val longPhrases: Flow<LongPhrases> = preferences.map {
-        val default = LongPhrases()
-        LongPhrases(it[longSecondsKey] ?: default.seconds, it[longRoundsKey] ?: default.rounds)
+    /** Whether a surah starts again at its end while the user only listens. */
+    val repeatsSurah: Flow<Boolean> =
+        preferences.map { it[repeatsSurahKey] ?: false }.distinctUntilChanged()
+
+    val repetition: Flow<Repetition> = preferences.map {
+        val default = Repetition()
+        Repetition(
+            partRounds = it[partRoundsKey] ?: default.partRounds,
+            verseRounds = it[verseRoundsKey] ?: default.verseRounds,
+            rangeRounds = it[rangeRoundsKey] ?: default.rangeRounds,
+        )
     }.distinctUntilChanged()
 
-    /** The practice of a surah, which is the whole surah until the user chooses verses. */
+    /** The verse that the user reached in the last surah. Verse 0 is the basmala. */
+    val reachedVerse: Flow<Int> = preferences.map { it[reachedVerseKey] ?: 0 }.distinctUntilChanged()
+
+    /**
+     * The practice of a surah, which is the whole surah until the user chooses verses. Only the
+     * last surah has a place and chosen verses. Any other one starts from the beginning.
+     */
     fun practice(reciter: String, surah: Surah): Flow<Practice> = preferences.map {
-        val firstVerse = it[firstVerseKey(surah.number)] ?: 1
-        val lastVerse = it[lastVerseKey(surah.number)] ?: surah.verseCount
-        Practice(firstVerse..lastVerse, it[reachedPhraseKey(reciter, surah.number)] ?: 0)
+        val wholeSurah = 1..surah.verseCount
+        if (it[lastSurahKey] != surah.number) return@map Practice(wholeSurah)
+        Practice(
+            verses = (it[firstVerseKey] ?: wholeSurah.first)..(it[lastVerseKey] ?: wholeSurah.last),
+            reachedVerse = it[reachedVerseKey],
+            reachedPhrase = it[reachedPhraseKey].takeIf { _ -> it[reachedReciterKey] == reciter },
+        )
     }.distinctUntilChanged()
+
+    /** Listening goes on at the same place, but always in the whole surah. */
+    fun listening(reciter: String, surah: Surah): Flow<Practice> =
+        practice(reciter, surah).map { it.copy(verses = 1..surah.verseCount) }
 
     suspend fun setReciter(reciter: Reciter) {
-        dataStore.edit { it[reciterKey] = reciter.id }
+        save { it[reciterKey] = reciter.id }
     }
 
-    /** Also forgets the reached phrase, so the practice starts with the first of these verses. */
+    /** Also forgets the place, so the practice starts with the first of these verses. */
     suspend fun setVerses(surah: Int, verses: IntRange) {
-        dataStore.edit {
-            it[firstVerseKey(surah)] = verses.first
-            it[lastVerseKey(surah)] = verses.last
-            reciters.forEach { reciter -> it -= reachedPhraseKey(reciter.id, surah) }
+        save {
+            it[lastSurahKey] = surah
+            it[firstVerseKey] = verses.first
+            it[lastVerseKey] = verses.last
+            it -= reachedVerseKey
+            it -= reachedPhraseKey
         }
     }
 
+    /** Replaces the last place. In another surah, the user hasn't chosen any verses yet. */
     suspend fun setReachedPhrase(phrase: Phrase) {
-        dataStore.edit {
+        save {
+            if (it[lastSurahKey] != phrase.surah) {
+                it -= firstVerseKey
+                it -= lastVerseKey
+            }
             it[lastSurahKey] = phrase.surah
-            it[reachedPhraseKey(phrase.reciter, phrase.surah)] = phrase.index
+            it[reachedVerseKey] = phrase.verses.last
+            it[reachedPhraseKey] = phrase.index
+            it[reachedReciterKey] = phrase.reciter
         }
-    }
-
-    /** Forgets the place in a surah that is finished, so that it starts again the next time. */
-    suspend fun startAgain(reciter: String, surah: Int) {
-        dataStore.edit { it -= reachedPhraseKey(reciter, surah) }
     }
 
     suspend fun setListening(isListening: Boolean) {
-        dataStore.edit { it[listeningKey] = isListening }
+        save { it[listeningKey] = isListening }
     }
 
-    suspend fun setLongPhrases(longPhrases: LongPhrases) {
-        dataStore.edit {
-            it[longSecondsKey] = longPhrases.seconds
-            it[longRoundsKey] = longPhrases.rounds
+    suspend fun setRepeatsSurah(repeatsSurah: Boolean) {
+        save { it[repeatsSurahKey] = repeatsSurah }
+    }
+
+    suspend fun setRepetition(repetition: Repetition) {
+        save {
+            it[partRoundsKey] = repetition.partRounds
+            it[verseRoundsKey] = repetition.verseRounds
+            it[rangeRoundsKey] = repetition.rangeRounds
+        }
+    }
+
+    /** Without free storage, the choice is lost, but the recitation goes on. */
+    private suspend fun save(change: (MutablePreferences) -> Unit) {
+        try {
+            dataStore.edit { change(it) }
+        } catch (_: IOException) {
+            // There is nothing that the user could do about it here
         }
     }
 
     private companion object {
         val reciterKey = stringPreferencesKey("reciter")
         val lastSurahKey = intPreferencesKey("last_surah")
+        val firstVerseKey = intPreferencesKey("first_verse")
+        val lastVerseKey = intPreferencesKey("last_verse")
+        val reachedVerseKey = intPreferencesKey("reached_verse")
+        val reachedPhraseKey = intPreferencesKey("reached_phrase")
+        val reachedReciterKey = stringPreferencesKey("reached_reciter")
         val listeningKey = booleanPreferencesKey("listening")
-        val longSecondsKey = intPreferencesKey("long_phrase_seconds")
-        val longRoundsKey = intPreferencesKey("long_phrase_rounds")
-
-        fun firstVerseKey(surah: Int) = intPreferencesKey("first_verse_$surah")
-
-        fun lastVerseKey(surah: Int) = intPreferencesKey("last_verse_$surah")
-
-        fun reachedPhraseKey(reciter: String, surah: Int) =
-            intPreferencesKey("reached_phrase_${reciter}_$surah")
+        val repeatsSurahKey = booleanPreferencesKey("repeats_surah")
+        val partRoundsKey = intPreferencesKey("part_rounds")
+        val verseRoundsKey = intPreferencesKey("verse_rounds")
+        val rangeRoundsKey = intPreferencesKey("range_rounds")
     }
 }

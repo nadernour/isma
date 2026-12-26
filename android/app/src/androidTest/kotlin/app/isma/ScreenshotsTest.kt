@@ -4,7 +4,6 @@ import android.content.res.Configuration
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
@@ -63,44 +62,47 @@ class ScreenshotsTest {
             steps.waitForText(testReciter.name)
             takePicture("$name-1-surahs")
 
-            steps.press(R.string.more_options)
-            takePicture("$name-8-more-options")
+            steps.press(R.string.menu)
+            takePicture("$name-2-menu")
+            compose.onNodeWithText(steps.text(R.string.theme)).performClick()
+            takePicture("$name-3-theme")
             Espresso.pressBack()
             compose.waitForIdle()
 
             compose.onNodeWithText(steps.text(testReciter.name)).performClick()
-            takePicture("$name-9-reciters")
+            takePicture("$name-4-reciters")
             Espresso.pressBack()
             compose.waitForIdle()
 
-            steps.downloadTestSurahFromList()
-            steps.scrollPastTestSurah()
-            steps.press(R.string.remove_download)
-            takePicture("$name-7-remove-download")
-            compose.onNodeWithText(steps.text(R.string.keep)).performClick()
-
             steps.openTestSurah()
-            takePicture("$name-2-listen")
+            takePicture("$name-5-listen")
 
             steps.press(R.string.play)
             steps.waitForText(R.string.your_turn)
             steps.press(R.string.pause)
-            takePicture("$name-3-your-turn")
+            takePicture("$name-6-your-turn")
 
-            compose.onNodeWithText(steps.text(R.string.practised_verses)).performScrollTo().performClick()
-            takePicture("$name-4-verses")
+            compose.onNodeWithText(steps.text(R.string.practised_verses)).performClick()
+            takePicture("$name-7-verses")
             Espresso.pressBack()
             compose.waitForIdle()
 
-            compose.onNodeWithText(steps.text(R.string.long_phrases)).performScrollTo().performClick()
-            takePicture("$name-5-long-phrases")
+            compose.onNodeWithText(steps.text(R.string.repeat_each_verse)).performClick()
+            takePicture("$name-8-repeat")
             Espresso.pressBack()
             compose.waitForIdle()
 
-            steps.chooseMode(R.string.listen)
-            takePicture("$name-6-listening-mode")
+            steps.chooseMode(R.string.listen_only)
+            steps.waitForText(R.string.go_to_verse)
+            takePicture("$name-9-listening-mode")
             steps.chooseMode(R.string.practise) // The player keeps the mode for the next pictures
-            steps.waitForText(R.string.long_phrases)
+            steps.waitForText(R.string.repeat_each_verse)
+
+            steps.goBack()
+            steps.scrollToTop()
+            takePicture("$name-10-continue")
+            steps.openDownloads()
+            takePicture("$name-11-downloads")
         }
     }
 

@@ -70,6 +70,13 @@ class RecitationFiles(private val folder: File) {
         }
     }
 
+    /** Deletes what has arrived of one surah, or of all that aren't complete. */
+    fun deleteUnfinished(reciter: String, surah: Int? = null) {
+        folder.resolve(reciter).listFiles().orEmpty()
+            .filter { if (surah == null) it.extension == "zip" else it.name == "$surah.zip" }
+            .forEach(File::delete)
+    }
+
     /** The folder loses its name first, so that a surah is never there with only some files. */
     fun delete(reciter: String, surah: Int) {
         val unpacked = folder.resolve("$reciter/$surah.unpacked")
@@ -79,8 +86,8 @@ class RecitationFiles(private val folder: File) {
         unpacked.deleteRecursively()
     }
 
-    private fun readPhrases(reciter: String, surah: Int, surahFolder: File): List<Phrase> =
-        surahFolder.resolve(PHRASES_FILE).readLines().mapIndexed { index, line ->
+    private fun readPhrases(reciter: String, surah: Int, surahFolder: File): List<Phrase> {
+        return surahFolder.resolve(PHRASES_FILE).readLines().mapIndexed { index, line ->
             val (firstVerse, lastVerse, number, phrasesInVerse, recitedMs) =
                 line.split(" ").map(String::toInt)
             Phrase(
@@ -94,4 +101,5 @@ class RecitationFiles(private val folder: File) {
                 audio = surahFolder.resolve("$index.opus"),
             )
         }
+    }
 }

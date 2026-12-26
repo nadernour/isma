@@ -1,5 +1,8 @@
 package app.isma.data
 
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import java.io.IOException
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
@@ -13,27 +16,29 @@ class PracticeRepositoryTest {
 
     @Test
     fun newPracticeIsTheWholeSurah() = runTest {
-        assertEquals(Practice(1..286, reachedPhrase = 0), repository.practice(minshawi, alBaqarah).first())
+        assertEquals(Practice(1..286), repository.practice(minshawi, alBaqarah).first())
         assertNull(repository.lastSurah.first())
     }
 
     @Test
-    fun everySurahKeepsItsOwnPlace() = runTest {
-        repository.setReachedPhrase(phrase(surah = 2, index = 40))
-        repository.setReachedPhrase(phrase(surah = 67, index = 7))
+    fun thereIsOnePlaceInTheWholeQuran() = runTest {
+        repository.setVerses(2, 30..50)
+        repository.setReachedPhrase(phrase(surah = 2, index = 60, verses = 40..40))
+        assertEquals(Practice(30..50, 40, 60), repository.practice(minshawi, alBaqarah).first())
 
-        assertEquals(40, repository.practice(minshawi, alBaqarah).first().reachedPhrase)
-        assertEquals(7, repository.practice(minshawi, alMulk).first().reachedPhrase)
+        repository.setReachedPhrase(phrase(surah = 67, index = 7, verses = 5..5))
+
         assertEquals(67, repository.lastSurah.first())
+        assertEquals(5, repository.reachedVerse.first())
+        assertEquals(Practice(1..30, 5, 7), repository.practice(minshawi, alMulk).first())
+        assertEquals(Practice(1..286), repository.practice(minshawi, alBaqarah).first())
     }
 
     @Test
-    fun everyReciterHasItsOwnPlace() = runTest {
-        repository.setReachedPhrase(phrase(surah = 2, index = 40))
-        repository.setReachedPhrase(phrase(surah = 2, index = 7, reciter = "husary"))
+    fun anotherReciterGoesOnWithTheSameVerse() = runTest {
+        repository.setReachedPhrase(phrase(surah = 2, index = 60, verses = 40..40))
 
-        assertEquals(40, repository.practice(minshawi, alBaqarah).first().reachedPhrase)
-        assertEquals(7, repository.practice("husary", alBaqarah).first().reachedPhrase)
+        assertEquals(Practice(1..286, 40, reachedPhrase = null), repository.practice("husary", alBaqarah).first())
     }
 
     @Test
@@ -52,16 +57,7 @@ class PracticeRepositoryTest {
 
         repository.setVerses(2, 255..257)
 
-        assertEquals(Practice(255..257, reachedPhrase = 0), repository.practice(minshawi, alBaqarah).first())
-    }
-
-    @Test
-    fun finishedSurahStartsAgain() = runTest {
-        repository.setReachedPhrase(phrase(surah = 67, index = 7))
-
-        repository.startAgain(minshawi, 67)
-
-        assertEquals(0, repository.practice(minshawi, alMulk).first().reachedPhrase)
+        assertEquals(Practice(255..257), repository.practice(minshawi, alBaqarah).first())
     }
 
     @Test
@@ -71,14 +67,49 @@ class PracticeRepositoryTest {
         repository.setListening(true)
 
         assertEquals(true, repository.isListening.first())
+        assertEquals(false, repository.repeatsSurah.first())
+
+        repository.setRepeatsSurah(true)
+
+        assertEquals(true, repository.repeatsSurah.first())
     }
 
     @Test
-    fun longPhrasesAreRemembered() = runTest {
-        assertEquals(LongPhrases(seconds = 15, rounds = 3), repository.longPhrases.first())
+    fun repetitionIsRemembered() = runTest {
+        assertEquals(Repetition(partRounds = 1, verseRounds = 3, rangeRounds = 1), repository.repetition.first())
 
-        repository.setLongPhrases(LongPhrases(seconds = 10, rounds = 5))
+        val endless = Repetition(2, 5, Repetition.WITHOUT_END)
+        repository.setRepetition(endless)
 
-        assertEquals(LongPhrases(seconds = 10, rounds = 5), repository.longPhrases.first())
+        assertEquals(endless, repository.repetition.first())
+    }
+
+    @Test
+    fun listeningGoesOnAtTheSamePlaceInTheWholeSurah() = runTest {
+        repository.setVerses(2, 255..257)
+        repository.setReachedPhrase(phrase(surah = 2, index = 400, verses = 256..256))
+
+        assertEquals(Practice(1..286, 256, 400), repository.listening(minshawi, alBaqarah).first())
+
+        repository.setReachedPhrase(phrase(surah = 2, index = 7, verses = 3..3))
+        assertEquals(Practice(255..257, 3, 7), repository.practice(minshawi, alBaqarah).first())
+    }
+
+    @Test
+    fun fullStorageStopsNothing() = runTest {
+        val fullStore = object : DataStore<Preferences> by InMemoryDataStore() {
+            override suspend fun updateData(transform: suspend (t: Preferences) -> Preferences): Preferences =
+                throw IOException("No space left on device")
+        }
+        val repository = PracticeRepository(fullStore)
+
+        repository.setReachedPhrase(phrase(surah = 2, index = 40))
+        repository.setVerses(2, 1..5)
+        repository.setReciter(reciters.last())
+        repository.setListening(true)
+        repository.setRepeatsSurah(true)
+        repository.setRepetition(Repetition(2, 2, 2))
+
+        assertNull(repository.lastSurah.first())
     }
 }

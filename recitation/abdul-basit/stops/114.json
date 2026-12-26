@@ -1,7 +1,7 @@
 {
   "audio_sha256": "edecd975505572732bbe47ba1cba0cb0b0dd5413855d86f93b5584ba0901f6f3",
   "phrases": [
-    {"verses": [0, 0], "start_ms": 340, "end_ms": 3510},
+    {"verses": [0, 0], "start_ms": 110, "end_ms": 3510},
     {"verses": [1, 1], "start_ms": 4520, "end_ms": 8230},
     {"verses": [2, 2], "start_ms": 9260, "end_ms": 11880},
     {"verses": [3, 3], "start_ms": 12780, "end_ms": 15440},

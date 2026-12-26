@@ -1,0 +1,161 @@
+package app.isma.ui
+
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.ScrollState
+import androidx.compose.foundation.interaction.collectIsDraggedAsState
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.booleanResource
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.BaselineShift
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextDirection
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.unit.sp
+import app.isma.R
+import app.isma.data.SurahText
+import app.isma.playback.POSITION_INTERVAL
+import app.isma.playback.PlayerState
+import kotlinx.coroutines.delay
+
+const val QURAN_TEXT_TAG = "quran text"
+const val QURAN_AREA_TAG = "room for the quran text"
+
+/** After the user has moved the translation, it stays there for so long. */
+private const val STAY_MS = 5_000L
+
+private val QuranFont = FontFamily(Font(R.font.amiri_quran))
+
+/** Only the longest parts on a small screen need it, so it doesn't grow with the letters of the phone. */
+val SmallestArabic = 12.dp
+private val LargestArabic = 40.sp
+
+/** The signs above and below the letters need room. */
+val ArabicStyle = TextStyle(
+    fontFamily = QuranFont,
+    lineHeight = 2.1.em,
+    textAlign = TextAlign.Center,
+    textDirection = TextDirection.Rtl,
+)
+
+/** A sign for stopping, with the space before it. */
+private val StopMark = Regex("\u00A0[\u06D6-\u06DC]")
+
+/**
+ * The font draws the signs for stopping so high that they seem to belong to the line above. Lower,
+ * they are beside the end of their own word. There they need one more space, to not touch it.
+ */
+private val BesideTheWord = SpanStyle(baselineShift = BaselineShift(-0.48f))
+
+fun withStopMarksBesideTheirWords(text: String): AnnotatedString = buildAnnotatedString {
+    var end = 0
+    for (mark in StopMark.findAll(text)) {
+        append(text, end, mark.range.first)
+        append('\u00A0')
+        withStyle(BesideTheWord) { append(mark.value) }
+        end = mark.range.last + 1
+    }
+    append(text, end, text.length)
+}
+
+/** In Arabic what the sheikh recites now, and in English the meaning of the whole verse. */
+@Composable
+fun QuranTextView(text: SurahText, player: PlayerState, modifier: Modifier = Modifier) {
+    Box(modifier.testTag(QURAN_AREA_TAG), contentAlignment = Alignment.Center) {
+        if (booleanResource(R.bool.shows_arabic)) {
+            ArabicText(remember(text, player.phrase) { text.arabic(player.phrase) })
+        } else {
+            val progress = if (player.isUsersTurn) 1f else player.turnProgress
+            TranslationText(
+                translation = remember(text, player.phrase) { text.translation(player.phrase) },
+                recited = text.recited(player.phrase, progress),
+            )
+        }
+    }
+}
+
+/** The text is as large as fits, and is never scrolled. */
+@Composable
+private fun ArabicText(text: String, modifier: Modifier = Modifier) {
+    BasicText(
+        text = remember(text) { withStopMarksBesideTheirWords(text) },
+        modifier = modifier.testTag(QURAN_TEXT_TAG),
+        style = ArabicStyle.copy(color = MaterialTheme.colorScheme.onSurface),
+        autoSize = TextAutoSize.StepBased(
+            minFontSize = with(LocalDensity.current) { SmallestArabic.toSp() },
+            maxFontSize = LargestArabic,
+            stepSize = 1.sp,
+        ),
+    )
+}
+
+/**
+ * Scrolls by itself, so that what is recited now is about in the middle.
+ *
+ * @param recited how much of the text is over, from 0 to 1.
+ */
+@Composable
+private fun TranslationText(
+    translation: String,
+    recited: Float,
+    modifier: Modifier = Modifier,
+) = BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
+    val scrollState = remember(translation) { ScrollState(0) }
+    var textHeight by remember(translation) { mutableIntStateOf(0) }
+    var isFollowing by remember(translation) { mutableStateOf(true) }
+    val isDragged by scrollState.interactionSource.collectIsDraggedAsState()
+
+    LaunchedEffect(translation, isDragged) {
+        if (isDragged) {
+            isFollowing = false
+        } else if (!isFollowing) {
+            delay(STAY_MS)
+            isFollowing = true
+        }
+    }
+    val target = ((textHeight * recited).toInt() - constraints.maxHeight / 2).coerceAtLeast(0)
+    LaunchedEffect(scrollState, target, isFollowing) {
+        if (isFollowing) {
+            val duration = POSITION_INTERVAL.inWholeMilliseconds.toInt()
+            scrollState.animateScrollTo(target, tween(duration, easing = LinearEasing))
+        }
+    }
+
+    Text(
+        text = translation,
+        modifier = Modifier
+            .testTag(QURAN_TEXT_TAG)
+            .fillMaxWidth()
+            .verticalScroll(scrollState)
+            .onSizeChanged { textHeight = it.height },
+        textAlign = TextAlign.Center,
+        style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Normal),
+    )
+}

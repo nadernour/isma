@@ -54,9 +54,13 @@ class SurahDownloadWorker(context: Context, parameters: WorkerParameters) :
             Result.success()
         } catch (_: StorageFullException) {
             Result.failure(workDataOf(STORAGE_FULL_KEY to true))
+        } catch (_: MissingFileException) {
+            Result.failure()
         } catch (_: IOException) {
-            // A bad connection may need many attempts, which is fine as long as something arrives
-            if (isProgressing || runAttemptCount < MAX_RETRIES) Result.retry() else Result.failure()
+            // A bad connection may need many attempts, which is fine as long as something arrives.
+            // All surahs take so long that the internet may be gone many times, so nothing stops them
+            val mayGoOn = surah == ALL_SURAHS || isProgressing || runAttemptCount < MAX_RETRIES
+            if (mayGoOn) Result.retry() else Result.failure()
         }
     }
 
@@ -89,6 +93,7 @@ class SurahDownloadWorker(context: Context, parameters: WorkerParameters) :
             when (val status = connection.responseCode) {
                 HttpURLConnection.HTTP_PARTIAL -> connection.copyTo(file, append = true, surah)
                 HttpURLConnection.HTTP_OK -> connection.copyTo(file, append = false, surah)
+                HttpURLConnection.HTTP_NOT_FOUND -> throw MissingFileException()
                 HTTP_RANGE_NOT_SATISFIABLE -> Unit // Everything had arrived before the interruption
                 else -> throw IOException("The server answered $status")
             }
@@ -134,3 +139,6 @@ class SurahDownloadWorker(context: Context, parameters: WorkerParameters) :
 }
 
 private class StorageFullException : IOException()
+
+/** Another attempt would not find the file either. */
+private class MissingFileException : IOException()

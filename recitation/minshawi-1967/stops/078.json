@@ -41,10 +41,9 @@
     {"verses": [37, 37], "start_ms": 225030, "end_ms": 237580},
     {"verses": [38, 38], "start_ms": 239750, "end_ms": 249780},
     {"verses": [38, 38], "start_ms": 250740, "end_ms": 260550},
-    {"verses": [39, 39], "start_ms": 261540, "end_ms": 264380},
+    {"verses": [39, 39], "start_ms": 261540, "end_ms": 265060},
     {"verses": [39, 39], "start_ms": 265800, "end_ms": 273810},
     {"verses": [40, 40], "start_ms": 274820, "end_ms": 290440},
-    {"verses": [40, 40], "start_ms": 291730, "end_ms": 305940},
-    {"verses": [40, 40], "start_ms": 306840, "end_ms": 310080}
+    {"verses": [40, 40], "start_ms": 291730, "end_ms": 305940}
   ]
 }

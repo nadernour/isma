@@ -4,7 +4,7 @@
     {"verses": [0, 0], "start_ms": 0, "end_ms": 3700},
     {"verses": [1, 1], "start_ms": 4450, "end_ms": 9680},
     {"verses": [1, 1], "start_ms": 10540, "end_ms": 13130},
-    {"verses": [2, 2], "start_ms": 13770, "end_ms": 24310},
+    {"verses": [2, 2], "start_ms": 13770, "end_ms": 24570},
     {"verses": [2, 2], "start_ms": 25370, "end_ms": 29370},
     {"verses": [2, 2], "start_ms": 30180, "end_ms": 39670},
     {"verses": [2, 2], "start_ms": 40610, "end_ms": 48900},

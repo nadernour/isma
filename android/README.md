@@ -45,9 +45,13 @@ Everything is in `app/src/main/kotlin/app/isma`:
 | `playback` | Plays the phrases in a Media3 service, also with the screen off and in the car. |
 | `ui` | The screens, written with Jetpack Compose and Material 3. |
 
-`AppContainer` connects them, and `AppLanguage` switches between Arabic and English.
+`AppContainer` connects them, `AppLanguage` switches between Arabic and English, and `AppTheme` between light and dark.
 
-Every phrase is a small Opus file with his voice in the first half and silence in the second half, so "Listen" and "Your turn" are the two halves of a file. The listening mode ends each file a second after his voice, which is about as long as he pauses himself.
+`QuranText` reads the texts and the words of every phrase from the assets. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
+
+Every phrase is a small Opus file with his voice in the first half and silence in the second half, so "Listen" and "Repeat" are the two halves of a file. The listening mode ends each file a second after his voice, which is about as long as he pauses himself.
+
+The playlist has every phrase once. To repeat a verse, `Repeater` jumps back just before the end of the user's silence, so nothing of the next phrase is heard. It repeats a whole surah in the listening mode in the same way. This happens in the service, so it also works with the screen off.
 
 ## The names of the app
 
@@ -64,9 +68,9 @@ When [recitation/](../recitation/README.md) has published his sound:
 
 1. Copy `download_bytes_RECITER.xml` into `app/src/main/res/values`.
 2. Add his name to both `strings.xml` files.
-3. Add him to the list in `data/Reciter.kt`.
+3. Add him to the list in `data/Reciter.kt`. A test checks that the words of all his phrases are in `app/src/main/assets/words`.
 
-With more than one reciter, his name at the top of the list becomes a button to choose another. The app remembers the choice, and the place in every surah for each of them.
+With more than one reciter, his name at the top of the list becomes a button to choose another. The app remembers the choice. There is one place in the whole Quran, so another reciter goes on with the same verse.
 
 ## Trying new sound before it is published
 

@@ -6,6 +6,7 @@ import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.work.WorkManager
 import app.isma.data.PracticeRepository
+import app.isma.data.QuranText
 import app.isma.data.RecitationFiles
 import app.isma.data.RecitationRepository
 import app.isma.playback.MediaControllerPracticePlayer
@@ -28,6 +29,8 @@ class AppContainer(context: Context, val soundUrl: String = BuildConfig.SOUND_UR
     val recitationRepository by lazy {
         RecitationRepository(WorkManager.getInstance(context), recitationFiles)
     }
+
+    val quranText = QuranText(context.assets::open)
 
     val practiceRepository = PracticeRepository(context.practiceStore)
 

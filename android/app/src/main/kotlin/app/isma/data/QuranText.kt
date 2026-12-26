@@ -1,0 +1,115 @@
+package app.isma.data
+
+import java.io.InputStream
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+private const val WORDS_IN_BASMALA = 4
+
+/** Marks such as the one for a possible stop have a space before them, but belong to that word. */
+private val SpaceBeforeMark = Regex(" (?=[\u06D6-\u06ED])")
+
+/** The number of a footnote in the translation. */
+private val FootnoteNumber = Regex("""\[\d+]""")
+
+/** A word of the Quran: the number of its verse, or 0 for the basmala, and its place in it from 0. */
+data class WordPlace(val verse: Int, val word: Int)
+
+data class WordSpan(val first: WordPlace, val last: WordPlace)
+
+/** The text of a surah, and which words every phrase of a reciter has. */
+class SurahText(
+    /** The words of every verse. The first one is the basmala before the surah, as verse 0. */
+    val verses: List<List<String>>,
+    private val translations: List<String>,
+    private val phrases: List<WordSpan>,
+) {
+    /** What the sheikh recites in this phrase, exactly as it is written in the Mushaf. */
+    fun arabic(phrase: Phrase): String {
+        val span = span(phrase)
+        return (span.first.verse..span.last.verse).joinToString(" ") { verse ->
+            val words = verses[verse]
+            val from = if (verse == span.first.verse) span.first.word else 0
+            val to = if (verse == span.last.verse) span.last.word else words.lastIndex
+            val isEnd = verse > 0 && to == words.lastIndex
+            words.subList(from, to + 1).joinToString(" ") + if (isEnd) " ${endOfVerse(verse)}" else ""
+        }
+    }
+
+    /** A download that doesn't fit the list, which should never happen, still shows the right verses. */
+    private fun span(phrase: Phrase): WordSpan {
+        val (first, last) = phrase.verses.first to phrase.verses.last
+        // One published part of al-Husary (40:33) wrongly names the verse before it too
+        return phrases.getOrNull(phrase.index)
+            ?.takeIf { it.first.verse in phrase.verses && it.last.verse == last }
+            ?: WordSpan(WordPlace(first, 0), WordPlace(last, verses[last].lastIndex))
+    }
+
+    /** The translation of the whole verse, or of both verses that he joins. */
+    fun translation(phrase: Phrase): String =
+        phrase.verses.joinToString(" ", transform = translations::get)
+
+    /** How much of the verses has been recited, from 0 to 1, after this part of the phrase. */
+    fun recited(phrase: Phrase, progress: Float): Float {
+        val span = span(phrase)
+        fun wordsBefore(place: WordPlace) =
+            (phrase.verses.first..<place.verse).sumOf { verses[it].size } + place.word
+        val start = wordsBefore(span.first)
+        val end = wordsBefore(span.last) + 1
+        return (start + (end - start) * progress) / phrase.verses.sumOf { verses[it].size }
+    }
+}
+
+/** The sign that ends a verse, around its number. */
+private fun endOfVerse(verse: Int): String =
+    "\u06DD" + verse.toString().map { '\u0660' + (it - '0') }.joinToString("")
+
+/** Reads the texts that come with the app. [openAsset] opens one of its files. */
+class QuranText(private val openAsset: (path: String) -> InputStream) {
+    suspend fun surah(reciter: String, surah: Int): SurahText = withContext(Dispatchers.IO) {
+        SurahText(readVerses(surah), readTranslations(surah), readPhrases(reciter, surah))
+    }
+
+    private fun readVerses(surah: Int): List<List<String>> {
+        val verses = readLines("arabic.txt", surah).map { (_, text) ->
+            text.replace(SpaceBeforeMark, "\u00A0").split(" ")
+        }
+        // The text has the basmala before the first verse, except where it is a verse or isn't recited
+        return if (surah == 1 || surah == 9) {
+            listOf(emptyList<String>()) + verses
+        } else {
+            val first = verses.first()
+            listOf(first.take(WORDS_IN_BASMALA), first.drop(WORDS_IN_BASMALA)) + verses.drop(1)
+        }
+    }
+
+    /** Leaves out the footnotes and their numbers, which would distract while the sheikh recites. */
+    private fun readTranslations(surah: Int): List<String> {
+        val basmala = readLines("english.txt", 1).filter { (verse, _) -> verse == 1 }
+        val verses = readLines("english.txt", surah).groupBy { (verse, _) -> verse }.values
+        // The first line of a verse is its text, and the others are the footnotes
+        return (listOf(basmala) + verses).map { (textLine) -> textLine.second.replace(FootnoteNumber, "") }
+    }
+
+    /** Returns the number and the text of every verse. */
+    private fun readLines(file: String, surah: Int): List<Pair<Int, String>> =
+        openAsset("quran/$file").bufferedReader().useLines { lines ->
+            lines.dropWhile { !it.startsWith("$surah|") }
+                .takeWhile { it.startsWith("$surah|") }
+                .map { line ->
+                    val (_, verse, text) = line.split("|", limit = 3)
+                    verse.toInt() to text
+                }
+                .toList()
+        }
+
+    private fun readPhrases(reciter: String, surah: Int): List<WordSpan> {
+        val file = "words/$reciter/${surah.toString().padStart(3, '0')}.txt"
+        return openAsset(file).bufferedReader().useLines { lines ->
+            lines.map { line ->
+                val (firstVerse, firstWord, lastVerse, lastWord) = line.split(" ").map(String::toInt)
+                WordSpan(WordPlace(firstVerse, firstWord), WordPlace(lastVerse, lastWord))
+            }.toList()
+        }
+    }
+}

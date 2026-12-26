@@ -26,10 +26,13 @@ private const val LISTENING_PAUSE_MS = 1_000L
 val MediaItem.isForListening: Boolean
     get() = clippingConfiguration.endPositionMs != C.TIME_END_OF_SOURCE
 
+/** How long the phrase takes when the user only listens. */
+fun listeningMs(recitedMs: Long): Long = recitedMs + minOf(recitedMs, LISTENING_PAUSE_MS)
+
 fun MediaItem.Builder.setForListening(recitedMs: Long): MediaItem.Builder =
     setClippingConfiguration(
         MediaItem.ClippingConfiguration.Builder()
-            .setEndPositionMs(recitedMs + minOf(recitedMs, LISTENING_PAUSE_MS))
+            .setEndPositionMs(listeningMs(recitedMs))
             .build(),
     )
 

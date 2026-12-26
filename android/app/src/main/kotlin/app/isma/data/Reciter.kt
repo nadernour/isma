@@ -23,13 +23,13 @@ val reciters = listOf(
     Reciter(
         id = "minshawi-1967",
         name = R.string.minshawi,
-        release = "sound-minshawi-1967-v2",
+        release = "sound-minshawi-1967-v1",
         downloadBytes = R.array.download_bytes_minshawi_1967,
     ),
     Reciter(
         id = "husary",
         name = R.string.husary,
-        release = "sound-husary-v2",
+        release = "sound-husary-v1",
         downloadBytes = R.array.download_bytes_husary,
     ),
     Reciter(
@@ -49,6 +49,12 @@ val reciters = listOf(
         name = R.string.ayyub,
         release = "sound-ayyub-v1",
         downloadBytes = R.array.download_bytes_ayyub,
+    ),
+    Reciter(
+        id = "ibrahim-al-akhdar",
+        name = R.string.ibrahim_al_akhdar,
+        release = "sound-ibrahim-al-akhdar-v1",
+        downloadBytes = R.array.download_bytes_ibrahim_al_akhdar,
     ),
 )
 

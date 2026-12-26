@@ -1,9 +1,10 @@
 {
   "name": "Muhammad Siddiq al-Minshawi, murattal of 1967",
-  "release": "sound-minshawi-1967-v2",
+  "release": "sound-minshawi-1967-v1",
   "audio_url": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r4/{surah:03d}.mp3",
   "verse_times_url": "https://www.mp3quran.net/api/v3/ayat_timing?surah={surah}&read=10924",
   "surahs_with_opening": [1, 22, 24, 39, 49, 64, 79],
+  "surahs_with_closing": [16, 22, 23, 33, 38, 63, 78, 87],
   "late_verse_times": {"48": {"from_verse": 12, "late_ms": 124330}},
   "opus_kbps": 32,
   "quiet_db": 20,

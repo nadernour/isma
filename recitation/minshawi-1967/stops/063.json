@@ -26,7 +26,6 @@
     {"verses": [10, 10], "start_ms": 225240, "end_ms": 247880},
     {"verses": [10, 10], "start_ms": 249870, "end_ms": 267210},
     {"verses": [11, 11], "start_ms": 268720, "end_ms": 276770},
-    {"verses": [11, 11], "start_ms": 277670, "end_ms": 282660},
-    {"verses": [11, 11], "start_ms": 283550, "end_ms": 286610}
+    {"verses": [11, 11], "start_ms": 277670, "end_ms": 282660}
   ]
 }

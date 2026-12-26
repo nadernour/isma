@@ -36,8 +36,12 @@ interface PracticePlayer {
     /** Null while no surah is loaded. */
     val state: Flow<PlayerState?>
 
-    /** Loads the practice of a surah at the phrase the user reached, if it isn't loaded yet. */
-    suspend fun open(reciter: String, surah: Int)
+    /**
+     * Loads the practice of a surah at the phrase the user reached, if it isn't loaded yet.
+     *
+     * @param play whether it also starts. Otherwise a surah that is loaded already goes on.
+     */
+    suspend fun open(reciter: String, surah: Int, play: Boolean = false)
 
     /** Loads the practice of a surah again, after the user has chosen something else. */
     suspend fun reload(surah: Int, keepPlaying: Boolean = false)
@@ -51,6 +55,9 @@ interface PracticePlayer {
     suspend fun previousPhrase()
 
     suspend fun nextPhrase()
+
+    /** Goes to the phrase that this verse of the current surah starts with. */
+    suspend fun goToVerse(verse: Int)
 }
 
 @OptIn(UnstableApi::class)
@@ -73,11 +80,15 @@ class MediaControllerPracticePlayer(
     @kotlin.OptIn(ExperimentalCoroutinesApi::class)
     override val state: Flow<PlayerState?> = controller.flatMapLatest { it.states() }
 
-    override suspend fun open(reciter: String, surah: Int) = withController {
+    override suspend fun open(reciter: String, surah: Int, play: Boolean) = withController {
         val isLoaded = currentPhrase?.let { it.reciter == reciter && it.surah == surah } ?: false
         if (!isLoaded) {
             pause()
             load(surah)
+        }
+        if (play) {
+            prepare()
+            play()
         }
     }
 
@@ -102,6 +113,16 @@ class MediaControllerPracticePlayer(
     override suspend fun previousPhrase() = withController { seekToPrevious() }
 
     override suspend fun nextPhrase() = withController { seekToNextMediaItem() }
+
+    override suspend fun goToVerse(verse: Int) = withController {
+        val surah = currentPhrase?.surah
+        (0..<mediaItemCount)
+            .firstOrNull { index ->
+                val phrase = files.phrase(getMediaItemAt(index).mediaId)
+                phrase?.surah == surah && phrase?.verses?.contains(verse) == true
+            }
+            ?.let(::seekToDefaultPosition)
+    }
 
     private suspend fun withController(command: MediaController.() -> Unit) =
         controller.first().command()
@@ -128,6 +149,8 @@ class MediaControllerPracticePlayer(
         return PlayerState(
             phrase = currentPhrase ?: return null,
             round = round,
+            rounds = rounds,
+            rangeRound = rangeRound,
             positionMs = currentPosition,
             isPlaying = !Util.shouldShowPlayButton(this),
             hasNextPhrase = hasNextMediaItem(),

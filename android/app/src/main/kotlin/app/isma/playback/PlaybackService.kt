@@ -4,6 +4,7 @@ import android.app.PendingIntent
 import android.content.Intent
 import androidx.annotation.OptIn
 import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.session.DefaultMediaNotificationProvider
@@ -48,12 +49,16 @@ class PlaybackService : MediaLibraryService() {
         session = MediaLibrarySession.Builder(this, player, LibraryCallback())
             .setSessionActivity(openAppIntent())
             .build()
-        val repeater = LongPhraseRepeater(player, ::currentPhrase)
+        val repeater = Repeater(player) { it.phrase }
         player.addListener(repeater)
         player.addListener(PlaceKeeper())
         player.addListener(NextSurahLoader())
+        player.addListener(DamagedPhraseSkipper())
         scope.launch {
-            container.practiceRepository.longPhrases.collect { repeater.longPhrases = it }
+            container.practiceRepository.repetition.collect { repeater.repetition = it }
+        }
+        scope.launch {
+            container.practiceRepository.repeatsSurah.collect { repeater.repeatsSurah = it }
         }
         val notifications = DefaultMediaNotificationProvider(this)
         notifications.setSmallIcon(R.drawable.ic_notification)
@@ -89,19 +94,9 @@ class PlaybackService : MediaLibraryService() {
 
     /** Remembers the phrase the user reached, and returns to the first one at the end. */
     private inner class PlaceKeeper : Player.Listener {
-        private var lastPhrase: Phrase? = null
-
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             val phrase = currentPhrase ?: return
-            val finished = lastPhrase?.takeIf {
-                it.surah != phrase.surah && reason != Player.MEDIA_ITEM_TRANSITION_REASON_PLAYLIST_CHANGED
-            }
-            lastPhrase = phrase
-            scope.launch {
-                val practice = container.practiceRepository
-                finished?.let { practice.startAgain(it.reciter, it.surah) }
-                practice.setReachedPhrase(phrase)
-            }
+            scope.launch { container.practiceRepository.setReachedPhrase(phrase) }
         }
 
         override fun onPlaybackStateChanged(playbackState: Int) {
@@ -128,6 +123,23 @@ class PlaybackService : MediaLibraryService() {
                 player.addMediaItems(nextSurah)
                 player.removeMediaItems(/* fromIndex = */ 0, startOfSurah)
             }
+        }
+    }
+
+    /** Goes on with the next phrase when the file of one is damaged or gone. */
+    private inner class DamagedPhraseSkipper : Player.Listener {
+        override fun onPlayerError(error: PlaybackException) {
+            val isTheFile = error.errorCode in
+                PlaybackException.ERROR_CODE_IO_UNSPECIFIED..<PlaybackException.ERROR_CODE_DECODER_INIT_FAILED
+            if (!isTheFile) return
+            val player = session.player
+            if (player.hasNextMediaItem()) {
+                player.seekToNextMediaItem()
+            } else {
+                player.pause()
+                player.seekToDefaultPosition(startOfSurah)
+            }
+            player.prepare()
         }
     }
 

@@ -18,7 +18,7 @@
     {"verses": [12, 12], "start_ms": 157720, "end_ms": 163440},
     {"verses": [13, 13], "start_ms": 164700, "end_ms": 171110},
     {"verses": [14, 14], "start_ms": 172410, "end_ms": 177390},
-    {"verses": [15, 15], "start_ms": 178580, "end_ms": 182920},
+    {"verses": [15, 15], "start_ms": 178460, "end_ms": 182920},
     {"verses": [16, 16], "start_ms": 184180, "end_ms": 189470},
     {"verses": [17, 17], "start_ms": 191060, "end_ms": 196790},
     {"verses": [18, 18], "start_ms": 198210, "end_ms": 202140},

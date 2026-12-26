@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -52,7 +53,7 @@ class Reciter:
             command = [FFMPEG, "-v", "error", "-y", "-ss", f"{clip['start_ms']}ms", "-to", f"{clip['end_ms']}ms"]
             command += ["-i", self.audio(clip["surah"]), "-i", recording, "-filter_complex"]
             command += ["[0:a]apad=pad_dur=500ms[basmala];[basmala][1:a]concat=v=0:a=1", "-fflags", "+bitexact"]
-            partial = file.with_suffix(".part.flac")
+            partial = file.with_suffix(f".{os.getpid()}.part.flac")
             subprocess.run([*command, partial], check=True)
             partial.replace(file)
         return file
@@ -91,10 +92,13 @@ class Reciter:
         text = f'{{\n  "audio_sha256": "{sha256(self.audio(surah))}",\n  "phrases": [\n{lines}\n  ]\n}}\n'
         file.write_text(text, encoding="utf-8", newline="\n")
 
-    def read_stops(self, surah: int) -> list[Phrase]:
-        """Return the phrases, but only if the recording is still the one that they were found in."""
+    def read_stops(self, surah: int, check_recording: bool = True) -> list[Phrase]:
+        """Return the phrases, but only if the recording is still the one that they were found in.
+
+        What works with the published sound doesn't need the recording, which can be a big download.
+        """
         stops = json.loads(self.stops_file(surah).read_text(encoding="utf-8"))
-        if stops["audio_sha256"] != sha256(self.audio(surah)):
+        if check_recording and stops["audio_sha256"] != sha256(self.audio(surah)):
             raise SystemExit(f"The recording of surah {surah} has changed. Find its stops again.")
         phrases = [Phrase(*phrase["verses"], phrase["start_ms"], phrase["end_ms"]) for phrase in stops["phrases"]]
         for phrase in phrases:
@@ -109,7 +113,7 @@ class Reciter:
 def fetch(url: str, file: Path) -> Path:
     if not file.exists():
         file.parent.mkdir(parents=True, exist_ok=True)
-        partial = file.with_suffix(".part")
+        partial = file.with_suffix(f".{os.getpid()}.part")  # others may fetch it at the same time
         request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(request, timeout=60) as response, partial.open("wb") as target:
             shutil.copyfileobj(response, target)
