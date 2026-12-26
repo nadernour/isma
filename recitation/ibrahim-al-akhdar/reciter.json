@@ -1,0 +1,12 @@
+{
+  "name": "Ibrahim al-Akhdar, studio recording",
+  "release": "sound-ibrahim-al-akhdar-v1",
+  "audio_url": "https://cdn.mp3quran.net/audio/ibrahim-akhdar/r1/{surah:03d}.mp3",
+  "verse_times_url": "https://www.mp3quran.net/api/v3/ayat_timing?surah={surah}&read=1",
+  "surahs_with_opening": [1],
+  "late_verse_times": {},
+  "opus_kbps": 32,
+  "quiet_db": 20,
+  "shortest_stop_ms": 500,
+  "shortest_stop_after_verse_ms": 300
+}

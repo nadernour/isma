@@ -1,7 +1,7 @@
 {
   "audio_sha256": "698ebcf8788e1793eb03edd3341859c1f9fae8f3d5e3ace8963918a7351f121f",
   "phrases": [
-    {"verses": [0, 0], "start_ms": 670, "end_ms": 5490},
+    {"verses": [0, 0], "start_ms": 370, "end_ms": 5490},
     {"verses": [1, 1], "start_ms": 7390, "end_ms": 11180},
     {"verses": [2, 2], "start_ms": 12630, "end_ms": 18820},
     {"verses": [3, 3], "start_ms": 20350, "end_ms": 31500},
@@ -19,7 +19,7 @@
     {"verses": [11, 11], "start_ms": 204050, "end_ms": 211600},
     {"verses": [12, 12], "start_ms": 214260, "end_ms": 227660},
     {"verses": [12, 12], "start_ms": 230380, "end_ms": 238980},
-    {"verses": [12, 12], "start_ms": 241100, "end_ms": 246650},
+    {"verses": [12, 12], "start_ms": 240960, "end_ms": 246650},
     {"verses": [13, 13], "start_ms": 250870, "end_ms": 263260},
     {"verses": [14, 14], "start_ms": 265430, "end_ms": 279850},
     {"verses": [14, 14], "start_ms": 282220, "end_ms": 301600},
@@ -71,7 +71,7 @@
     {"verses": [41, 41], "start_ms": 1034380, "end_ms": 1040730},
     {"verses": [42, 42], "start_ms": 1042790, "end_ms": 1052660},
     {"verses": [42, 42], "start_ms": 1054350, "end_ms": 1061930},
-    {"verses": [43, 43], "start_ms": 1065260, "end_ms": 1075360},
+    {"verses": [43, 43], "start_ms": 1065260, "end_ms": 1075630},
     {"verses": [43, 43], "start_ms": 1077280, "end_ms": 1088390},
     {"verses": [44, 44], "start_ms": 1091530, "end_ms": 1105130},
     {"verses": [44, 44], "start_ms": 1106780, "end_ms": 1111550},
@@ -93,7 +93,7 @@
     {"verses": [50, 50], "start_ms": 1352840, "end_ms": 1370060},
     {"verses": [51, 51], "start_ms": 1375750, "end_ms": 1398480},
     {"verses": [52, 52], "start_ms": 1401580, "end_ms": 1422260},
-    {"verses": [53, 53], "start_ms": 1425640, "end_ms": 1443840},
+    {"verses": [53, 53], "start_ms": 1425640, "end_ms": 1444840},
     {"verses": [53, 53], "start_ms": 1446950, "end_ms": 1459040},
     {"verses": [54, 54], "start_ms": 1460980, "end_ms": 1472430},
     {"verses": [54, 54], "start_ms": 1474210, "end_ms": 1485260}

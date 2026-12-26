@@ -33,7 +33,7 @@
     {"verses": [10, 10], "start_ms": 283660, "end_ms": 292080},
     {"verses": [10, 10], "start_ms": 293050, "end_ms": 306200},
     {"verses": [11, 11], "start_ms": 307420, "end_ms": 322460},
-    {"verses": [11, 11], "start_ms": 323580, "end_ms": 340790},
+    {"verses": [11, 11], "start_ms": 323410, "end_ms": 340790},
     {"verses": [12, 12], "start_ms": 341870, "end_ms": 352830},
     {"verses": [12, 12], "start_ms": 353950, "end_ms": 358980},
     {"verses": [12, 12], "start_ms": 359780, "end_ms": 363060}

@@ -23,15 +23,6 @@ class ContactTest {
     @Test
     fun contactUsStartsAnEmail() = assertOpens(R.string.contact_us, IntentFilter(Intent.ACTION_CHOOSER))
 
-    @Test
-    fun privacyPolicyOpensItsPage() {
-        val page = IntentFilter(Intent.ACTION_VIEW).apply {
-            addDataScheme("https")
-            addDataAuthority("nadernour.github.io", null)
-        }
-        assertOpens(R.string.privacy_policy, page)
-    }
-
     /** The other app doesn't really open, so the emulator needs no browser and no email. */
     private fun assertOpens(@StringRes menuItem: Int, expected: IntentFilter) {
         val instrumentation = InstrumentationRegistry.getInstrumentation()
@@ -39,8 +30,8 @@ class ContactTest {
         instrumentation.addMonitor(monitor)
         try {
             val steps = Steps(compose)
-            steps.waitForText(R.string.download_all)
-            steps.press(R.string.more_options)
+            steps.waitForText(testReciter.name)
+            steps.press(R.string.menu)
             steps.waitForText(menuItem)
             compose.onNodeWithText(steps.text(menuItem)).performClick()
             compose.waitUntil(5_000) { monitor.hits == 1 }

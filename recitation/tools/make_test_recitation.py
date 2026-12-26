@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from cut_sound import SOUND_SAMPLES_PER_MS, write_archive
+from cut_sound import OPUS_OPTIONS, SOUND_SAMPLES_PER_MS, write_archive
 from recitation import Phrase
 
 PAUSE_MS = 1_000
@@ -28,7 +28,7 @@ def main() -> None:
         start_ms += length_ms + PAUSE_MS
 
     args.archive.parent.mkdir(parents=True, exist_ok=True)
-    write_archive(args.archive, phrases, np.concatenate(sound).astype(np.int16), kbps=32)
+    write_archive(args.archive, phrases, np.concatenate(sound).astype(np.int16), ["-b:a", "32k", *OPUS_OPTIONS])
 
 
 def tone(hz: int, length_ms: int) -> np.ndarray:

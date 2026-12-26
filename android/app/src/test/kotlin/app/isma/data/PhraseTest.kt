@@ -34,12 +34,4 @@ class PhraseTest {
         assertTrue(joined.isIn(152..160))
         assertFalse(joined.isIn(153..160))
     }
-
-    @Test
-    fun onlyLongPhrasesArePractisedSeveralTimes() {
-        val longPhrases = LongPhrases(seconds = 15, rounds = 3)
-
-        assertEquals(1, longPhrases.roundsOf(phrase(recitedMs = 15_000)))
-        assertEquals(3, longPhrases.roundsOf(phrase(recitedMs = 15_010)))
-    }
 }

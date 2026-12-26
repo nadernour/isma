@@ -6,12 +6,16 @@ import app.isma.data.Phrase
  * What the player is doing.
  *
  * @property isListening whether the user only listens, and has no turn.
- * @property round which time the phrase is practised, starting at 1.
+ * @property round which time the part or verse is practised, starting at 1.
+ * @property rounds how often it is practised.
+ * @property rangeRound which time all the chosen verses are practised, starting at 1.
  * @property positionMs the position in the phrase and the silence after it.
  */
 data class PlayerState(
     val phrase: Phrase,
     val round: Int = 1,
+    val rounds: Int = 1,
+    val rangeRound: Int = 1,
     val positionMs: Long = 0,
     val isPlaying: Boolean = false,
     val hasNextPhrase: Boolean = true,

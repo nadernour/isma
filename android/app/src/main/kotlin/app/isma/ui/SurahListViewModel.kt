@@ -15,23 +15,31 @@ import app.isma.data.Surah
 import app.isma.data.surahs
 import app.isma.playback.PracticePlayer
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 /**
  * @property downloadOfAll its progress counts everything that is on this phone.
  * @property lastSurah the number of the surah that was practised last, if it is on this phone.
+ * @property lastVerse the verse that the user reached in it. Verse 0 is the basmala.
+ * @property playingSurah the number of the surah that this reciter recites now.
  */
 data class SurahListUiState(
     val reciter: Reciter,
     val surahs: List<SurahUiState>,
     val downloadOfAll: DownloadState,
     val lastSurah: Int?,
+    val lastVerse: Int,
+    val playingSurah: Int? = null,
 )
 
 data class SurahUiState(val surah: Surah, val download: DownloadState)
@@ -50,15 +58,33 @@ class SurahListViewModel(
             recitationRepository.downloads(reciter.id),
             recitationRepository.downloadOfAll(reciter.id),
             practiceRepository.lastSurah,
-        ) { downloads, downloadOfAll, lastSurah ->
+            practiceRepository.reachedVerse,
+            playingSurah(reciter),
+        ) { downloads, downloadOfAll, lastSurah, lastVerse, playingSurah ->
             SurahListUiState(
                 reciter,
                 surahs.map { SurahUiState(it, downloads[it.number] ?: DownloadState.Missing) },
                 downloadOfAll.withTotalProgress(surahs, downloads),
                 lastSurah.takeIf { downloads[it] == DownloadState.Ready },
+                lastVerse,
+                playingSurah,
             )
         }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    /** The list doesn't wait for the player, which takes a moment to start. */
+    private fun playingSurah(reciter: Reciter): Flow<Int?> = player.state
+        .map { state ->
+            state?.takeIf { it.isPlaying && it.phrase.reciter == reciter.id }?.phrase?.surah
+        }
+        .onStart { emit(null) }
+        .distinctUntilChanged()
+
+    fun pause() {
+        viewModelScope.launch {
+            if (player.state.first()?.isPlaying == true) player.playOrPause()
+        }
+    }
 
     /** Whoever was reciting stops, because the screen now shows somebody else. */
     fun setReciter(reciter: Reciter) {
@@ -81,26 +107,19 @@ class SurahListViewModel(
         }
     }
 
-    fun downloadAll() {
-        viewModelScope.launch {
-            recitationRepository.downloadAll(practiceRepository.reciter.first().id)
-        }
-    }
-
     fun cancelDownloadOfAll() {
         viewModelScope.launch {
             recitationRepository.cancelDownloadOfAll(practiceRepository.reciter.first().id)
         }
     }
 
-    fun deleteDownloads(surahs: List<Surah>) {
+    fun downloadAll() {
         viewModelScope.launch {
-            val reciter = practiceRepository.reciter.first().id
-            val numbers = surahs.map(Surah::number).toSet()
-            player.unload(reciter, numbers)
-            recitationRepository.delete(reciter, numbers)
+            recitationRepository.downloadAll(practiceRepository.reciter.first().id)
         }
     }
+
+    fun forgetFailedDownloads() = recitationRepository.forgetFailedDownloads()
 
     /** Loads the practice again, so that the media controls get it in the new language. */
     fun languageChanged() {
@@ -125,7 +144,7 @@ class SurahListViewModel(
 }
 
 /** Counts megabytes and not surahs, because al-Baqarah takes as long as many short ones. */
-private fun DownloadOfAll.withTotalProgress(
+fun DownloadOfAll.withTotalProgress(
     surahs: List<Surah>,
     downloads: Map<Int, DownloadState>,
 ): DownloadState {

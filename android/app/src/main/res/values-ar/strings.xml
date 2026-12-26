@@ -10,9 +10,11 @@
     <string name="abdul_basit">عبد الباسط عبد الصمد</string>
     <string name="ali_jaber">علي جابر</string>
     <string name="ayyub">محمد أيوب</string>
+    <string name="ibrahim_al_akhdar">إبراهيم الأخضر</string>
 
     <!-- The list of surahs -->
     <string name="surahs">السور</string>
+    <string name="continue_practice">متابعة</string>
     <plurals name="verse_count">
         <item quantity="zero">%1$d آية</item>
         <item quantity="one">آية واحدة</item>
@@ -21,39 +23,54 @@
         <item quantity="many">%1$d آية</item>
         <item quantity="other">%1$d آية</item>
     </plurals>
+    <plurals name="surah_count">
+        <item quantity="zero">%1$d سورة</item>
+        <item quantity="one">سورة واحدة</item>
+        <item quantity="two">سورتان</item>
+        <item quantity="few">%1$d سور</item>
+        <item quantity="many">%1$d سورة</item>
+        <item quantity="other">%1$d سورة</item>
+    </plurals>
     <string name="megabytes">%1$.1f م.ب</string>
     <string name="download">تنزيل</string>
+    <string name="downloading">جارٍ التنزيل</string>
     <string name="cancel_download">إلغاء التنزيل</string>
     <string name="waiting_for_internet">في انتظار الاتصال بالإنترنت</string>
     <string name="download_failed">تعذّر التنزيل. اضغط للمحاولة مرة أخرى.</string>
     <string name="storage_full">لا توجد مساحة كافية. اضغط للمحاولة مرة أخرى.</string>
     <string name="downloaded">تم التنزيل</string>
-    <string name="remove_download">حذف التنزيل</string>
-    <string name="remove_surah">حذف %1$s؟</string>
-    <string name="remove_explanation">سيوفّر هذا نحو %1$s من مساحة هاتفك. يمكنك تنزيلها مرة أخرى في أي وقت.</string>
     <string name="remove">حذف</string>
     <string name="keep">إبقاء</string>
-    <string name="more_options">خيارات أخرى</string>
+    <string name="menu">القائمة</string>
+    <string name="theme">فاتح أو داكن</string>
+    <string name="theme_phone">مثل الهاتف</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="downloads">التنزيلات</string>
+    <string name="no_downloads">لا توجد تنزيلات</string>
     <string name="contact_us">تواصل معنا</string>
-    <string name="privacy_policy">سياسة الخصوصية</string>
     <string name="download_all">تنزيل الكل</string>
     <string name="download_all_question">تنزيل كل السور؟</string>
     <string name="download_all_explanation">الحجم نحو %1$s، ويُفضَّل استخدام الواي فاي. بعد ذلك يعمل كل شيء بدون إنترنت.</string>
     <string name="not_now">ليس الآن</string>
     <string name="downloading_all">جارٍ التنزيل: %1$d من %2$d</string>
+    <string name="download_stopped">توقّف التنزيل: %1$d من %2$d</string>
+    <string name="try_again">حاول مرة أخرى</string>
+    <string name="close">إغلاق</string>
     <string name="all_failed">توقّف التنزيل. اضغط على «تنزيل الكل» للمتابعة.</string>
     <string name="all_storage_full">لا توجد مساحة كافية على هاتفك لكل السور.</string>
     <string name="remove_all">حذف الكل</string>
     <string name="remove_all_question">حذف كل السور؟</string>
     <string name="remove_all_explanation">سيحذف هذا تنزيلات الشيخ %1$s ويوفّر نحو %2$s. يمكنك تنزيلها مرة أخرى في أي وقت.</string>
-    <string name="choose_surah">اختر سورة للتدرّب عليها</string>
+    <string name="choose_surah">اختر سورة</string>
 
     <!-- Practising -->
     <string name="back">رجوع</string>
-    <string name="practise">ردد</string>
+    <string name="practise">احفظ</string>
+    <string name="listen_only">اسمع فقط</string>
     <string name="listen">اسمع</string>
-    <string name="your_turn">دورك</string>
-    <string name="round">المرة %1$d من %2$d</string>
+    <string name="your_turn">ردد</string>
+    <string name="round">%1$d من %2$d</string>
     <string name="basmala">البسملة</string>
     <string name="verse">الآية %1$d</string>
     <string name="verses">الآيات %1$d–%2$d</string>
@@ -67,20 +84,23 @@
     <!-- Choosing what to practise -->
     <string name="range">%1$d–%2$d</string>
     <string name="practised_verses">الآيات</string>
+    <string name="which_verses">أي الآيات؟</string>
+    <string name="from_verse">من</string>
+    <string name="to_verse">إلى</string>
+    <string name="done">تم</string>
+    <string name="go_to_verse">اذهب إلى آية</string>
+    <string name="repeat_surah">تكرار السورة</string>
+    <string name="on">نعم</string>
+    <string name="off">لا</string>
     <string name="whole_surah">السورة كاملة</string>
-    <string name="tap_first_verse">اضغط على أول آية</string>
-    <string name="tap_last_verse">اضغط على آخر آية</string>
-    <string name="long_phrases">المقاطع الطويلة</string>
-    <string name="longer_than">أطول من</string>
-    <string name="practise_each">تكرار كل مقطع</string>
-    <plurals name="seconds">
-        <item quantity="zero">%1$d ثانية</item>
-        <item quantity="one">ثانية واحدة</item>
-        <item quantity="two">ثانيتان</item>
-        <item quantity="few">%1$d ثوانٍ</item>
-        <item quantity="many">%1$d ثانية</item>
-        <item quantity="other">%1$d ثانية</item>
-    </plurals>
+    <string name="repeat">التكرار</string>
+    <string name="each_part">كل مقطع من الآية الطويلة</string>
+    <string name="each_verse">كل آية</string>
+    <string name="repeat_each_verse">تكرار كل آية</string>
+    <string name="without_end">بلا توقف</string>
+    <string name="range_without_end">ثم يبدأ الكل من جديد حتى توقفه.</string>
+    <string name="less">%1$s: أقل</string>
+    <string name="more">%1$s: أكثر</string>
     <plurals name="times">
         <item quantity="zero">%1$d مرة</item>
         <item quantity="one">مرة واحدة</item>
@@ -89,6 +109,28 @@
         <item quantity="many">%1$d مرة</item>
         <item quantity="other">%1$d مرة</item>
     </plurals>
-    <string name="less">%1$s: أقل</string>
-    <string name="more">%1$s: أكثر</string>
+    <plurals name="practise_each_part">
+        <item quantity="zero">وفي الآية الطويلة تردد كل مقطع %1$d مرة.</item>
+        <item quantity="one">وفي الآية الطويلة تردد كل مقطع مرة واحدة.</item>
+        <item quantity="two">وفي الآية الطويلة تردد كل مقطع مرتين.</item>
+        <item quantity="few">وفي الآية الطويلة تردد كل مقطع %1$d مرات.</item>
+        <item quantity="many">وفي الآية الطويلة تردد كل مقطع %1$d مرة.</item>
+        <item quantity="other">وفي الآية الطويلة تردد كل مقطع %1$d مرة.</item>
+    </plurals>
+    <plurals name="practise_each_verse">
+        <item quantity="zero">تردد كل آية %1$d مرة.</item>
+        <item quantity="one">تردد كل آية مرة واحدة.</item>
+        <item quantity="two">تردد كل آية مرتين.</item>
+        <item quantity="few">تردد كل آية %1$d مرات.</item>
+        <item quantity="many">تردد كل آية %1$d مرة.</item>
+        <item quantity="other">تردد كل آية %1$d مرة.</item>
+    </plurals>
+    <plurals name="practise_range">
+        <item quantity="zero">ويتكرر الكل %1$d مرة.</item>
+        <item quantity="one">ويتكرر الكل مرة واحدة.</item>
+        <item quantity="two">ويتكرر الكل مرتين.</item>
+        <item quantity="few">ويتكرر الكل %1$d مرات.</item>
+        <item quantity="many">ويتكرر الكل %1$d مرة.</item>
+        <item quantity="other">ويتكرر الكل %1$d مرة.</item>
+    </plurals>
 </resources>

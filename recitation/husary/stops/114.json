@@ -6,7 +6,7 @@
     {"verses": [2, 2], "start_ms": 16520, "end_ms": 20060},
     {"verses": [3, 3], "start_ms": 21280, "end_ms": 25100},
     {"verses": [4, 4], "start_ms": 26330, "end_ms": 34540},
-    {"verses": [5, 5], "start_ms": 35970, "end_ms": 44910},
+    {"verses": [5, 5], "start_ms": 35970, "end_ms": 45270},
     {"verses": [6, 6], "start_ms": 46480, "end_ms": 52840}
   ]
 }

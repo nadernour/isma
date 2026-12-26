@@ -6,9 +6,11 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import app.isma.IsmaApplication
-import app.isma.data.LongPhrases
 import app.isma.data.PracticeRepository
+import app.isma.data.QuranText
+import app.isma.data.Repetition
 import app.isma.data.Surah
+import app.isma.data.SurahText
 import app.isma.playback.PlayerState
 import app.isma.playback.PracticePlayer
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -20,22 +22,30 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.runningReduce
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
-/** @property player null until the surah is loaded. */
+/**
+ * @property repeatsSurah whether the surah starts again at its end while the user only listens.
+ * @property player null until the surah is loaded.
+ * @property text null for the moment until it is read.
+ */
 data class PracticeUiState(
     val verses: IntRange,
     val isListening: Boolean,
-    val longPhrases: LongPhrases,
+    val repetition: Repetition,
     val player: PlayerState?,
+    val text: SurahText?,
+    val repeatsSurah: Boolean = false,
 )
 
 class PracticeViewModel(
     private val practiceRepository: PracticeRepository,
     private val player: PracticePlayer,
+    private val quranText: QuranText,
 ) : ViewModel() {
     private val openSurah = MutableStateFlow<Surah?>(null)
     private val playerState = player.state.stateWhileUsed()
@@ -49,22 +59,35 @@ class PracticeViewModel(
         val surahState = playerState.map { state ->
             state?.takeIf { it.phrase.reciter == reciter.id && it.phrase.surah == surah.number }
         }
+        val text = flow {
+            emit(null)
+            emit(quranText.surah(reciter.id, surah.number))
+        }
         combine(
             practiceRepository.practice(reciter.id, surah),
             practiceRepository.isListening,
-            practiceRepository.longPhrases,
+            practiceRepository.repetition,
             // Keeps the end of a surah on the screen until the screen follows to the next one
             surahState.runningReduce { last, state -> state ?: last },
-        ) { practice, isListening, longPhrases, player ->
-            PracticeUiState(practice.verses, isListening, longPhrases, player)
+            text,
+        ) { practice, isListening, repetition, player, text ->
+            PracticeUiState(practice.verses, isListening, repetition, player, text)
+        }.combine(practiceRepository.repeatsSurah) { state, repeatsSurah ->
+            state.copy(repeatsSurah = repeatsSurah)
         }
     }.stateWhileUsed()
 
-    fun open(surah: Surah) {
+    /** @param play whether it also starts to play. */
+    fun open(surah: Surah, play: Boolean = false) {
         openSurah.value = surah
         viewModelScope.launch {
-            player.open(practiceRepository.reciter.first().id, surah.number)
+            player.open(practiceRepository.reciter.first().id, surah.number, play)
         }
+    }
+
+    /** Shows the surah that the player has gone on to. Opening it could undo what the player did since. */
+    fun follow(surah: Surah) {
+        openSurah.value = surah
     }
 
     fun setVerses(verses: IntRange) {
@@ -75,7 +98,7 @@ class PracticeViewModel(
         }
     }
 
-    /** The current phrase starts again in the other mode. */
+    /** Goes on at the same place, or with the first of the chosen verses if it isn't one of them. */
     fun setListening(isListening: Boolean) {
         val surah = openSurah.value ?: return
         viewModelScope.launch {
@@ -84,8 +107,16 @@ class PracticeViewModel(
         }
     }
 
-    fun setLongPhrases(longPhrases: LongPhrases) {
-        viewModelScope.launch { practiceRepository.setLongPhrases(longPhrases) }
+    fun setRepetition(repetition: Repetition) {
+        viewModelScope.launch { practiceRepository.setRepetition(repetition) }
+    }
+
+    fun setRepeatsSurah(repeatsSurah: Boolean) {
+        viewModelScope.launch { practiceRepository.setRepeatsSurah(repeatsSurah) }
+    }
+
+    fun goToVerse(verse: Int) {
+        viewModelScope.launch { player.goToVerse(verse) }
     }
 
     fun playOrPause() {
@@ -108,7 +139,11 @@ class PracticeViewModel(
         val Factory = viewModelFactory {
             initializer {
                 val container = (this[APPLICATION_KEY] as IsmaApplication).container
-                PracticeViewModel(container.practiceRepository, container.practicePlayer)
+                PracticeViewModel(
+                    container.practiceRepository,
+                    container.practicePlayer,
+                    container.quranText,
+                )
             }
         }
     }

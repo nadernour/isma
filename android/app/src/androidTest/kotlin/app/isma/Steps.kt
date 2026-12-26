@@ -5,16 +5,19 @@ import android.os.ParcelFileDescriptor
 import androidx.annotation.StringRes
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasStateDescription
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.ComposeTestRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.waitUntilAtLeastOneExists
 import androidx.compose.ui.test.waitUntilDoesNotExist
@@ -37,14 +40,63 @@ fun runShellCommand(command: String) {
 /** What a user does in the app. The texts of [context] tell in which language the app is. */
 @OptIn(ExperimentalTestApi::class)
 class Steps(private val compose: ComposeTestRule, private val context: Context = testApp) {
-    private val surah = hasText(context.resources.surahName(TEST_SURAH))
+    /** The button "Continue" can have the same name, but not the number. */
+    private val surah = hasText(context.resources.surahName(TEST_SURAH)) and
+        hasText(text(R.string.number, TEST_SURAH))
     val downloadedSurah = surah and hasStateDescription(text(R.string.downloaded))
 
+    /** The download opens the surah, and a tap on a downloaded one also plays it. */
     fun openTestSurah() {
         downloadTestSurahFromList()
-        compose.onNode(surah).performClick()
+        if (!isPractising()) {
+            compose.onNode(downloadedSurah).performClick()
+            waitFor(hasContentDescription(text(R.string.pause)))
+            press(R.string.pause)
+        }
         waitFor(hasContentDescription(text(R.string.play)))
     }
+
+    /** Leaves the practice. A tablet has the list next to it, and no such button. */
+    fun goBack() {
+        val back = hasContentDescription(text(R.string.back))
+        if (compose.onAllNodes(back).fetchSemanticsNodes().isEmpty()) return
+        compose.onNode(back).performClick()
+        compose.waitUntilDoesNotExist(back, TIMEOUT_MS)
+    }
+
+    fun scrollToTop() {
+        compose.onNode(hasScrollToNodeAction()).performScrollToIndex(0)
+    }
+
+    /** Makes the whole row of the surah visible. The end of the list can leave it half under the top bar. */
+    fun scrollToTestSurah() {
+        // The card "Continue" is the first item, so this is the surah before it
+        compose.onNode(hasScrollToNodeAction()).performScrollToIndex(TEST_SURAH - 1)
+    }
+
+    fun isTablet(): Boolean = context.resources.configuration.screenWidthDp >= 840
+
+    /** The boxes above the verses have the same numbers, but also a name. */
+    fun tapVerse(verse: Int) {
+        val hasName = hasText(text(R.string.from_verse)) or hasText(text(R.string.to_verse)) or
+            hasText(text(R.string.go_to_verse))
+        compose.onNode(hasText(text(R.string.number, verse)) and hasClickAction() and isInSheet and !hasName)
+            .performClick()
+    }
+
+    fun openDownloads() {
+        press(R.string.menu)
+        waitForText(R.string.downloads)
+        compose.onNodeWithText(text(R.string.downloads)).performClick()
+        waitFor(hasContentDescription(text(R.string.back)))
+    }
+
+    /** A sheet has a window of its own, and the list of surahs behind it has numbers too. */
+    private val isInSheet = hasAnyAncestor(hasAnyDescendant(hasText(text(R.string.which_verses)))) or
+        hasAnyAncestor(hasAnyDescendant(hasText(text(R.string.go_to_verse)) and !hasClickAction()))
+
+    private fun isPractising(): Boolean =
+        compose.onAllNodesWithText(text(R.string.practise)).fetchSemanticsNodes().isNotEmpty()
 
     fun downloadTestSurahFromList() {
         waitFor(hasScrollToNodeAction())
@@ -52,13 +104,7 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
         // A tap on a downloaded surah would open it
         val isDownloaded = compose.onAllNodes(downloadedSurah).fetchSemanticsNodes().isNotEmpty()
         if (!isDownloaded) compose.onNode(surah).performClick()
-        waitFor(downloadedSurah)
-    }
-
-    /** The surah can be half outside the screen, where its button can't be pressed. */
-    fun scrollPastTestSurah() {
-        val laterSurah = hasText(context.resources.surahName(TEST_SURAH + 2))
-        compose.onNode(hasScrollToNodeAction()).performScrollToNode(laterSurah)
+        if (!isDownloaded) waitFor(hasText(text(R.string.practise)))
     }
 
     fun press(@StringRes button: Int) {
@@ -78,7 +124,7 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
         // The word is in the ring as well
         val button = hasText(text(mode)) and hasClickAction()
         waitFor(button) // A sheet that is just closing can still cover it
-        compose.onNode(button).performScrollTo().performClick()
+        compose.onNode(button).performClick()
     }
 
     fun waitFor(matcher: SemanticsMatcher) =

@@ -2,7 +2,8 @@ package app.isma
 
 import android.os.SystemClock
 import androidx.test.core.app.ActivityScenario
-import app.isma.data.LongPhrases
+import app.isma.data.Practice
+import app.isma.data.Repetition
 import app.isma.data.Surah
 import app.isma.playback.PlayerState
 import kotlin.test.AfterTest
@@ -11,6 +12,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.filterNotNull
@@ -34,7 +36,6 @@ class PlaybackTest {
     fun openApp() {
         runBlocking {
             downloadTestSurah()
-            practice.setLongPhrases(LongPhrases(seconds = 1, rounds = 3))
         }
         app = ActivityScenario.launch(MainActivity::class.java)
     }
@@ -44,20 +45,155 @@ class PlaybackTest {
 
     @Test
     fun everyPhraseIsFollowedByTheUsersTurn() = practise { states, turns ->
-        val seconds = playToTheEnd(states, turns, upTo = 15.0)
+        val seconds = playToTheEnd(states, turns, upTo = 10.0)
         val end = states.first()
 
-        val expected = listOf(
-            "0" to 1, "1" to 1, "2" to 1, "3" to 1, "3" to 2, "3" to 3, "4" to 1,
-        ).flatMap { (phrase, round) -> listOf("$phrase/$round listen", "$phrase/$round recite") }
-        assertEquals(expected + "0/1 listen", turns.toList())
+        assertEquals(bothTurns("0/1", "1/1", "2/1", "3/1", "4/1") + "0/1 listen", turns.toList())
         assertEquals(0, end.phrase.index)
-        assertTrue(seconds in 11.8..15.0, "All turns took $seconds seconds instead of 12")
+        assertTrue(seconds in 7.0..10.0, "All turns took $seconds seconds instead of 7.2")
+    }
+
+    @Test
+    fun verseIsRepeatedWithAllItsParts() = practise { states, turns ->
+        practice.setRepetition(Repetition(verseRounds = 2))
+
+        val seconds = playToTheEnd(states, turns, upTo = 18.0)
+
+        val expected = bothTurns(
+            "0/1", "0/2", "1/1", "1/2", "2/1", "3/1", "2/2", "3/2", "4/1", "4/2",
+        )
+        assertEquals(expected + "0/1 listen", turns.toList())
+        assertTrue(seconds in 13.6..18.0, "All turns took $seconds seconds instead of 14.4")
+    }
+
+    @Test
+    fun partIsRepeatedAlone() = practise { states, turns ->
+        practice.setRepetition(Repetition(partRounds = 2, verseRounds = 1))
+        practice.setVerses(TEST_SURAH, 2..2)
+        player.reload(TEST_SURAH)
+        states.first { it.phrase.index == 2 }
+
+        playToTheEnd(states, turns, upTo = 10.0)
+
+        val expected = bothTurns("2/1", "2/2", "3/1", "3/2")
+        assertEquals(expected + "2/1 listen", turns.toList())
+    }
+
+    @Test
+    fun partsAreRepeatedAndThenTheWholeVerse() = practise { states, turns ->
+        practice.setRepetition(Repetition(partRounds = 2, verseRounds = 2))
+        practice.setVerses(TEST_SURAH, 2..3)
+        player.reload(TEST_SURAH)
+        states.first { it.phrase.index == 2 }
+
+        playToTheEnd(states, turns, upTo = 20.0)
+
+        val verse = bothTurns("2/1", "2/2", "3/1", "3/2")
+        // The next verse has only one part, so it follows the number of the verses
+        assertEquals(verse + verse + bothTurns("4/1", "4/2") + "2/1 listen", turns.toList())
+    }
+
+    @Test
+    fun chosenVersesAreRepeatedTogether() = practise { states, turns ->
+        practice.setRepetition(Repetition(verseRounds = 1, rangeRounds = 2))
+        practice.setVerses(TEST_SURAH, 2..3)
+        player.reload(TEST_SURAH)
+        states.first { it.phrase.index == 2 }
+        val rangeRounds = mutableSetOf<Int>()
+
+        coroutineScope {
+            val observing = launch { states.collect { rangeRounds += it.rangeRound } }
+            playToTheEnd(states, turns, upTo = 14.0)
+            observing.cancel()
+        }
+
+        val once = bothTurns("2/1", "3/1", "4/1")
+        assertEquals(once + once + "2/1 listen", turns.toList())
+        assertEquals(setOf(1, 2), rangeRounds)
+    }
+
+    @Test
+    fun wholeSurahIsRepeatedBeforeTheNextOne() = practise { states, turns ->
+        downloadTestSurah(NEXT_SURAH)
+        practice.setRepetition(Repetition(verseRounds = 1, rangeRounds = 2))
+        player.reload(TEST_SURAH)
+        states.first { it.phrase.index == 0 }
+        turns.clear()
+
+        player.playOrPause()
+        val next = states.first { it.phrase.surah == NEXT_SURAH }
+
+        assertEquals(1, next.rangeRound)
+        assertEquals(2, turns.count { it == "4/1 recite" })
+    }
+
+    @Test
+    fun bothModesGoOnAtTheSamePlace() = practise { states, _ ->
+        practice.setVerses(TEST_SURAH, 2..3)
+        player.reload(TEST_SURAH)
+        states.first { it.phrase.index == 2 }
+        player.goToVerse(3)
+        practice.reachedVerse.first { it == 3 }
+
+        practice.setListening(true)
+        player.reload(TEST_SURAH)
+        assertEquals(4, states.first { it.isListening }.phrase.index)
+        practice.setListening(false)
+        player.reload(TEST_SURAH)
+        assertEquals(4, states.first { !it.isListening }.phrase.index)
+
+        // Listening isn't limited to the chosen verses, and practising returns to the first of them
+        practice.setListening(true)
+        player.reload(TEST_SURAH)
+        states.first { it.isListening }
+        player.goToVerse(1)
+        practice.reachedVerse.first { it == 1 }
+        practice.setListening(false)
+        player.reload(TEST_SURAH)
+        assertEquals(2, states.first { !it.isListening }.phrase.index)
+        assertEquals(2..3, practice.practice(testReciter.id, testSurah).first().verses)
+    }
+
+    @Test
+    fun anotherSurahReplacesThePlace() = practise { states, _ ->
+        downloadTestSurah(NEXT_SURAH)
+        player.goToVerse(3)
+        practice.reachedVerse.first { it == 3 }
+
+        player.open(testReciter.id, NEXT_SURAH)
+        states.first { it.phrase.surah == NEXT_SURAH }
+        practice.lastSurah.first { it == NEXT_SURAH }
+        player.open(testReciter.id, TEST_SURAH)
+
+        assertEquals(0, states.first { it.phrase.surah == TEST_SURAH }.phrase.index)
+    }
+
+    @Test
+    fun surahIsHeardAgainUntilThatIsSwitchedOff() = practise { states, turns ->
+        downloadTestSurah(NEXT_SURAH)
+        practice.setRepeatsSurah(true)
+        practice.setListening(true)
+        player.reload(TEST_SURAH)
+        states.first { it.isListening }
+        turns.clear()
+
+        player.playOrPause()
+        repeat(2) {
+            states.first { it.phrase.index == 4 }
+            val again = states.first { it.phrase.index != 4 }
+            assertEquals(TEST_SURAH to 0, again.phrase.surah to again.phrase.index)
+            assertTrue(again.isPlaying)
+        }
+        practice.setRepeatsSurah(false)
+
+        states.first { it.phrase.surah == NEXT_SURAH && it.isPlaying }
+        val once = listOf(0, 1, 2, 3, 4).map { "$it/1 listen" }
+        assertEquals(once + once + once, turns.take(15))
     }
 
     @Test
     fun singlePhraseStartsAgainWithTheFirstRound() = practise { states, turns ->
-        practice.setLongPhrases(LongPhrases(seconds = 0, rounds = 2))
+        practice.setRepetition(Repetition(verseRounds = 2))
         practice.setVerses(TEST_SURAH, 3..3)
         player.reload(TEST_SURAH)
         states.first { it.phrase.index == 4 }
@@ -119,17 +255,13 @@ class PlaybackTest {
 
     @Test
     fun modeIsSwitchedWhileThePhrasePlays() = practise { states, _ ->
-        player.nextPhrase()
-        states.first { it.phrase.index == 1 }
-        practice.practice(testReciter.id, testSurah).first { it.reachedPhrase == 1 }
         player.playOrPause()
         states.first { it.isPlaying }
 
         practice.setListening(true)
         player.reload(TEST_SURAH, keepPlaying = true)
 
-        assertEquals(1, states.first { it.isListening }.phrase.index)
-        states.first { it.phrase.index == 2 && it.isListening && it.isPlaying }
+        states.first { it.phrase.index == 1 && it.isListening && it.isPlaying }
     }
 
     @Test
@@ -140,7 +272,6 @@ class PlaybackTest {
 
     private fun goesOnToTheNextSurah(isListening: Boolean) = practise { states, _ ->
         downloadTestSurah(NEXT_SURAH)
-        practice.setLongPhrases(LongPhrases(seconds = 1, rounds = 1))
         practice.setListening(isListening)
         player.reload(TEST_SURAH)
         states.first { it.isListening == isListening && it.phrase.index == 0 }
@@ -152,7 +283,7 @@ class PlaybackTest {
         states.first { it.phrase.surah == NEXT_SURAH && it.phrase.index == 1 && it.isPlaying }
         practice.lastSurah.first { it == NEXT_SURAH }
         // The finished surah starts again the next time
-        assertEquals(0, practice.practice(testReciter.id, testSurah).first().reachedPhrase)
+        assertEquals(Practice(1..testSurah.verseCount), practice.practice(testReciter.id, testSurah).first())
 
         // There is no surah after it, so it ends and returns to its own beginning
         val end = states.first { !it.isPlaying }
@@ -173,6 +304,32 @@ class PlaybackTest {
     }
 
     @Test
+    fun damagedPhrasesAreSkipped() = practise { states, _ ->
+        val folder = testApp.noBackupFilesDir.resolve("recitation/${testReciter.id}/$TEST_SURAH")
+        assertTrue(folder.resolve("1.opus").delete())
+        folder.resolve("3.opus").writeText("This is no sound")
+        player.reload(TEST_SURAH)
+        states.first { it.phrase.index == 0 }
+
+        player.playOrPause()
+
+        assertTrue(states.first { it.phrase.index == 2 }.isPlaying)
+        assertTrue(states.first { it.phrase.index == 4 && it.positionMs > 0 }.isPlaying)
+        assertEquals(0, states.first { !it.isPlaying }.phrase.index)
+    }
+
+    @Test
+    fun surahWithoutAnyFileEnds() = practise { states, _ ->
+        val folder = testApp.noBackupFilesDir.resolve("recitation/${testReciter.id}/$TEST_SURAH")
+        repeat(5) { assertTrue(folder.resolve("$it.opus").delete()) }
+        player.reload(TEST_SURAH)
+
+        player.playOrPause()
+
+        assertEquals(0, states.first { !it.isPlaying && it.phrase.index == 0 }.phrase.index)
+    }
+
+    @Test
     fun chosenVersesDoNotGoOnToTheNextSurah() = practise { states, _ ->
         downloadTestSurah(NEXT_SURAH)
         practice.setVerses(TEST_SURAH, 3..3)
@@ -183,6 +340,9 @@ class PlaybackTest {
         states.first { it.isPlaying }
         assertEquals(TEST_SURAH, states.first { !it.isPlaying }.phrase.surah)
     }
+
+    private fun bothTurns(vararg rounds: String): List<String> =
+        rounds.flatMap { listOf("$it listen", "$it recite") }
 
     /**
      * Returns how many seconds it takes to play everything.

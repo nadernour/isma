@@ -20,7 +20,7 @@
     {"verses": [16, 16], "start_ms": 79670, "end_ms": 83380},
     {"verses": [17, 17], "start_ms": 84660, "end_ms": 94490},
     {"verses": [18, 18], "start_ms": 96040, "end_ms": 100360},
-    {"verses": [19, 19], "start_ms": 101570, "end_ms": 108370},
+    {"verses": [19, 19], "start_ms": 101570, "end_ms": 108590},
     {"verses": [20, 20], "start_ms": 109320, "end_ms": 112700}
   ]
 }

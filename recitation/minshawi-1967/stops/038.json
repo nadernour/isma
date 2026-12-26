@@ -3,7 +3,7 @@
   "phrases": [
     {"verses": [0, 0], "start_ms": 0, "end_ms": 3910},
     {"verses": [1, 1], "start_ms": 4690, "end_ms": 7550},
-    {"verses": [1, 1], "start_ms": 8180, "end_ms": 10550},
+    {"verses": [1, 1], "start_ms": 8180, "end_ms": 10840},
     {"verses": [2, 2], "start_ms": 11380, "end_ms": 17760},
     {"verses": [3, 3], "start_ms": 18490, "end_ms": 29280},
     {"verses": [4, 4], "start_ms": 30240, "end_ms": 39140},
@@ -43,7 +43,7 @@
     {"verses": [24, 24], "start_ms": 310400, "end_ms": 323110},
     {"verses": [25, 25], "start_ms": 324060, "end_ms": 326860},
     {"verses": [25, 25], "start_ms": 327670, "end_ms": 334630},
-    {"verses": [26, 26], "start_ms": 335510, "end_ms": 348010},
+    {"verses": [26, 26], "start_ms": 335510, "end_ms": 348630},
     {"verses": [26, 26], "start_ms": 349640, "end_ms": 356830},
     {"verses": [26, 26], "start_ms": 357660, "end_ms": 371960},
     {"verses": [27, 27], "start_ms": 372760, "end_ms": 381360},
@@ -126,7 +126,6 @@
     {"verses": [85, 85], "start_ms": 930800, "end_ms": 940720},
     {"verses": [86, 86], "start_ms": 941940, "end_ms": 952640},
     {"verses": [87, 87], "start_ms": 953450, "end_ms": 957880},
-    {"verses": [88, 88], "start_ms": 958560, "end_ms": 963330},
-    {"verses": [88, 88], "start_ms": 964440, "end_ms": 967300}
+    {"verses": [88, 88], "start_ms": 958560, "end_ms": 963330}
   ]
 }

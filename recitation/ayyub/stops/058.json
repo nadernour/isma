@@ -10,7 +10,7 @@
     {"verses": [3, 3], "start_ms": 85760, "end_ms": 88330},
     {"verses": [3, 3], "start_ms": 89180, "end_ms": 94350},
     {"verses": [4, 4], "start_ms": 95510, "end_ms": 112640},
-    {"verses": [4, 4], "start_ms": 113460, "end_ms": 117590},
+    {"verses": [4, 4], "start_ms": 113460, "end_ms": 117850},
     {"verses": [4, 4], "start_ms": 118490, "end_ms": 122950},
     {"verses": [4, 4], "start_ms": 123680, "end_ms": 129120},
     {"verses": [5, 5], "start_ms": 130130, "end_ms": 143890},

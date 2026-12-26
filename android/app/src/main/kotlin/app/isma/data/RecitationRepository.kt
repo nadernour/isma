@@ -9,6 +9,7 @@ import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.WorkInfo
 import androidx.work.WorkManager
 import androidx.work.WorkRequest
+import androidx.work.await
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -71,7 +72,10 @@ class RecitationRepository(
     }
 
     fun downloadAll(reciter: String) {
-        val request = request(reciter, SurahDownloadWorker.ALL_SURAHS).build()
+        val request = request(reciter, SurahDownloadWorker.ALL_SURAHS)
+            // The list still says that it stopped when the user opens the app much later
+            .keepResultsForAtLeast(30, TimeUnit.DAYS)
+            .build()
         workManager.enqueueUniqueWork("$reciter/all", ExistingWorkPolicy.KEEP, request)
     }
 
@@ -85,17 +89,25 @@ class RecitationRepository(
                 TimeUnit.MILLISECONDS,
             )
 
-    fun cancelDownload(reciter: String, surah: Int) {
-        workManager.cancelUniqueWork("$reciter/$surah")
+    /** If another download is just bringing one of these surahs too, it starts that one again. */
+    suspend fun cancelDownload(reciter: String, surah: Int) {
+        workManager.cancelUniqueWork("$reciter/$surah").await()
+        withContext(Dispatchers.IO) { files.deleteUnfinished(reciter, surah) }
     }
 
-    fun cancelDownloadOfAll(reciter: String) {
-        workManager.cancelUniqueWork("$reciter/all")
+    suspend fun cancelDownloadOfAll(reciter: String) {
+        workManager.cancelUniqueWork("$reciter/all").await()
+        withContext(Dispatchers.IO) { files.deleteUnfinished(reciter) }
+    }
+
+    /** Downloads that failed are shown until the user has seen it, or tries again. */
+    fun forgetFailedDownloads() {
+        workManager.pruneWork()
     }
 
     suspend fun delete(reciter: String, surahs: Set<Int>) {
         withContext(Dispatchers.IO) { surahs.forEach { files.delete(reciter, it) } }
-        workManager.pruneWork() // A download that failed for lack of space may work now
+        forgetFailedDownloads() // One that failed for lack of space may work now
         deletions.update { it + 1 }
     }
 

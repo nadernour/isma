@@ -27,7 +27,7 @@
     {"verses": [23, 23], "start_ms": 184940, "end_ms": 191520},
     {"verses": [24, 24], "start_ms": 193090, "end_ms": 202330},
     {"verses": [25, 25], "start_ms": 203600, "end_ms": 209780},
-    {"verses": [26, 26], "start_ms": 211730, "end_ms": 216840},
+    {"verses": [26, 26], "start_ms": 211600, "end_ms": 216840},
     {"verses": [27, 27], "start_ms": 219350, "end_ms": 227250},
     {"verses": [28, 28], "start_ms": 228610, "end_ms": 235940},
     {"verses": [29, 29], "start_ms": 237420, "end_ms": 244780},
@@ -40,7 +40,7 @@
     {"verses": [36, 36], "start_ms": 294360, "end_ms": 304390},
     {"verses": [37, 37], "start_ms": 307340, "end_ms": 322950},
     {"verses": [38, 38], "start_ms": 324980, "end_ms": 347230},
-    {"verses": [39, 39], "start_ms": 350850, "end_ms": 354360},
+    {"verses": [39, 39], "start_ms": 350850, "end_ms": 355260},
     {"verses": [39, 39], "start_ms": 356500, "end_ms": 366770},
     {"verses": [40, 40], "start_ms": 369550, "end_ms": 398260}
   ]

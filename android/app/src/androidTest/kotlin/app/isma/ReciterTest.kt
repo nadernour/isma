@@ -9,6 +9,7 @@ import app.isma.data.DownloadState
 import app.isma.data.Reciter
 import app.isma.data.reciters
 import app.isma.ui.SurahListScreen
+import app.isma.ui.SurahListUiState
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import org.junit.Rule
@@ -44,18 +45,18 @@ class ReciterTest {
         compose.setContent {
             SurahListScreen(
                 reciters = reciters,
-                reciter = testReciter,
-                surahs = emptyList(),
-                downloadOfAll = DownloadState.Missing,
+                uiState = SurahListUiState(testReciter, emptyList(), DownloadState.Missing, null, 0),
                 openSurah = null,
                 onReciterChange = onReciterChange,
                 onLanguageSwitch = {},
-                onOpen = {},
+                onPlay = {},
+                onPause = {},
                 onDownload = {},
                 onCancelDownload = {},
-                onDownloadAll = {},
                 onCancelDownloadOfAll = {},
-                onDeleteDownloads = {},
+                onDownloadAllAgain = {},
+                onCloseFailedDownload = {},
+                onManageDownloads = {},
             )
         }
 }

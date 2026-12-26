@@ -6,7 +6,7 @@ import android.media.AudioManager
 import android.os.PowerManager
 import android.view.KeyEvent
 import androidx.test.core.app.ActivityScenario
-import app.isma.data.LongPhrases
+import app.isma.data.Repetition
 import app.isma.playback.PlayerState
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
@@ -41,7 +41,7 @@ class LockScreenTest {
         runBlocking {
             downloadTestSurah()
             // Many rounds, so that it can't end by itself during the test
-            practice.setLongPhrases(LongPhrases(seconds = 0, rounds = 10))
+            practice.setRepetition(Repetition(verseRounds = 10))
         }
         app = ActivityScenario.launch(MainActivity::class.java)
     }

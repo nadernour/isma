@@ -27,14 +27,14 @@ class LanguageTest {
         steps.waitFor(hasText("Al-Fatihah"))
         steps.waitFor(hasText("7 verses"))
 
-        steps.press(R.string.more_options)
+        steps.press(R.string.menu)
         steps.waitFor(hasText("العربية"))
         compose.onNodeWithText("العربية").performClick()
         steps.waitFor(hasText("الفاتحة"))
         steps.waitFor(hasText("٧ آيات"))
         steps.waitFor(hasText("٠٫٢ م.ب"))
 
-        compose.onNodeWithContentDescription("خيارات أخرى").performClick()
+        compose.onNodeWithContentDescription("القائمة").performClick()
         steps.waitFor(hasText("English"))
         compose.onNodeWithText("English").performClick()
         steps.waitFor(hasText("Al-Fatihah"))

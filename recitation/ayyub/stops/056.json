@@ -68,7 +68,7 @@
     {"verses": [64, 64], "start_ms": 481410, "end_ms": 490600},
     {"verses": [65, 65], "start_ms": 491570, "end_ms": 502180},
     {"verses": [66, 66], "start_ms": 503130, "end_ms": 508350},
-    {"verses": [67, 67], "start_ms": 509270, "end_ms": 513980},
+    {"verses": [67, 67], "start_ms": 509060, "end_ms": 513980},
     {"verses": [68, 68], "start_ms": 514820, "end_ms": 522830},
     {"verses": [69, 69], "start_ms": 523790, "end_ms": 535140},
     {"verses": [70, 70], "start_ms": 536260, "end_ms": 546690},

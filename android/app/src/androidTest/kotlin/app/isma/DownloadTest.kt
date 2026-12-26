@@ -130,6 +130,22 @@ class DownloadTest {
     }
 
     @Test
+    fun downloadOfAllNeverGivesUpWithoutInternet() = runBlocking {
+        val all = SurahDownloadWorker.ALL_SURAHS
+        server.troubles += List(3) { Trouble.SERVER_ERROR } // Nothing arrives, many times
+
+        for (retries in listOf(4, 50, 1000)) assertEquals(Result.retry(), download(retries, all))
+        assertEquals(Result.success(), download(retries = 1001, surah = all))
+    }
+
+    @Test
+    fun missingFileIsNotTriedAgain() = runBlocking {
+        server.troubles += Trouble.MISSING_FILE
+
+        assertEquals(Result.failure(), download(surah = SurahDownloadWorker.ALL_SURAHS))
+    }
+
+    @Test
     fun surahIsNotDownloadedTwiceAtTheSameTime() = runBlocking {
         val results = List(2) { async(Dispatchers.IO) { download() } }.awaitAll()
 

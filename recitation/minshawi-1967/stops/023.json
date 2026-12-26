@@ -151,11 +151,10 @@
     {"verses": [113, 113], "start_ms": 1336840, "end_ms": 1346370},
     {"verses": [114, 114], "start_ms": 1347140, "end_ms": 1356100},
     {"verses": [115, 115], "start_ms": 1357130, "end_ms": 1367880},
-    {"verses": [116, 116], "start_ms": 1368770, "end_ms": 1372220},
+    {"verses": [116, 116], "start_ms": 1368770, "end_ms": 1372790},
     {"verses": [116, 116], "start_ms": 1373480, "end_ms": 1380000},
     {"verses": [117, 117], "start_ms": 1380890, "end_ms": 1393890},
     {"verses": [117, 117], "start_ms": 1394820, "end_ms": 1399110},
-    {"verses": [118, 118], "start_ms": 1399870, "end_ms": 1406710},
-    {"verses": [118, 118], "start_ms": 1407970, "end_ms": 1411040}
+    {"verses": [118, 118], "start_ms": 1399870, "end_ms": 1406710}
   ]
 }

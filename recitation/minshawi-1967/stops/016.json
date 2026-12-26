@@ -86,7 +86,7 @@
     {"verses": [45, 45], "start_ms": 718310, "end_ms": 731240},
     {"verses": [46, 46], "start_ms": 732650, "end_ms": 739040},
     {"verses": [47, 47], "start_ms": 740220, "end_ms": 748500},
-    {"verses": [48, 48], "start_ms": 749950, "end_ms": 765610},
+    {"verses": [48, 48], "start_ms": 749950, "end_ms": 765880},
     {"verses": [49, 49], "start_ms": 767190, "end_ms": 782580},
     {"verses": [50, 50], "start_ms": 783900, "end_ms": 791330},
     {"verses": [51, 51], "start_ms": 792420, "end_ms": 805750},
@@ -98,7 +98,7 @@
     {"verses": [55, 55], "start_ms": 846730, "end_ms": 850160},
     {"verses": [56, 56], "start_ms": 851100, "end_ms": 858630},
     {"verses": [56, 56], "start_ms": 859190, "end_ms": 865590},
-    {"verses": [57, 57], "start_ms": 866440, "end_ms": 874150},
+    {"verses": [57, 57], "start_ms": 866440, "end_ms": 874410},
     {"verses": [58, 58], "start_ms": 875180, "end_ms": 885000},
     {"verses": [59, 59], "start_ms": 885890, "end_ms": 892720},
     {"verses": [59, 59], "start_ms": 893670, "end_ms": 899500},
@@ -213,17 +213,16 @@
     {"verses": [120, 120], "start_ms": 2100460, "end_ms": 2111870},
     {"verses": [121, 121], "start_ms": 2112650, "end_ms": 2114930},
     {"verses": [121, 121], "start_ms": 2115730, "end_ms": 2121380},
-    {"verses": [122, 122], "start_ms": 2122460, "end_ms": 2132260},
+    {"verses": [122, 122], "start_ms": 2122460, "end_ms": 2132710},
     {"verses": [123, 123], "start_ms": 2133400, "end_ms": 2145220},
     {"verses": [124, 124], "start_ms": 2146340, "end_ms": 2152380},
-    {"verses": [124, 124], "start_ms": 2153350, "end_ms": 2163320},
+    {"verses": [124, 124], "start_ms": 2153350, "end_ms": 2163740},
     {"verses": [125, 125], "start_ms": 2164550, "end_ms": 2175430},
     {"verses": [125, 125], "start_ms": 2176290, "end_ms": 2186600},
     {"verses": [126, 126], "start_ms": 2187600, "end_ms": 2194200},
     {"verses": [126, 126], "start_ms": 2194980, "end_ms": 2200530},
     {"verses": [127, 127], "start_ms": 2201590, "end_ms": 2205870},
     {"verses": [127, 127], "start_ms": 2206550, "end_ms": 2214300},
-    {"verses": [128, 128], "start_ms": 2215110, "end_ms": 2222880},
-    {"verses": [128, 128], "start_ms": 2224440, "end_ms": 2227360}
+    {"verses": [128, 128], "start_ms": 2215110, "end_ms": 2222880}
   ]
 }

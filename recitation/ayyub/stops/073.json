@@ -3,8 +3,8 @@
   "phrases": [
     {"verses": [0, 0], "start_ms": 900, "end_ms": 6320},
     {"verses": [1, 1], "start_ms": 7930, "end_ms": 13800},
-    {"verses": [2, 2], "start_ms": 14680, "end_ms": 17810},
-    {"verses": [3, 3], "start_ms": 18720, "end_ms": 25100},
+    {"verses": [2, 2], "start_ms": 14680, "end_ms": 18070},
+    {"verses": [3, 3], "start_ms": 18720, "end_ms": 25520},
     {"verses": [4, 4], "start_ms": 26090, "end_ms": 31360},
     {"verses": [5, 5], "start_ms": 32160, "end_ms": 38660},
     {"verses": [6, 6], "start_ms": 39580, "end_ms": 47560},

@@ -89,8 +89,7 @@
     {"verses": [94, 94], "start_ms": 815760, "end_ms": 822070},
     {"verses": [95, 96], "start_ms": 823300, "end_ms": 836870},
     {"verses": [97, 97], "start_ms": 837940, "end_ms": 845110},
-    {"verses": [98, 98], "start_ms": 846050, "end_ms": 851960},
-    {"verses": [99, 99], "start_ms": 852540, "end_ms": 858870},
-    {"verses": [99, 99], "start_ms": 859850, "end_ms": 863540}
+    {"verses": [98, 98], "start_ms": 845820, "end_ms": 851960},
+    {"verses": [99, 99], "start_ms": 852540, "end_ms": 858870}
   ]
 }
