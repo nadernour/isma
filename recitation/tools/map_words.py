@@ -5,10 +5,11 @@ what it hears is compared with the text. After a stop, reciters can go back a fe
 meaning. Then those words are in both phrases.
 
 Usage: python map_words.py RECITER [SURAH ...]
-Writes a file for each surah to the assets of the app, with a line for every phrase: the verse and the number
-of its first word, and those of its last word. Some reciters end with "sadaqa Allahu al-Azim", which isn't
-part of the Quran. That phrase gets no line. Take it out of the stops and cut the sound again. What was heard
-is kept in the build folder. Phrases that fit badly go to build/RECITER/odd_words.txt. Look at each of them.
+Writes a file for the reciter to the assets of the app, with a line for every phrase: the surah, then the verse
+and the number of its first word, and those of its last word. Other surahs in the file stay as they are.
+Some reciters end with "sadaqa Allahu al-Azim", which isn't part of the Quran. That phrase gets no line. Take
+it out of the stops and cut the sound again. What was heard is kept in the build folder. Phrases that fit
+badly go to build/RECITER/odd_words.txt. Look at each of them.
 """
 
 import argparse
@@ -44,7 +45,6 @@ def main() -> None:
     args = parser.parse_args()
 
     reciter = Reciter(args.reciter)
-    words_folder(args.reciter).mkdir(parents=True, exist_ok=True)
     model = None
     for surah in args.surahs:
         if not heard_file(reciter, surah).exists():
@@ -52,7 +52,9 @@ def main() -> None:
             write_heard(model, reciter, surah)
             print(f"Listened to surah {surah}", flush=True)
     with ProcessPoolExecutor(min(8, os.cpu_count())) as pool:
-        odd = list(pool.map(map_surah, [args.reciter] * len(args.surahs), args.surahs))
+        mapped = list(pool.map(map_surah, [args.reciter] * len(args.surahs), args.surahs))
+    odd = [texts for _, texts in mapped]
+    write_words_file(args.reciter, dict(zip(args.surahs, (lines for lines, _ in mapped))))
     report = reciter.build / "odd_words.txt"
     report.write_text("\n".join(text for texts in odd for text in texts), encoding="utf-8")
     print(f"{sum(map(len, odd))} phrases to look at, in {report}")
@@ -86,11 +88,29 @@ def write_heard(model, reciter: Reciter, surah: int) -> None:
     file.write_text(json.dumps(texts, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def words_folder(reciter_name: str) -> Path:
-    return ASSETS / "words" / reciter_name
+def words_file(reciter_name: str) -> Path:
+    return ASSETS / "words" / f"{reciter_name}.txt"
 
 
-def map_surah(reciter_name: str, surah: int) -> list[str]:
+def read_words_file(reciter_name: str) -> dict[int, list[str]]:
+    """Return the lines of every surah, without its number."""
+    surahs: dict[int, list[str]] = {}
+    for line in words_file(reciter_name).read_text(encoding="utf-8").splitlines():
+        surah, words = line.split("|")
+        surahs.setdefault(int(surah), []).append(words)
+    return surahs
+
+
+def write_words_file(reciter_name: str, changed: dict[int, list[str]]) -> None:
+    file = words_file(reciter_name)
+    surahs = (read_words_file(reciter_name) if file.exists() else {}) | changed
+    file.parent.mkdir(parents=True, exist_ok=True)
+    lines = [f"{surah}|{words}\n" for surah in sorted(surahs) for words in surahs[surah]]
+    file.write_text("".join(lines), encoding="utf-8", newline="\n")
+
+
+def map_surah(reciter_name: str, surah: int) -> tuple[list[str], list[str]]:
+    """Return the words of every phrase, and the phrases to look at."""
     reciter = Reciter(reciter_name)
     phrases = reciter.read_stops(surah, check_recording=False)
     saved = json.loads(heard_file(reciter, surah).read_text(encoding="utf-8"))
@@ -105,7 +125,7 @@ def map_surah(reciter_name: str, surah: int) -> list[str]:
     lines = []
     odd = []
     for index, (phrase, letters, (first, last)) in enumerate(zip(phrases, heard, spans)):
-        lines.append("{} {} {} {}\n".format(*words[first][:2], *words[last][:2]))
+        lines.append("{} {} {} {}".format(*words[first][:2], *words[last][:2]))
         text = "".join(word[2] for word in words[first : last + 1])
         problems = []
         distance = Levenshtein.distance(letters, text)
@@ -120,8 +140,7 @@ def map_surah(reciter_name: str, surah: int) -> list[str]:
                        f"  heard: {letters}\n  text:  {text}\n")  # fmt: skip
     if has_closing:
         odd.append(f"Surah {surah}, last phrase: it isn't part of the surah, so take it out of the stops\n")
-    (words_folder(reciter_name) / f"{surah:03d}.txt").write_text("".join(lines), encoding="utf-8")
-    return odd
+    return lines, odd
 
 
 def shown_words(surah: int, with_basmala: bool) -> list[Word]:

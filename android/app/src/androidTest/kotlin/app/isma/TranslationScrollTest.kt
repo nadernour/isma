@@ -42,7 +42,8 @@ class TranslationScrollTest {
     @BeforeTest
     fun showLongestVerse() {
         text = runBlocking { testApp.container.quranText.surah(testReciter.id, 2) }
-        val lines = testApp.assets.open("words/${testReciter.id}/002.txt").bufferedReader().readLines()
+        val lines = testApp.assets.open("words/${testReciter.id}.txt").bufferedReader().readLines()
+            .filter { it.startsWith("2|") }.map { it.substringAfter("|") }
         parts = lines.withIndex().filter { it.value.startsWith("282 ") }
             .map { Phrase(testReciter.id, 2, it.index, 282..282, 1, 2, 0, RECITED_MS, RECITED_MS, File("")) }
         player = PlayerState(parts.first())

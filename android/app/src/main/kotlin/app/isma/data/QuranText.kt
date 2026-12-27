@@ -71,7 +71,7 @@ class QuranText(private val openAsset: (path: String) -> InputStream) {
     }
 
     private fun readVerses(surah: Int): List<List<String>> {
-        val verses = readLines("arabic.txt", surah).map { (_, text) ->
+        val verses = readVerseLines("arabic.txt", surah).map { (_, text) ->
             text.replace(SpaceBeforeMark, "\u00A0").split(" ")
         }
         // The text has the basmala before the first verse, except where it is a verse or isn't recited
@@ -85,31 +85,31 @@ class QuranText(private val openAsset: (path: String) -> InputStream) {
 
     /** Leaves out the footnotes and their numbers, which would distract while the sheikh recites. */
     private fun readTranslations(surah: Int): List<String> {
-        val basmala = readLines("english.txt", 1).filter { (verse, _) -> verse == 1 }
-        val verses = readLines("english.txt", surah).groupBy { (verse, _) -> verse }.values
+        val basmala = readVerseLines("english.txt", 1).filter { (verse, _) -> verse == 1 }
+        val verses = readVerseLines("english.txt", surah).groupBy { (verse, _) -> verse }.values
         // The first line of a verse is its text, and the others are the footnotes
         return (listOf(basmala) + verses).map { (textLine) -> textLine.second.replace(FootnoteNumber, "") }
     }
 
     /** Returns the number and the text of every verse. */
-    private fun readLines(file: String, surah: Int): List<Pair<Int, String>> =
-        openAsset("quran/$file").bufferedReader().useLines { lines ->
-            lines.dropWhile { !it.startsWith("$surah|") }
-                .takeWhile { it.startsWith("$surah|") }
-                .map { line ->
-                    val (_, verse, text) = line.split("|", limit = 3)
-                    verse.toInt() to text
-                }
-                .toList()
+    private fun readVerseLines(file: String, surah: Int): List<Pair<Int, String>> =
+        readLines("quran/$file", surah).map { line ->
+            val (verse, text) = line.split("|", limit = 2)
+            verse.toInt() to text
         }
 
-    private fun readPhrases(reciter: String, surah: Int): List<WordSpan> {
-        val file = "words/$reciter/${surah.toString().padStart(3, '0')}.txt"
-        return openAsset(file).bufferedReader().useLines { lines ->
-            lines.map { line ->
-                val (firstVerse, firstWord, lastVerse, lastWord) = line.split(" ").map(String::toInt)
-                WordSpan(WordPlace(firstVerse, firstWord), WordPlace(lastVerse, lastWord))
-            }.toList()
+    private fun readPhrases(reciter: String, surah: Int): List<WordSpan> =
+        readLines("words/$reciter.txt", surah).map { line ->
+            val (firstVerse, firstWord, lastVerse, lastWord) = line.split(" ").map(String::toInt)
+            WordSpan(WordPlace(firstVerse, firstWord), WordPlace(lastVerse, lastWord))
         }
-    }
+
+    /** Every line of a file starts with the number of its surah. Returns the rest of the lines of one. */
+    private fun readLines(path: String, surah: Int): List<String> =
+        openAsset(path).bufferedReader().useLines { lines ->
+            lines.dropWhile { !it.startsWith("$surah|") }
+                .takeWhile { it.startsWith("$surah|") }
+                .map { it.substringAfter("|") }
+                .toList()
+        }
 }

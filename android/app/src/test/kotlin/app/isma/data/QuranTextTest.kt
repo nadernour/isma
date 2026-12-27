@@ -24,6 +24,12 @@ class QuranTextTest {
             .mapIndexed { index, (_, first, last) -> phrase(surah, index, first.toInt()..last.toInt()) }
             .toList()
 
+    /** The words of the phrases of every surah. */
+    private fun wordLines(reciter: String): Map<Int, List<String>> =
+        assets.resolve("words/$reciter.txt").readLines()
+            .groupBy({ it.substringBefore("|").toInt() }, { it.substringAfter("|") })
+            .also { assertEquals((1..114).toList(), it.keys.toList()) }
+
     @Test
     fun noLetterOfTheQuranIsChanged() = runBlocking {
         val original = assets.resolve("quran/arabic.txt").readLines()
@@ -51,9 +57,8 @@ class QuranTextTest {
 
     @Test
     fun everyReciterRecitesEveryWord() = runBlocking {
-        for (reciter in reciters) for (surah in 1..114) {
+        for (reciter in reciters) for ((surah, lines) in wordLines(reciter.id)) {
             val text = testQuranText.surah(reciter.id, surah)
-            val lines = assets.resolve("words/${reciter.id}/${"%03d".format(surah)}.txt").readLines()
             val phrases = phrases(reciter.id, surah)
             assertEquals("${reciter.id} $surah", phrases.size, lines.size)
 

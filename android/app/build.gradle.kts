@@ -49,6 +49,11 @@ android {
         }
     }
 
+    packaging {
+        // Only Kotlin's debugger and its reflection need these, and the app uses neither
+        resources.excludes += listOf("DebugProbesKt.bin", "kotlin/**/*.kotlin_builtins", "kotlin/*.kotlin_builtins")
+    }
+
     bundle {
         // The app has its own switch, so every phone needs both languages
         language { enableSplit = false }
@@ -68,6 +73,13 @@ android {
         warningsAsErrors = true
         disable += "OldTargetApi" // See targetSdk
         disable += "MissingIntentFilterForMediaSearch" // The car offers a menu, but no voice search
+    }
+}
+
+androidComponents {
+    onVariants(selector().withBuildType("release")) { variant ->
+        // The versions of the libraries, which only tools such as the Layout Inspector read
+        variant.packaging.resources.excludes.add("META-INF/*.version")
     }
 }
 

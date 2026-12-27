@@ -17,7 +17,7 @@ from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, replace
 
 import numpy as np
-from map_words import read_verses, words_folder
+from map_words import read_verses, read_words_file
 from recitation import SAMPLES_PER_MS, SURAHS, Phrase, Reciter, decode
 
 STEP_MS = 10
@@ -86,7 +86,7 @@ def keep_letters(reciter_name: str, surah: int) -> list[str]:
 
 def last_words(reciter_name: str, surah: int) -> list[str]:
     verses = read_verses(surah)
-    lines = (words_folder(reciter_name) / f"{surah:03d}.txt").read_text(encoding="utf-8").splitlines()
+    lines = read_words_file(reciter_name)[surah]
     places = [line.split()[2:] for line in lines]
     return [verses[int(verse) - 1][int(word)] if verse != "0" else BASMALA_END for verse, word in places]
 

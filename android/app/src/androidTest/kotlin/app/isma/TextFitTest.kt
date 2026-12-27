@@ -179,10 +179,10 @@ class TextFitTest {
     /** The words of every phrase come with the app, so this needs no downloads. */
     private fun allPhrases(): List<Shown> = runBlocking {
         reciters.flatMap { reciter ->
-            (1..114).flatMap { number ->
+            val lines = testApp.assets.open("words/${reciter.id}.txt").bufferedReader().readLines()
+            lines.groupBy({ it.substringBefore("|").toInt() }, { it.substringAfter("|") }).flatMap { (number, phrases) ->
                 val surah = testApp.container.quranText.surah(reciter.id, number)
-                val file = "words/${reciter.id}/${number.toString().padStart(3, '0')}.txt"
-                testApp.assets.open(file).bufferedReader().readLines().mapIndexed { index, line ->
+                phrases.mapIndexed { index, line ->
                     val verses = line.split(" ").map(String::toInt).let { it[0]..it[2] }
                     val phrase = Phrase(reciter.id, number, index, verses, 1, 2, 0, 10_000, 11_000, File(""))
                     Shown(phrase, surah, surah.arabic(phrase))
