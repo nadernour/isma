@@ -19,7 +19,10 @@ class ThemeTest {
     private val steps = Steps(compose)
 
     @AfterTest
-    fun followPhoneAgain() = compose.runOnUiThread { compose.activity.switchTheme(AppTheme.PHONE) }
+    fun followPhoneAgain() = compose.runOnUiThread {
+        compose.activity.switchLanguage(null)
+        compose.activity.switchTheme(AppTheme.PHONE)
+    }
 
     @Test
     fun darkAndLightAreChosenInTheApp() {
@@ -37,6 +40,16 @@ class ThemeTest {
         assertEquals(AppTheme.PHONE, testApp.appTheme)
     }
 
+    @Test
+    fun theThemeKeepsTheLanguageOfTheApp() {
+        compose.runOnUiThread { compose.activity.switchLanguage("ar") }
+        compose.waitUntil(20_000) { language == "ar" }
+
+        compose.runOnUiThread { compose.activity.switchTheme(AppTheme.DARK) }
+        compose.waitUntil(20_000) { nightMode == Configuration.UI_MODE_NIGHT_YES }
+        assertEquals("ar", language)
+    }
+
     private fun choose(theme: Int) {
         steps.waitForText(testReciter.name)
         steps.press(R.string.menu)
@@ -45,6 +58,9 @@ class ThemeTest {
         steps.waitForText(theme)
         compose.onNodeWithText(steps.text(theme)).performClick()
     }
+
+    private val language: String
+        get() = compose.activity.resources.configuration.locales[0].language
 
     private val nightMode: Int
         get() = compose.activity.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK
