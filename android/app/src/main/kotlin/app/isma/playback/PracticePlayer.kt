@@ -2,6 +2,7 @@ package app.isma.playback
 
 import android.content.ComponentName
 import android.content.Context
+import android.os.SystemClock
 import androidx.annotation.OptIn
 import androidx.media3.common.MediaItem
 import androidx.media3.common.Player
@@ -11,6 +12,7 @@ import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import app.isma.data.Phrase
 import app.isma.data.RecitationFiles
+import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.MainScope
@@ -30,6 +32,9 @@ import kotlinx.coroutines.guava.await
 
 /** How often the position is reported while a phrase plays. */
 val POSITION_INTERVAL = 200.milliseconds
+
+/** How often, while the screen waits for the sound to start. */
+private val WAITING_INTERVAL = 20.milliseconds
 
 /** What the screen can do with the practice. The sound comes from [PlaybackService]. */
 interface PracticePlayer {
@@ -137,10 +142,12 @@ class MediaControllerPracticePlayer(
 
     /** Emits every change. While a phrase plays, its position changes all the time. */
     private fun MediaController.states(): Flow<PlayerState?> = channelFlow {
+        val clock = PhraseClock()
         changes().collectLatest {
             do {
-                send(currentState())
-                delay(POSITION_INTERVAL)
+                val state = currentState()?.let { clock.follow(it, SystemClock.elapsedRealtime()) }
+                send(state)
+                delay(state?.nextUpdate ?: break)
             } while (isPlaying)
         }
     }.distinctUntilChanged()
@@ -158,6 +165,17 @@ class MediaControllerPracticePlayer(
         )
     }
 }
+
+/** How long the state is right. The user's turn is shown exactly when it starts. */
+private val PlayerState.nextUpdate: Duration
+    get() {
+        val untilTurn = (phrase.recitedMs - positionMs).milliseconds
+        return when {
+            movesSinceMs == null -> WAITING_INTERVAL
+            untilTurn.isPositive() -> minOf(untilTurn, POSITION_INTERVAL)
+            else -> POSITION_INTERVAL
+        }
+    }
 
 private fun Player.changes(): Flow<Unit> = callbackFlow {
     val listener = object : Player.Listener {
