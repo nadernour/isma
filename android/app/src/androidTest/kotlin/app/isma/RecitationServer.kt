@@ -3,6 +3,7 @@ package app.isma
 import androidx.test.platform.app.InstrumentationRegistry
 import java.util.concurrent.ConcurrentLinkedQueue
 import java.util.concurrent.CopyOnWriteArrayList
+import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import mockwebserver3.Dispatcher
@@ -18,6 +19,7 @@ enum class Trouble {
     MISSING_FILE,
     RANGES_NOT_SUPPORTED,
     LARGER_THAN_THE_PHONE,
+    SLOW,
 }
 
 /** A server on the phone. It has the same short recitation of tones for every surah. */
@@ -56,6 +58,7 @@ class RecitationServer {
             trouble == Trouble.LARGER_THAN_THE_PHONE -> content(status = 200, start = 0)
                 .setHeader("Content-Length", Long.MAX_VALUE / 2)
                 .build()
+            trouble == Trouble.SLOW -> content(status = 206, start).headersDelay(4, TimeUnit.SECONDS).build()
             start >= archive.size -> MockResponse.Builder().code(416).build()
             trouble == Trouble.CONNECTION_LOST_HALFWAY ->
                 content(status = 206, start).onResponseBody(SocketEffect.CloseSocket()).build()

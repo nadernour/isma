@@ -286,6 +286,7 @@ class ScreenLayoutTest {
             onLanguageChange = {},
             onPlay = {},
             onPause = {},
+            onDownloadAndPlay = {},
             onDownload = {},
             onCancelDownload = {},
             onCancelDownloadOfAll = {},
