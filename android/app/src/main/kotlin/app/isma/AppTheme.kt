@@ -50,5 +50,10 @@ fun Context.withAppTheme(): Context {
         AppTheme.LIGHT -> Configuration.UI_MODE_NIGHT_NO
         AppTheme.DARK -> Configuration.UI_MODE_NIGHT_YES
     }
-    return createConfigurationContext(Configuration().apply { uiMode = nightMode })
+    val configuration = Configuration().apply {
+        uiMode = nightMode
+        // Otherwise the new context has the language of the phone, not the one chosen in the app
+        setLocales(resources.configuration.locales)
+    }
+    return createConfigurationContext(configuration)
 }
