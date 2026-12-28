@@ -45,7 +45,7 @@ Everything is in `app/src/main/kotlin/app/isma`:
 | `playback` | Plays the phrases in a Media3 service, also with the screen off and in the car. |
 | `ui` | The screens, written with Jetpack Compose and Material 3. |
 
-`AppContainer` connects them, `AppLanguage` switches between Arabic, English and Indonesian, and `AppTheme` between light and dark.
+`AppContainer` connects them, `AppLanguage` switches between Arabic, English and Indonesian, and `AppTheme` between light, dark and black.
 
 `QuranText` reads the texts and the words of every phrase from the assets. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
 

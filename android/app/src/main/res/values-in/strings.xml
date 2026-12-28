@@ -37,6 +37,7 @@
     <string name="theme_phone">Sama dengan ponsel</string>
     <string name="theme_light">Terang</string>
     <string name="theme_dark">Gelap</string>
+    <string name="theme_black">Hitam</string>
     <string name="downloads">Unduhan</string>
     <string name="no_downloads">Belum ada unduhan</string>
     <string name="contact_us">Hubungi kami</string>

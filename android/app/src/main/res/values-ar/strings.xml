@@ -46,6 +46,7 @@
     <string name="theme_phone">مثل الهاتف</string>
     <string name="theme_light">فاتح</string>
     <string name="theme_dark">داكن</string>
+    <string name="theme_black">أسود</string>
     <string name="downloads">التنزيلات</string>
     <string name="no_downloads">لا توجد تنزيلات</string>
     <string name="contact_us">تواصل معنا</string>

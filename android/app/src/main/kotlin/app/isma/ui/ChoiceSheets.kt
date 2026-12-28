@@ -56,7 +56,7 @@ fun LanguageSheet(onSelect: (String) -> Unit, onDismiss: () -> Unit, modifier: M
     )
 }
 
-/** Lets the user choose how bright the app is. */
+/** Lets the user choose the colors of the app. */
 @Composable
 fun ThemeSheet(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
     val activity = LocalActivity.current ?: return
@@ -65,6 +65,7 @@ fun ThemeSheet(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
             AppTheme.PHONE to stringResource(R.string.theme_phone),
             AppTheme.LIGHT to stringResource(R.string.theme_light),
             AppTheme.DARK to stringResource(R.string.theme_dark),
+            AppTheme.BLACK to stringResource(R.string.theme_black),
         ),
         selected = activity.appTheme,
         onSelect = activity::switchTheme,
