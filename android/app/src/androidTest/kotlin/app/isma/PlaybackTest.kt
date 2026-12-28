@@ -13,6 +13,7 @@ import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.filterNotNull
@@ -262,6 +263,34 @@ class PlaybackTest {
 
         player.previousPhrase()
         assertTrue(states.first { it.phrase.index == 2 }.isPlaying)
+    }
+
+    @Test
+    fun ringNeverGoesBackDuringATurn() = practise { states, _ ->
+        val turns = mutableListOf<Pair<List<Any>, MutableList<Float>>>()
+        coroutineScope {
+            val watching = launch {
+                states.collect { state ->
+                    val turn = listOf(state.phrase.index, state.isUsersTurn)
+                    if (turns.lastOrNull()?.first != turn) turns += turn to mutableListOf()
+                    turns.last().second += state.turnProgress
+                }
+            }
+            player.playOrPause()
+            repeat(4) { index ->
+                states.first { it.phrase.index == index && it.isUsersTurn }
+                player.playOrPause()
+                states.first { !it.isPlaying }
+                delay(300)
+                player.playOrPause()
+                states.first { it.phrase.index == index + 1 }
+            }
+            watching.cancel()
+        }
+
+        val order = turns.map { it.first }
+        assertEquals(order.distinct(), order, "A turn came back")
+        for ((turn, progress) in turns) assertEquals(progress.sorted(), progress, "$turn")
     }
 
     @Test

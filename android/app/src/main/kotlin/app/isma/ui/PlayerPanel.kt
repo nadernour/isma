@@ -1,8 +1,7 @@
 package app.isma.ui
 
-import androidx.compose.animation.core.LinearEasing
+import android.os.SystemClock
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.withInfiniteAnimationFrameMillis
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
@@ -35,12 +34,12 @@ import androidx.compose.material3.ToggleButtonDefaults
 import androidx.compose.material3.ToggleButtonShapes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.FloatState
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.LongState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.key
-import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.MotionDurationScale
@@ -70,7 +69,6 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import app.isma.R
 import app.isma.data.Phrase
-import app.isma.playback.POSITION_INTERVAL
 import app.isma.playback.PlayerState
 import kotlin.math.PI
 import kotlin.math.ceil
@@ -165,44 +163,32 @@ private fun turnColor(player: PlayerState): Color {
 /** A ring that fills during a turn: as a wave while he recites, and as a calm line for the user. */
 @Composable
 private fun Ring(player: PlayerState) {
-    // A new turn starts with an empty ring instead of winding the old one back
-    val progress by key(player.phrase, player.round, player.rangeRound, player.isUsersTurn) {
-        animateFloatAsState(
-            targetValue = player.turnProgress,
-            animationSpec = tween(POSITION_INTERVAL.inWholeMilliseconds.toInt(), easing = LinearEasing),
-            label = "progress of the turn",
-        )
-    }
+    val time = frameTime(isRunning = player.movesSinceMs != null)
     val waveHeight by animateFloatAsState(if (player.isUsersTurn) 0f else 1f, label = "wave")
-    val movement = waveMovement(isMoving = player.isPlaying && !player.isUsersTurn)
+    val motion = rememberCoroutineScope().coroutineContext[MotionDurationScale]
     val color = turnColor(player)
     val trackColor = MaterialTheme.colorScheme.outlineVariant
     Canvas(Modifier.size(RingSize)) {
         val stroke = Stroke(RingThickness.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+        val progress = player.turnProgressAt(time.longValue)
         if (progress < 1 - 2 * RING_GAP) {
             drawPath(ringPart(progress + RING_GAP, 1 - RING_GAP, 0f, 0f), trackColor, style = stroke)
         }
         val end = progress.coerceAtLeast(0.002f) // Shows a dot at the start
-        drawPath(ringPart(0f, end, waveHeight, movement.floatValue), color, style = stroke)
+        // Half a wave in a second. It stands still when the phone shows no animations
+        val seconds = if (motion?.scaleFactor == 0f) 0f else player.positionAt(time.longValue) / 1000f
+        drawPath(ringPart(0f, end, waveHeight, movement = seconds * PI.toFloat()), color, style = stroke)
     }
 }
 
-/** How far the wave has moved. It stands still when the phone shows no animations. */
+/** The time of the current frame by the clock of the phone, so that the ring moves with every frame. */
 @Composable
-private fun waveMovement(isMoving: Boolean): FloatState {
-    val movement = remember { mutableFloatStateOf(0f) }
-    LaunchedEffect(isMoving) {
-        if (!isMoving || coroutineContext[MotionDurationScale]?.scaleFactor == 0f) return@LaunchedEffect
-        var last = withInfiniteAnimationFrameMillis { it }
-        while (true) {
-            withInfiniteAnimationFrameMillis {
-                // Half a wave in a second
-                movement.floatValue = (movement.floatValue + (it - last) / 1000f * PI.toFloat()) % (2 * PI.toFloat())
-                last = it
-            }
-        }
+private fun frameTime(isRunning: Boolean): LongState {
+    val time = remember { mutableLongStateOf(SystemClock.elapsedRealtime()) }
+    LaunchedEffect(isRunning) {
+        while (isRunning) withInfiniteAnimationFrameMillis { time.longValue = SystemClock.elapsedRealtime() }
     }
-    return movement
+    return time
 }
 
 /** A part of the ring, from 0 at the top to 1. */

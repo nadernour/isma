@@ -11,6 +11,7 @@ import app.isma.data.Repetition
  * @property rounds how often it is practised.
  * @property rangeRound which time all the chosen verses are practised, starting at 1.
  * @property positionMs the position in the phrase and the silence after it.
+ * @property movesSinceMs when it was at this position, by the clock of the phone, or null while it stands still.
  */
 data class PlayerState(
     val phrase: Phrase,
@@ -21,6 +22,7 @@ data class PlayerState(
     val isPlaying: Boolean = false,
     val hasNextPhrase: Boolean = true,
     val isListening: Boolean = false,
+    val movesSinceMs: Long? = null,
 ) {
     /** The sheikh recites in the first half of the time, and the user in the second half. */
     val isUsersTurn: Boolean get() = !isListening && positionMs >= phrase.recitedMs
@@ -29,9 +31,17 @@ data class PlayerState(
     val hasCountedRounds: Boolean get() = rounds > 1 && rounds != Repetition.WITHOUT_END
 
     /** How much of the current turn is over, from 0 to 1. */
-    val turnProgress: Float
-        get() {
-            val turnStartMs = if (isUsersTurn) phrase.recitedMs else 0
-            return ((positionMs - turnStartMs).toFloat() / phrase.recitedMs).coerceAtMost(1f)
-        }
+    val turnProgress: Float get() = turnProgressAt(movesSinceMs ?: 0)
+
+    /** The same at a later time. It stays 1 at the end, because the next turn starts with a new state. */
+    fun turnProgressAt(nowMs: Long): Float {
+        val turnStartMs = if (isUsersTurn) phrase.recitedMs else 0
+        return ((positionAt(nowMs) - turnStartMs).toFloat() / phrase.recitedMs).coerceAtMost(1f)
+    }
+
+    /** The position at a later time, but not after the end of the phrase. */
+    fun positionAt(nowMs: Long): Long {
+        val movedMs = if (movesSinceMs == null) 0 else (nowMs - movesSinceMs).coerceAtLeast(0)
+        return minOf(positionMs + movedMs, phrase.lengthMs(isListening))
+    }
 }
