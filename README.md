@@ -21,4 +21,4 @@ The two are separate. The app only needs the words of every phrase, which it con
 
 ---
 
-<sub>Arabic text: [Tanzil Project](https://tanzil.net), CC BY 3.0. Translations, from [QuranEnc.com](https://quranenc.com) and without their footnotes: Saheeh International (version 1.1.2) in English, and the King Fahd Complex, issued by the Indonesian Ministry of Religious Affairs (version 1.0.1), in Indonesian. Font: [Amiri Quran](https://github.com/aliftype/amiri), SIL Open Font License. The texts must not be changed.</sub>
+<sub>Arabic text: [Tanzil Project](https://tanzil.net), CC BY 3.0. Translations, from [QuranEnc.com](https://quranenc.com) with their footnotes: Saheeh International (version 1.1.2) in English, and the King Fahd Complex, issued by the Indonesian Ministry of Religious Affairs (version 1.0.1), in Indonesian. Font: [Amiri Quran](https://github.com/aliftype/amiri), SIL Open Font License. The texts must not be changed.</sub>

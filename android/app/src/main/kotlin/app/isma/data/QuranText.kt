@@ -12,6 +12,15 @@ private val SpaceBeforeMark = Regex(" (?=[\u06D6-\u06ED])")
 /** The number of a footnote in the translation, like [138] or [138 b], and a space before it that isn't needed. */
 private val FootnoteNumber = Regex(""" \[\d+( b)?](?![\p{L}(])|\[\d+( b)?]""")
 
+/** How the text of a footnote starts, like "[138] " or "[138]. ". */
+private val FootnoteStart = Regex("""\[(\d+(?: b)?)]\.? """)
+
+/** @property place where its number belongs in the text of the translation. */
+data class Footnote(val number: String, val text: String, val place: Int)
+
+/** @property text without the numbers of the footnotes. */
+data class Translation(val text: String, val footnotes: List<Footnote>)
+
 /** A word of the Quran: the number of its verse, or 0 for the basmala, and its place in it from 0. */
 data class WordPlace(val verse: Int, val word: Int)
 
@@ -21,7 +30,7 @@ data class WordSpan(val first: WordPlace, val last: WordPlace)
 class SurahText(
     /** The words of every verse. The first one is the basmala before the surah, as verse 0. */
     val verses: List<List<String>>,
-    private val translations: List<String>,
+    private val translations: List<Translation>,
     private val phrases: List<WordSpan>,
 ) {
     /** What the sheikh recites in this phrase, exactly as it is written in the Mushaf. */
@@ -45,9 +54,15 @@ class SurahText(
             ?: WordSpan(WordPlace(first, 0), WordPlace(last, verses[last].lastIndex))
     }
 
-    /** The translation of the whole verse, or of both verses that he joins. */
-    fun translation(phrase: Phrase): String =
-        phrase.verses.joinToString(" ", transform = translations::get)
+    /** The translation of whole verses, because he can join two of them. */
+    fun translation(verses: IntRange): Translation =
+        verses.map(translations::get).reduce { before, next ->
+            val start = before.text.length + 1
+            Translation(
+                text = "${before.text} ${next.text}",
+                footnotes = before.footnotes + next.footnotes.map { it.copy(place = start + it.place) },
+            )
+        }
 
     /** How much of the verses has been recited, from 0 to 1, after this part of the phrase. */
     fun recited(phrase: Phrase, progress: Float): Float {
@@ -86,12 +101,32 @@ class QuranText(private val openAsset: (path: String) -> InputStream) {
         }
     }
 
-    /** Leaves out the footnotes and their numbers, which would distract while the sheikh recites. */
-    private fun readTranslations(file: String, surah: Int): List<String> {
-        val basmala = readVerseLines(file, 1).filter { (verse, _) -> verse == 1 }
+    private fun readTranslations(file: String, surah: Int): List<Translation> {
+        // Without its footnotes, which are about al-Fatihah, where it is a verse
+        val basmala = readVerseLines(file, 1).take(1)
         val verses = readVerseLines(file, surah).groupBy { (verse, _) -> verse }.values
-        // The first line of a verse is its text, and the others are the footnotes
-        return (listOf(basmala) + verses).map { (textLine) -> textLine.second.replace(FootnoteNumber, "") }
+        return (listOf(basmala) + verses).map { lines -> translation(lines.map { (_, text) -> text }) }
+    }
+
+    /** The first line of a verse is its text, and the others are the footnotes. Some have several lines. */
+    private fun translation(lines: List<String>): Translation {
+        val notes = lines.drop(1).joinToString("\n")
+        val starts = FootnoteStart.findAll(notes).toList()
+        val ends = starts.drop(1).map { it.range.first } + notes.length
+        val text = StringBuilder()
+        var end = 0
+        val places = FootnoteNumber.findAll(lines.first()).map { number ->
+            text.append(lines.first(), end, number.range.first)
+            end = number.range.last + 1
+            // The number belongs to the word before it, also when the space between them is needed
+            if (text.last() == ' ') text.lastIndex else text.length
+        }.toList()
+        text.append(lines.first(), end, lines.first().length)
+        val footnotes = starts.mapIndexed { index, start ->
+            val note = notes.substring(start.range.last + 1, ends[index]).trim()
+            Footnote(start.groupValues[1], note, places[index])
+        }
+        return Translation(text.toString(), footnotes)
     }
 
     /** Returns the number and the text of every verse. */

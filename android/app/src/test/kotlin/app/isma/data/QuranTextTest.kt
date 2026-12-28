@@ -48,7 +48,7 @@ class QuranTextTest {
         for (language in listOf("en", "id")) for (surah in 1..114) {
             val text = testQuranText.surah(testReciter, surah, language)
             for (verse in 1..text.verses.lastIndex) {
-                val translation = text.translation(phrase(surah, 0, verse..verse))
+                val translation = text.translation(verse..verse).text
                 assertTrue("$language $surah:$verse", translation.isNotBlank())
                 assertFalse("$language $surah:$verse", translation.contains(Regex("""\[\d""")))
             }
@@ -57,18 +57,58 @@ class QuranTextTest {
 
     @Test
     fun theTranslationIsInTheLanguageOfTheApp() = runBlocking {
-        val verse = phrase(1, 0, 2..2)
-        assertEquals("[All] praise is [due] to Allāh, Lord of the worlds -", testQuranText.surah(testReciter, 1, "en").translation(verse))
-        assertEquals("Segala puji bagi Allah, Tuhan semesta alam.", testQuranText.surah(testReciter, 1, "id").translation(verse))
+        assertEquals("[All] praise is [due] to Allāh, Lord of the worlds -", testQuranText.surah(testReciter, 1, "en").translation(2..2).text)
+        assertEquals("Segala puji bagi Allah, Tuhan semesta alam.", testQuranText.surah(testReciter, 1, "id").translation(2..2).text)
     }
 
     @Test
     fun footnoteNumbersLeaveNoTrace() = runBlocking {
         suspend fun translation(surah: Int, verse: Int) =
-            testQuranText.surah(testReciter, surah, "id").translation(phrase(surah, 0, verse..verse))
+            testQuranText.surah(testReciter, surah, "id").translation(verse..verse).text
         assertTrue(translation(2, 180).contains("secara makruf, (ini adalah)"))
         assertTrue(translation(2, 223).contains("kamu kehendaki. Dan"))
         assertTrue(translation(7, 145).contains("alwāḥ (Taurat)"))
+    }
+
+    @Test
+    fun everyFootnoteIsAtTheEndOfAWord() = runBlocking {
+        for ((language, count) in mapOf("en" to 1904, "id" to 1611)) {
+            val footnotes = (1..114).flatMap { surah ->
+                val text = testQuranText.surah(testReciter, surah, language)
+                (1..text.verses.lastIndex).flatMap { verse ->
+                    val translation = text.translation(verse..verse)
+                    translation.footnotes.onEach { footnote ->
+                        val name = "$language $surah:$verse, footnote ${footnote.number}"
+                        assertTrue(name, footnote.text.isNotBlank())
+                        assertFalse(name, footnote.text.contains(Regex("""\[\d""")))
+                        assertFalse(name, translation.text[footnote.place - 1].isWhitespace())
+                    }
+                }
+            }
+            assertEquals(language, count, footnotes.size)
+        }
+    }
+
+    @Test
+    fun footnotesAreReadWithTheirNumbers() = runBlocking {
+        suspend fun translation(surah: Int, verses: IntRange, language: String) =
+            testQuranText.surah(testReciter, surah, language).translation(verses)
+        fun Translation.wordsBeforeNumbers() = footnotes.map { text.take(it.place).substringAfterLast(" ") to it.number }
+
+        assertEquals(listOf("prayer," to "9", "We" to "10"), translation(2, 3..3, "en").wordsBeforeNumbers())
+        assertEquals(
+            "At its proper times and according to its specified conditions.",
+            translation(2, 3..3, "en").footnotes.first().text,
+        )
+        // In joined verses, the numbers of the second one move with it
+        assertEquals(listOf("prayer," to "9", "We" to "10"), translation(2, 2..3, "en").wordsBeforeNumbers().takeLast(2))
+        // Only al-Fatihah has those of the basmala
+        assertEquals(listOf("2", "3"), translation(1, 1..1, "en").footnotes.map { it.number })
+        assertEquals(emptyList<Footnote>(), translation(108, 0..0, "en").footnotes)
+        // A space before the number, one that is needed, and a footnote of three lines
+        assertEquals("alwāḥ", translation(7, 145..145, "id").wordsBeforeNumbers().first().first)
+        val lines = translation(4, 60..60, "id").footnotes.single().text.lines()
+        assertEquals(listOf(true, true, true), lines.zip(listOf("Yang", "1.", "2.")) { line, start -> line.startsWith(start) })
     }
 
     @Test

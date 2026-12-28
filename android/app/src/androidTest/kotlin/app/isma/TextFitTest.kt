@@ -159,7 +159,7 @@ class TextFitTest {
         val area = compose.onNode(hasTestTag(QURAN_AREA_TAG)).fetchSemanticsNode()
         assertTrue(text.size.height <= area.size.height, "$name is higher than its place")
         assertTrue(area.size.height > with(density) { 100.dp.toPx() }, "$name has no room")
-        val isButton = hasClickAction()
+        val isButton = hasClickAction() and !hasTestTag(QURAN_TEXT_TAG) // A tap on the text opens its footnotes
         return compose.onAllNodes(isButton).fetchSemanticsNodes().count { button ->
             val place = button.boundsInRoot
             assertTrue(place.height >= with(density) { 40.dp.toPx() }, "A button is cut off at $name")

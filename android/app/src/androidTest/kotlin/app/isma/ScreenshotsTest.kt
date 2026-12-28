@@ -2,11 +2,13 @@ package app.isma
 
 import android.content.res.Configuration
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
+import app.isma.ui.QURAN_TEXT_TAG
 import java.util.Locale
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
@@ -104,11 +106,22 @@ class ScreenshotsTest {
             steps.chooseMode(R.string.practise) // The player keeps the mode for the next pictures
             steps.waitForText(R.string.repeat_each_verse)
 
+            if (!language.startsWith("ar")) {
+                for (verse in listOf(1, 2, 2, 3)) { // The second one has two parts
+                    steps.press(R.string.next_phrase)
+                    steps.waitForText(R.string.verse, verse)
+                }
+                compose.onNodeWithTag(QURAN_TEXT_TAG).performClick()
+                takePicture("$name-10-footnotes")
+                Espresso.pressBack()
+                compose.waitForIdle()
+            }
+
             steps.goBack()
             steps.scrollToTop()
-            takePicture("$name-10-continue")
+            takePicture("$name-11-continue")
             steps.openDownloads()
-            takePicture("$name-11-downloads")
+            takePicture("$name-12-downloads")
         }
     }
 
