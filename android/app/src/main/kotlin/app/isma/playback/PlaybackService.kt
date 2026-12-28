@@ -87,22 +87,15 @@ class PlaybackService : MediaLibraryService() {
         get() {
             val player = session.player
             val surah = currentPhrase?.surah
-            // Without any phrases, the player also ends and returns to the start
             return (0..<player.mediaItemCount)
                 .firstOrNull { player.getMediaItemAt(it).phrase?.surah == surah } ?: 0
         }
 
-    /** Remembers the phrase the user reached, and returns to the first one at the end. */
+    /** Remembers the phrase the user reached. */
     private inner class PlaceKeeper : Player.Listener {
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             val phrase = currentPhrase ?: return
             scope.launch { container.practiceRepository.setReachedPhrase(phrase) }
-        }
-
-        override fun onPlaybackStateChanged(playbackState: Int) {
-            if (playbackState != Player.STATE_ENDED) return
-            session.player.pause()
-            session.player.seekToDefaultPosition(startOfSurah)
         }
     }
 

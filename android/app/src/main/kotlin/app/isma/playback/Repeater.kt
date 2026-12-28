@@ -34,6 +34,9 @@ val Player.rangeRound: Int get() = playlistMetadata.discNumber ?: 1
  *
  * It goes back at the end of a phrase, before the next phrase can be heard. The playlist
  * has every phrase only once, because a long playlist would slow down a weak phone.
+ *
+ * The player can miss that moment, most often after the user starts a phrase again. Then it goes
+ * back when the next phrase begins or the player ends.
  */
 @OptIn(UnstableApi::class)
 class Repeater(
@@ -58,14 +61,20 @@ class Repeater(
     private var verseRound = 1
     private var lastPhrase: Phrase? = null
     private var plannedJump: PlayerMessage? = null
+
+    /** Whether the player hasn't told yet that it went to the phrase of the last jump. */
     private var isJumping = false
 
     override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
         val last = lastPhrase
         val phrase = mediaItem?.let(phraseOf)
         lastPhrase = phrase
+        val wentOn = reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO
+        val missedJump = if (wentOn) nextJump(player.currentMediaItemIndex - 1) else null
         when {
-            isJumping || phrase == null -> Unit
+            isJumping -> isJumping = false
+            missedJump != null -> return jump(missedJump)
+            phrase == null -> Unit
             reason == Player.MEDIA_ITEM_TRANSITION_REASON_PLAYLIST_CHANGED ||
                 last?.surah != phrase.surah -> setRounds()
             // The user can go back to an earlier part of the same verse
@@ -76,8 +85,21 @@ class Repeater(
         planJump()
     }
 
+    /** Starting the same phrase again is no transition, but the jump from its old end must not happen. */
+    override fun onPositionDiscontinuity(
+        oldPosition: Player.PositionInfo,
+        newPosition: Player.PositionInfo,
+        reason: Int,
+    ) {
+        if (reason == Player.DISCONTINUITY_REASON_SEEK) planJump()
+    }
+
     override fun onPlaybackStateChanged(playbackState: Int) {
         if (playbackState != Player.STATE_ENDED) return
+        val missedJump = nextJump()
+        if (missedJump != null) return jump(missedJump)
+        player.pause()
+        player.seekToDefaultPosition(startOfSurah(player.currentMediaItemIndex))
         setRounds()
         planJump()
     }
@@ -87,30 +109,27 @@ class Repeater(
         plannedJump = null
         val phrase = player.currentMediaItem?.let(phraseOf) ?: return
         if (nextJump() == null) return
-        plannedJump = player.createMessage { _, _ -> jump() }
+        plannedJump = player.createMessage { _, _ -> nextJump()?.let(::jump) }
             .setLooper(Looper.getMainLooper())
             .setPosition(player.currentMediaItemIndex, phrase.lengthMs(isListening) - JUMP_BEFORE_END_MS)
             .send()
     }
 
-    private fun jump() {
-        val jump = nextJump() ?: return
-        isJumping = true
+    private fun jump(jump: Jump) {
+        isJumping = jump.index != player.currentMediaItemIndex
         player.seekToDefaultPosition(jump.index)
-        isJumping = false
         setRounds(jump.partRound, jump.verseRound, jump.rangeRound)
         planJump() // A jump to the start of the same phrase is no transition
     }
 
     private val isListening: Boolean get() = player.currentMediaItem?.isForListening == true
 
-    /** Where to go back to at the end of the current phrase, or null to go on. */
-    private fun nextJump(): Jump? {
-        val index = player.currentMediaItemIndex
+    /** Where to go back to at the end of a phrase, or null to go on. */
+    private fun nextJump(index: Int = player.currentMediaItemIndex): Jump? {
         val phrase = phraseAt(index) ?: return null
         val isLast = phraseAt(index + 1)?.surah != phrase.surah
-        val startOfSurah = (0..index).first { phraseAt(it)?.surah == phrase.surah }
-        if (isListening) {
+        val startOfSurah = startOfSurah(index)
+        if (player.getMediaItemAt(index).isForListening) {
             return if (repeatsSurah && isLast) Jump(startOfSurah) else null
         }
         val verse = verseAround(index)
@@ -125,6 +144,13 @@ class Repeater(
                 Jump(startOfSurah, rangeRound = player.rangeRound + 1)
             else -> null
         }
+    }
+
+    /** The surah of a phrase may come after the surah that was played before it. */
+    private fun startOfSurah(index: Int): Int {
+        val surah = phraseAt(index)?.surah
+        // Without any phrases, the player also ends and returns to the start
+        return (0..<player.mediaItemCount).firstOrNull { phraseAt(it)?.surah == surah } ?: 0
     }
 
     /** The basmala before a surah isn't a verse, so it isn't repeated. In al-Fatihah it is verse 1. */

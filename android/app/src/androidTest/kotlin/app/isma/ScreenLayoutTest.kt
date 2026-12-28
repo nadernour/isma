@@ -2,11 +2,14 @@ package app.isma
 
 import android.content.res.Configuration
 import android.os.Build
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.SemanticsActions
@@ -32,6 +35,7 @@ import androidx.compose.ui.test.then
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.Insets
@@ -68,6 +72,13 @@ private const val TOLERANCE_DP = 1
 
 private const val RECORDED_LAYOUT = "layout.txt"
 
+/**
+ * The height that an app has on the phone where it was recorded, between the status bar and three buttons.
+ * A look that is larger than the screen shrinks to fit, which rounds every place differently. A phone with
+ * gestures leaves more room, so with this limit both give the same result.
+ */
+private val RecordedHeight = (2808 / 3.5f).dp
+
 private data class Look(
     val width: Int,
     val height: Int,
@@ -98,7 +109,7 @@ class ScreenLayoutTest {
     @Test
     fun screenWithNormalLettersStaysAsItIs() {
         assumeTrue(Build.VERSION.SDK_INT == Build.VERSION_CODES.TIRAMISU)
-        show()
+        show(maxHeight = RecordedHeight)
         val looks = listOf(360 to 640, 412 to 915, 800 to 360, 915 to 412, 1000 to 700).flatMap { (width, height) ->
             listOf(1f, 1.15f, 1.3f).flatMap { scale ->
                 listOf("en", "ar").flatMap { language ->
@@ -215,24 +226,30 @@ class ScreenLayoutTest {
         }
     }
 
-    private fun show() {
+    private fun show(maxHeight: Dp = Dp.Infinity) {
         val texts = listOf(2).associateWith { runBlocking { testApp.container.quranText.surah(reciters.first().id, it) } }
         compose.setContent {
-            key(look) {
-                val look = look
-                DeviceConfigurationOverride(
-                    DeviceConfigurationOverride.ForcedSize(DpSize(look.width.dp, look.height.dp)) then
-                        DeviceConfigurationOverride.FontScale(look.fontScale) then
-                        DeviceConfigurationOverride.Locales(LocaleList(look.language)),
-                ) {
-                    density = LocalDensity.current
-                    DeviceConfigurationOverride(DeviceConfigurationOverride.WindowInsets(systemBars())) {
-                        IsmaTheme { if (isShowingList) SurahList() else Practice(texts.getValue(2)) }
-                    }
-                }
+            Box(Modifier.heightIn(max = maxHeight)) {
+                Look(look, texts.getValue(2))
             }
         }
         compose.waitForIdle()
+    }
+
+    @Composable
+    private fun Look(look: Look, text: SurahText) {
+        key(look) {
+            DeviceConfigurationOverride(
+                DeviceConfigurationOverride.ForcedSize(DpSize(look.width.dp, look.height.dp)) then
+                    DeviceConfigurationOverride.FontScale(look.fontScale) then
+                    DeviceConfigurationOverride.Locales(LocaleList(look.language)),
+            ) {
+                density = LocalDensity.current
+                DeviceConfigurationOverride(DeviceConfigurationOverride.WindowInsets(systemBars())) {
+                    IsmaTheme { if (isShowingList) SurahList() else Practice(text) }
+                }
+            }
+        }
     }
 
     private fun systemBars(): WindowInsetsCompat {

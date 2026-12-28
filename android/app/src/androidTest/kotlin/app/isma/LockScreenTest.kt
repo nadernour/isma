@@ -1,5 +1,6 @@
 package app.isma
 
+import android.app.KeyguardManager
 import android.app.Notification
 import android.app.NotificationManager
 import android.media.AudioManager
@@ -49,8 +50,21 @@ class LockScreenTest {
     @AfterTest
     fun turnScreenOn() {
         pressHeadsetKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
-        runShellCommand("input keyevent KEYCODE_WAKEUP KEYCODE_MENU")
-        app.close()
+        try {
+            runBlocking { within("the phone is unlocked") { unlock() } }
+        } finally {
+            app.close()
+        }
+    }
+
+    /** Android sometimes stays locked after the first try, and then no later test could see the app. */
+    private suspend fun unlock() {
+        val power = testApp.getSystemService(PowerManager::class.java)
+        val keyguard = testApp.getSystemService(KeyguardManager::class.java)
+        do {
+            runShellCommand("input keyevent KEYCODE_WAKEUP KEYCODE_MENU")
+            delay(500)
+        } while (!power.isInteractive || keyguard.isKeyguardLocked)
     }
 
     @Test

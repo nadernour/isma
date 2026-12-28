@@ -61,12 +61,16 @@ class SoundTest {
     fun everyPhraseIsHeardWholeAndAlone() {
         val sound = heard(phrases.map { item(it, isForListening = false) })
 
-        // The decoder leaves out the first 6.5 ms of every phrase, so each one starts a little earlier
+        // Every phrase begins with 150 ms of silence. Android leaves out up to 20 ms of it, depending on the
+        // version, and 5 ms more are allowed here. So every voice is measured from its own start
         var startMs = 0
         for (phrase in phrases) {
             val recitedMs = phrase.recitedMs.toInt()
             val hz = 300 + 100 * phrase.index
             val name = "phrase ${phrase.index}"
+            val silenceMs = sound.part(startMs, startMs + 200).indexOfFirst { it > 4_000 } / SAMPLES_PER_MS
+            assertTrue(silenceMs in 125..155, "The voice of $name starts after $silenceMs ms")
+            startMs += silenceMs - 150
             // The first and the last moment of his voice are as loud as the rest
             for (ms in listOf(160, 150 + recitedMs / 2, 150 + recitedMs - 80)) {
                 val volume = sound.volumeOf(hz, startMs + ms, lengthMs = 40)
