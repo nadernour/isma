@@ -1,12 +1,20 @@
 package app.isma
 
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.lifecycle.Lifecycle
+import app.isma.data.surahName
 import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 
@@ -49,6 +57,26 @@ class TapOnSurahTest {
         tapTestSurah()
 
         waitFor(pause)
+        press(R.string.pause)
+    }
+
+    @Test
+    fun onlyTheLastTappedSurahPlays() = with(steps) {
+        testApp.server.troubles += Trouble.SLOW
+        tapTestSurah()
+        waitFor(hasContentDescription(text(R.string.cancel_download)))
+        val nextName = hasText(testApp.resources.surahName(NEXT_SURAH))
+        compose.onNode(hasScrollToNodeAction()).performScrollToNode(nextName)
+        compose.onNode(nextName and hasClickAction()).performClick()
+
+        runBlocking {
+            downloadTestSurah()
+            downloadTestSurah(NEXT_SURAH)
+        }
+        waitFor(pause)
+        val player = testApp.container.practicePlayer
+        val played = runBlocking(Dispatchers.Main) { player.state.first { it?.isPlaying == true } }
+        assertEquals(NEXT_SURAH, played?.phrase?.surah)
         press(R.string.pause)
     }
 
