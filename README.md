@@ -6,10 +6,10 @@ An Android app for memorizing the Quran with a great sheikh: Muhammad Siddiq al-
 
 - **His own stops.** A phrase ends only where he stops in his recording, so its last word always sounds the way it should at a stop.
 - **Repeat as often as you need.** Choose the verses, and how often each verse or each part of it is repeated. A verse, or all of them together, can also repeat without end.
-- **Read along.** In Arabic the app shows exactly the words that he recites now. In English it shows the meaning of the verse, which moves along with him.
+- **Read along.** In Arabic the app shows exactly the words that he recites now. In English and Indonesian it shows the meaning of the verse, which moves along with him.
 - **Memorize, or listen only.** One switch turns the silence off, for when you only want to listen. You hear his recitation as it was recorded, with his own pauses. Listening goes on with the same verse, and then with the next surah you have downloaded, or it repeats the surah. When you switch back, you go on from there. The app keeps one place in the whole Quran, where you were last.
 - **Small, and offline after the download.** The app has about 3 MB. The sound of each surah is downloaded once, and plays without internet from then on.
-- **Arabic and English**, light and dark.
+- **Arabic, English and Indonesian**, light and dark.
 - **Android 7.0 and newer**, on phones and tablets, and in the car with Android Auto.
 
 ## What's in the repository
@@ -21,4 +21,4 @@ The two are separate. The app only needs the words of every phrase, which it con
 
 ---
 
-<sub>Arabic text: [Tanzil Project](https://tanzil.net), CC BY 3.0. Translation: Saheeh International, from [QuranEnc.com](https://quranenc.com) (version 1.1.2), without its footnotes. Font: [Amiri Quran](https://github.com/aliftype/amiri), SIL Open Font License. The texts must not be changed.</sub>
+<sub>Arabic text: [Tanzil Project](https://tanzil.net), CC BY 3.0. Translations, from [QuranEnc.com](https://quranenc.com) and without their footnotes: Saheeh International (version 1.1.2) in English, and the King Fahd Complex, issued by the Indonesian Ministry of Religious Affairs (version 1.0.1), in Indonesian. Font: [Amiri Quran](https://github.com/aliftype/amiri), SIL Open Font License. The texts must not be changed.</sub>

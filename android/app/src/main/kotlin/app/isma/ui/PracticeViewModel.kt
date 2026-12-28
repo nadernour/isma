@@ -48,20 +48,22 @@ class PracticeViewModel(
     private val quranText: QuranText,
 ) : ViewModel() {
     private val openSurah = MutableStateFlow<Surah?>(null)
+    private val language = MutableStateFlow<String?>(null)
     private val playerState = player.state.stateWhileUsed()
 
     @OptIn(ExperimentalCoroutinesApi::class)
     val uiState: StateFlow<PracticeUiState?> = combine(
         openSurah.filterNotNull(),
         practiceRepository.reciter,
-        ::Pair,
-    ).flatMapLatest { (surah, reciter) ->
+        language.filterNotNull(),
+        ::Triple,
+    ).flatMapLatest { (surah, reciter, language) ->
         val surahState = playerState.map { state ->
             state?.takeIf { it.phrase.reciter == reciter.id && it.phrase.surah == surah.number }
         }
         val text = flow {
             emit(null)
-            emit(quranText.surah(reciter.id, surah.number))
+            emit(quranText.surah(reciter.id, surah.number, language))
         }
         combine(
             practiceRepository.practice(reciter.id, surah),
@@ -76,6 +78,11 @@ class PracticeViewModel(
             state.copy(repeatsSurah = repeatsSurah)
         }
     }.stateWhileUsed()
+
+    /** The language of the translation. This object stays when the user switches the language. */
+    fun setLanguage(code: String) {
+        language.value = code
+    }
 
     /** @param play whether it also starts to play. */
     fun open(surah: Surah, play: Boolean = false) {

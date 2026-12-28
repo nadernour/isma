@@ -48,6 +48,12 @@ class ScreenshotsTest {
     @Test
     fun arabicDark() = takePictures("ar-EG", Configuration.UI_MODE_NIGHT_YES)
 
+    @Test
+    fun indonesianLight() = takePictures("id", Configuration.UI_MODE_NIGHT_NO)
+
+    @Test
+    fun indonesianDark() = takePictures("id", Configuration.UI_MODE_NIGHT_YES)
+
     private fun takePictures(language: String, nightMode: Int) {
         val configuration = Configuration().apply {
             setLocale(Locale.forLanguageTag(language))

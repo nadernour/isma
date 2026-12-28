@@ -48,7 +48,7 @@ class ReciterTest {
                 uiState = SurahListUiState(testReciter, emptyList(), DownloadState.Missing, null, 0),
                 openSurah = null,
                 onReciterChange = onReciterChange,
-                onLanguageSwitch = {},
+                onLanguageChange = {},
                 onPlay = {},
                 onPause = {},
                 onDownload = {},

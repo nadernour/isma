@@ -22,22 +22,31 @@ class LanguageTest {
     fun followPhoneAgain() = compose.runOnUiThread { compose.activity.switchLanguage(null) }
 
     @Test
-    fun oneTapSwitchesTheWholeAppToArabicAndBack() {
+    fun theMenuSwitchesTheWholeAppToEveryLanguage() {
         val steps = Steps(compose)
         steps.waitFor(hasText("Al-Fatihah"))
         steps.waitFor(hasText("7 verses"))
 
-        steps.press(R.string.menu)
-        steps.waitFor(hasText("العربية"))
-        compose.onNodeWithText("العربية").performClick()
+        choose(steps, menu = "Menu", language = "Language", name = "العربية")
         steps.waitFor(hasText("الفاتحة"))
         steps.waitFor(hasText("٧ آيات"))
         steps.waitFor(hasText("٠٫٢ م.ب"))
 
-        compose.onNodeWithContentDescription("القائمة").performClick()
-        steps.waitFor(hasText("English"))
-        compose.onNodeWithText("English").performClick()
-        steps.waitFor(hasText("Al-Fatihah"))
+        choose(steps, menu = "القائمة", language = "اللغة", name = "Bahasa Indonesia")
+        steps.waitFor(hasText("An-Nisa'"))
+        steps.waitFor(hasText("7 ayat"))
+        steps.waitFor(hasText("0,2 MB"))
+
+        choose(steps, menu = "Menu", language = "Bahasa", name = "English")
+        steps.waitFor(hasText("7 verses"))
+    }
+
+    private fun choose(steps: Steps, menu: String, language: String, name: String) {
+        compose.onNodeWithContentDescription(menu).performClick()
+        steps.waitFor(hasText(language))
+        compose.onNodeWithText(language).performClick()
+        steps.waitFor(hasText(name))
+        compose.onNodeWithText(name).performClick()
     }
 
     @Test

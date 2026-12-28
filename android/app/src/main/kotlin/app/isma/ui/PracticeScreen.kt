@@ -85,6 +85,8 @@ fun PracticeScreen(
     onBack: (() -> Unit)?,
     viewModel: PracticeViewModel = viewModel(factory = PracticeViewModel.Factory),
 ) {
+    val language = stringResource(R.string.language_code)
+    LaunchedEffect(language) { viewModel.setLanguage(language) }
     LaunchedEffect(surah, playRequest) {
         if (playRequest == FOLLOWS_PLAYER) viewModel.follow(surah) else viewModel.open(surah, play = playRequest > 0)
     }

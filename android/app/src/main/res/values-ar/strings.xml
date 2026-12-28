@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">اسمع ردد</string>
-    <string name="other_language">en</string>
-    <string name="other_language_name">English</string>
+    <string name="language_code">ar</string>
+    <string name="language">اللغة</string>
 
     <!-- The reciters -->
     <string name="minshawi">محمد صديق المنشاوي</string>

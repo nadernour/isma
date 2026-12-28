@@ -72,7 +72,7 @@ fun SurahListScreen(
     uiState: SurahListUiState,
     openSurah: Int?,
     onReciterChange: (Reciter) -> Unit,
-    onLanguageSwitch: () -> Unit,
+    onLanguageChange: (String) -> Unit,
     onPlay: (Surah) -> Unit,
     onPause: () -> Unit,
     onDownload: (Surah) -> Unit,
@@ -111,7 +111,7 @@ fun SurahListScreen(
                     hasLargeLetters = hasLargeLetters,
                     modifier = Modifier.weight(1f),
                 )
-                MainMenu(onLanguageSwitch, onManageDownloads)
+                MainMenu(onLanguageChange, onManageDownloads)
             }
         },
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
@@ -218,9 +218,10 @@ private fun ContinueCard(
 
 /** What is rarely needed. The app looks and speaks like the phone until the user changes it. */
 @Composable
-private fun MainMenu(onLanguageSwitch: () -> Unit, onManageDownloads: () -> Unit) {
+private fun MainMenu(onLanguageChange: (String) -> Unit, onManageDownloads: () -> Unit) {
     val context = LocalContext.current
     var isOpen by rememberSaveable { mutableStateOf(false) }
+    var isChoosingLanguage by rememberSaveable { mutableStateOf(false) }
     var isChoosingTheme by rememberSaveable { mutableStateOf(false) }
     Box {
         FilledTonalIconButton(
@@ -249,12 +250,13 @@ private fun MainMenu(onLanguageSwitch: () -> Unit, onManageDownloads: () -> Unit
                     leadingIcon = { Icon(painterResource(icon), contentDescription = null) },
                 )
             }
-            item(R.drawable.ic_language, R.string.other_language_name, onLanguageSwitch)
+            item(R.drawable.ic_language, R.string.language) { isChoosingLanguage = true }
             item(R.drawable.ic_brightness, R.string.theme) { isChoosingTheme = true }
             item(R.drawable.ic_download, R.string.downloads, onManageDownloads)
             item(R.drawable.ic_mail, R.string.contact_us, context::writeToDeveloper)
         }
     }
+    if (isChoosingLanguage) LanguageSheet(onLanguageChange, onDismiss = { isChoosingLanguage = false })
     if (isChoosingTheme) ThemeSheet(onDismiss = { isChoosingTheme = false })
 }
 
@@ -447,7 +449,7 @@ private fun SurahListPreview() {
             uiState = SurahListUiState(reciters.first(), surahs, DownloadState.Missing, 1, 5),
             openSurah = null,
             onReciterChange = {},
-            onLanguageSwitch = {},
+            onLanguageChange = {},
             onPlay = {},
             onPause = {},
             onDownload = {},

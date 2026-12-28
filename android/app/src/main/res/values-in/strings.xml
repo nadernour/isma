@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Isma Raddid</string>
+    <!-- The language of these texts, see AppLanguage.kt -->
+    <string name="language_code">id</string>
+    <string name="language">Bahasa</string>
+
+    <!-- The reciters -->
+    <string name="minshawi">Muhammad Siddiq Al-Minsyawi</string>
+    <string name="husary">Mahmud Khalil Al-Husary</string>
+    <string name="abdul_basit">Abdul Basit Abdus Samad</string>
+    <string name="ali_jaber">Ali Abdullah Jaber</string>
+    <string name="ayyub">Muhammad Ayyub</string>
+    <string name="ibrahim_al_akhdar">Ibrahim Al-Akhdar</string>
+
+    <!-- The list of surahs -->
+    <string name="surahs">Surah</string>
+    <string name="continue_practice">Lanjutkan</string>
+    <plurals name="verse_count">
+        <item quantity="other">%1$d ayat</item>
+    </plurals>
+    <plurals name="surah_count">
+        <item quantity="other">%1$d surah</item>
+    </plurals>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="download">Unduh</string>
+    <string name="downloading">Mengunduh</string>
+    <string name="cancel_download">Batalkan unduhan</string>
+    <string name="waiting_for_internet">Menunggu internet</string>
+    <string name="download_failed">Gagal mengunduh. Ketuk untuk mencoba lagi.</string>
+    <string name="storage_full">Ruang tidak cukup. Ketuk untuk mencoba lagi.</string>
+    <string name="downloaded">Sudah diunduh</string>
+    <string name="remove">Hapus</string>
+    <string name="keep">Batal</string>
+    <string name="menu">Menu</string>
+    <string name="theme">Terang atau gelap</string>
+    <string name="theme_phone">Sama dengan ponsel</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="downloads">Unduhan</string>
+    <string name="no_downloads">Belum ada unduhan</string>
+    <string name="contact_us">Hubungi kami</string>
+    <string name="download_all">Unduh semua</string>
+    <string name="download_all_question">Unduh semua surah?</string>
+    <string name="download_all_explanation">Ukurannya sekitar %1$s. Sebaiknya gunakan Wi-Fi. Setelah itu, semuanya berfungsi tanpa internet.</string>
+    <string name="not_now">Nanti saja</string>
+    <string name="downloading_all">Mengunduh: %1$d dari %2$d</string>
+    <string name="download_stopped">Unduhan berhenti: %1$d dari %2$d</string>
+    <string name="try_again">Coba lagi</string>
+    <string name="close">Tutup</string>
+    <string name="all_failed">Unduhan berhenti. Ketuk “Unduh semua” untuk melanjutkan.</string>
+    <string name="all_storage_full">Ruang di ponsel Anda tidak cukup untuk semua surah.</string>
+    <string name="remove_all">Hapus semua</string>
+    <string name="remove_all_question">Hapus semua surah?</string>
+    <string name="remove_all_explanation">Ini menghapus unduhan %1$s dan mengosongkan sekitar %2$s. Anda dapat mengunduhnya lagi kapan saja.</string>
+    <string name="choose_surah">Pilih surah</string>
+
+    <!-- Practising -->
+    <string name="back">Kembali</string>
+    <string name="practise">Hafalkan</string>
+    <string name="listen_only">Dengar saja</string>
+    <string name="listen">Dengarkan</string>
+    <string name="your_turn">Ulangi</string>
+    <string name="round">%1$d dari %2$d</string>
+    <string name="basmala">Basmalah</string>
+    <string name="verse">Ayat %1$d</string>
+    <string name="verses">Ayat %1$d–%2$d</string>
+    <string name="phrase">Bagian %1$d/%2$d</string>
+    <string name="play">Putar</string>
+    <string name="pause">Jeda</string>
+    <string name="previous_phrase">Ulangi, atau bagian sebelumnya</string>
+    <string name="next_phrase">Bagian berikutnya</string>
+    <string name="surah_and_verse">%1$s %2$d</string>
+
+    <!-- Choosing what to practise -->
+    <string name="range">%1$d–%2$d</string>
+    <string name="practised_verses">Ayat</string>
+    <string name="which_verses">Ayat yang mana?</string>
+    <string name="from_verse">Dari</string>
+    <string name="to_verse">Sampai</string>
+    <string name="done">Selesai</string>
+    <string name="go_to_verse">Buka ayat</string>
+    <string name="repeat_surah">Ulangi surah</string>
+    <string name="on">Aktif</string>
+    <string name="off">Nonaktif</string>
+    <string name="whole_surah">Seluruh surah</string>
+    <string name="repeat">Pengulangan</string>
+    <string name="each_part">Setiap bagian ayat panjang</string>
+    <string name="each_verse">Setiap ayat</string>
+    <string name="repeat_each_verse">Ulangi tiap ayat</string>
+    <string name="without_end">Tanpa henti</string>
+    <string name="verse_without_end">Anda mengulangi setiap ayat sampai menekan Berikutnya.</string>
+    <string name="range_without_end">Lalu semuanya dimulai lagi sampai Anda menghentikannya.</string>
+    <string name="less">%1$s: kurangi</string>
+    <string name="more">%1$s: tambah</string>
+    <plurals name="times">
+        <item quantity="other">%1$d kali</item>
+    </plurals>
+    <plurals name="practise_each_part">
+        <item quantity="other">Dalam ayat panjang, Anda mengulangi setiap bagian %1$d kali.</item>
+    </plurals>
+    <plurals name="practise_each_verse">
+        <item quantity="other">Anda mengulangi setiap ayat %1$d kali.</item>
+    </plurals>
+    <plurals name="practise_range">
+        <item quantity="other">Semuanya dilakukan %1$d kali.</item>
+    </plurals>
+</resources>

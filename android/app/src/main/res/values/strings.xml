@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Isma Raddid</string>
-    <!-- The button to the other language is written in that language -->
-    <string name="other_language">ar</string>
-    <string name="other_language_name">العربية</string>
+    <!-- The language of these texts, see AppLanguage.kt -->
+    <string name="language_code">en</string>
+    <string name="language">Language</string>
 
     <!-- The reciters -->
     <string name="minshawi">Muhammad Siddiq al-Minshawi</string>

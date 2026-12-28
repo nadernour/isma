@@ -9,8 +9,8 @@ private const val WORDS_IN_BASMALA = 4
 /** Marks such as the one for a possible stop have a space before them, but belong to that word. */
 private val SpaceBeforeMark = Regex(" (?=[\u06D6-\u06ED])")
 
-/** The number of a footnote in the translation. */
-private val FootnoteNumber = Regex("""\[\d+]""")
+/** The number of a footnote in the translation, like [138] or [138 b], and a space before it that isn't needed. */
+private val FootnoteNumber = Regex(""" \[\d+( b)?](?![\p{L}(])|\[\d+( b)?]""")
 
 /** A word of the Quran: the number of its verse, or 0 for the basmala, and its place in it from 0. */
 data class WordPlace(val verse: Int, val word: Int)
@@ -66,9 +66,12 @@ private fun endOfVerse(verse: Int): String =
 
 /** Reads the texts that come with the app. [openAsset] opens one of its files. */
 class QuranText(private val openAsset: (path: String) -> InputStream) {
-    suspend fun surah(reciter: String, surah: Int): SurahText = withContext(Dispatchers.IO) {
-        SurahText(readVerses(surah), readTranslations(surah), readPhrases(reciter, surah))
-    }
+    /** @param language of the translation. Arabic needs none, and gets the English one. */
+    suspend fun surah(reciter: String, surah: Int, language: String = "en"): SurahText =
+        withContext(Dispatchers.IO) {
+            val translation = if (language == "id") "indonesian.txt" else "english.txt"
+            SurahText(readVerses(surah), readTranslations(translation, surah), readPhrases(reciter, surah))
+        }
 
     private fun readVerses(surah: Int): List<List<String>> {
         val verses = readVerseLines("arabic.txt", surah).map { (_, text) ->
@@ -84,9 +87,9 @@ class QuranText(private val openAsset: (path: String) -> InputStream) {
     }
 
     /** Leaves out the footnotes and their numbers, which would distract while the sheikh recites. */
-    private fun readTranslations(surah: Int): List<String> {
-        val basmala = readVerseLines("english.txt", 1).filter { (verse, _) -> verse == 1 }
-        val verses = readVerseLines("english.txt", surah).groupBy { (verse, _) -> verse }.values
+    private fun readTranslations(file: String, surah: Int): List<String> {
+        val basmala = readVerseLines(file, 1).filter { (verse, _) -> verse == 1 }
+        val verses = readVerseLines(file, surah).groupBy { (verse, _) -> verse }.values
         // The first line of a verse is its text, and the others are the footnotes
         return (listOf(basmala) + verses).map { (textLine) -> textLine.second.replace(FootnoteNumber, "") }
     }

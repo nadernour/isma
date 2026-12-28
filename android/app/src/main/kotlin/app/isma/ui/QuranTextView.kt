@@ -85,7 +85,7 @@ fun withStopMarksBesideTheirWords(text: String): AnnotatedString = buildAnnotate
     append(text, end, text.length)
 }
 
-/** In Arabic what the sheikh recites now, and in English the meaning of the whole verse. */
+/** In Arabic what the sheikh recites now, and in other languages the meaning of the whole verse. */
 @Composable
 fun QuranTextView(text: SurahText, player: PlayerState, modifier: Modifier = Modifier) {
     Box(modifier.testTag(QURAN_AREA_TAG), contentAlignment = Alignment.Center) {

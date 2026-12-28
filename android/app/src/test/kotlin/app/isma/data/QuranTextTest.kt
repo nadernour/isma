@@ -45,14 +45,30 @@ class QuranTextTest {
 
     @Test
     fun everyVerseHasItsTranslation() = runBlocking {
-        for (surah in 1..114) {
-            val text = testQuranText.surah(testReciter, surah)
+        for (language in listOf("en", "id")) for (surah in 1..114) {
+            val text = testQuranText.surah(testReciter, surah, language)
             for (verse in 1..text.verses.lastIndex) {
                 val translation = text.translation(phrase(surah, 0, verse..verse))
-                assertTrue("$surah:$verse", translation.isNotBlank())
-                assertFalse("$surah:$verse", translation.contains(Regex("""\[\d""")))
+                assertTrue("$language $surah:$verse", translation.isNotBlank())
+                assertFalse("$language $surah:$verse", translation.contains(Regex("""\[\d""")))
             }
         }
+    }
+
+    @Test
+    fun theTranslationIsInTheLanguageOfTheApp() = runBlocking {
+        val verse = phrase(1, 0, 2..2)
+        assertEquals("[All] praise is [due] to Allāh, Lord of the worlds -", testQuranText.surah(testReciter, 1, "en").translation(verse))
+        assertEquals("Segala puji bagi Allah, Tuhan semesta alam.", testQuranText.surah(testReciter, 1, "id").translation(verse))
+    }
+
+    @Test
+    fun footnoteNumbersLeaveNoTrace() = runBlocking {
+        suspend fun translation(surah: Int, verse: Int) =
+            testQuranText.surah(testReciter, surah, "id").translation(phrase(surah, 0, verse..verse))
+        assertTrue(translation(2, 180).contains("secara makruf, (ini adalah)"))
+        assertTrue(translation(2, 223).contains("kamu kehendaki. Dan"))
+        assertTrue(translation(7, 145).contains("alwāḥ (Taurat)"))
     }
 
     @Test

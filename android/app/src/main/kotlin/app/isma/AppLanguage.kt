@@ -12,6 +12,9 @@ import java.util.Locale
 private const val PREFERENCES = "app_language"
 private const val LANGUAGE_KEY = "language"
 
+/** The languages of the app. Each has its name in that language, so that everyone finds their own. */
+val appLanguages = listOf("ar" to "العربية", "en" to "English", "id" to "Bahasa Indonesia")
+
 /**
  * The language that the user chose in the app, or null while it follows the phone.
  *

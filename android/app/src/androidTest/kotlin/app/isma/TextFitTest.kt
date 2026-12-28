@@ -84,6 +84,12 @@ class TextFitTest {
     @Test
     fun translationOnPhoneHeldSideways() = check(DpSize(800.dp, 360.dp), fontScale = 1f, "en")
 
+    @Test
+    fun indonesianOnSmallPhoneWithLargeLetters() = check(DpSize(360.dp, 640.dp), fontScale = 1.3f, "id")
+
+    @Test
+    fun indonesianOnPhoneHeldSideways() = check(DpSize(800.dp, 360.dp), fontScale = 1f, "id")
+
     private fun check(size: DpSize, fontScale: Float, language: String) {
         compose.setContent {
             DeviceConfigurationOverride(
@@ -99,7 +105,7 @@ class TextFitTest {
                 }
             }
         }
-        val phrases = longestFirst(allPhrases())
+        val phrases = longestFirst(allPhrases(language))
         val buttons = phrases.take(SHOWN_PHRASES).map { phrase ->
             shown = phrase
             compose.waitForIdle()
@@ -177,11 +183,11 @@ class TextFitTest {
         phrases.distinctBy { it.arabic }.sortedByDescending { it.arabic.length }
 
     /** The words of every phrase come with the app, so this needs no downloads. */
-    private fun allPhrases(): List<Shown> = runBlocking {
+    private fun allPhrases(language: String): List<Shown> = runBlocking {
         reciters.flatMap { reciter ->
             val lines = testApp.assets.open("words/${reciter.id}.txt").bufferedReader().readLines()
             lines.groupBy({ it.substringBefore("|").toInt() }, { it.substringAfter("|") }).flatMap { (number, phrases) ->
-                val surah = testApp.container.quranText.surah(reciter.id, number)
+                val surah = testApp.container.quranText.surah(reciter.id, number, language)
                 phrases.mapIndexed { index, line ->
                     val verses = line.split(" ").map(String::toInt).let { it[0]..it[2] }
                     val phrase = Phrase(reciter.id, number, index, verses, 1, 2, 0, 10_000, 11_000, File(""))

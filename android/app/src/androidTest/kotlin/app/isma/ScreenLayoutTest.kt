@@ -156,7 +156,7 @@ class ScreenLayoutTest {
         isShowingList = true
         show()
         val sizes = listOf(Triple(320, 693, 2f), Triple(320, 640, 1.3f), Triple(360, 740, 1.5f), Triple(360, 740, 2f), Triple(412, 915, 2f))
-        for ((width, height, scale) in sizes) for (language in listOf("en", "ar")) {
+        for ((width, height, scale) in sizes) for (language in listOf("en", "ar", "id")) {
             look = Look(width, height, scale, language)
             compose.waitForIdle()
             checkNoWordIsBroken()
@@ -169,7 +169,7 @@ class ScreenLayoutTest {
 
     private fun checkLargeLetters(width: Int, height: Int, fontScale: Float, minRoom: Int = 130) {
         show()
-        for (language in listOf("en", "ar")) for (isListening in listOf(false, true)) {
+        for (language in listOf("en", "ar", "id")) for (isListening in listOf(false, true)) {
             look = Look(width, height, fontScale, language, isListening)
             compose.waitForIdle()
             checkVerseHasRoom(minRoom)
@@ -283,7 +283,7 @@ class ScreenLayoutTest {
             ),
             openSurah = null,
             onReciterChange = {},
-            onLanguageSwitch = {},
+            onLanguageChange = {},
             onPlay = {},
             onPause = {},
             onDownload = {},

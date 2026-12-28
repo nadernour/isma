@@ -97,7 +97,6 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
         awaitedSurah = null
     }
     val activity = LocalActivity.current
-    val otherLanguage = stringResource(R.string.other_language)
     // Kept here, so the list is where the user left it after a practice
     val listState = rememberLazyListState()
 
@@ -115,8 +114,8 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
                 uiState = if (openSurah == null) uiState else uiState.copy(playingSurah = null),
                 openSurah = openSurah.takeIf { hasTwoPanes },
                 onReciterChange = viewModel::setReciter,
-                onLanguageSwitch = {
-                    activity?.switchLanguage(otherLanguage)
+                onLanguageChange = {
+                    activity?.switchLanguage(it)
                     viewModel.languageChanged()
                 },
                 onPlay = {

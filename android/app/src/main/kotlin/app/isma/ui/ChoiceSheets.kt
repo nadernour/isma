@@ -21,6 +21,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import app.isma.AppTheme
 import app.isma.R
+import app.isma.appLanguages
 import app.isma.appTheme
 import app.isma.data.Reciter
 import app.isma.switchTheme
@@ -37,6 +38,18 @@ fun RecitersSheet(
     ChoiceSheet(
         choices = reciters.map { it to stringResource(it.name) },
         selected = selected,
+        onSelect = onSelect,
+        onDismiss = onDismiss,
+        modifier = modifier,
+    )
+}
+
+/** Lets the user choose the language of the app and of the translation. */
+@Composable
+fun LanguageSheet(onSelect: (String) -> Unit, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
+    ChoiceSheet(
+        choices = appLanguages,
+        selected = stringResource(R.string.language_code),
         onSelect = onSelect,
         onDismiss = onDismiss,
         modifier = modifier,
