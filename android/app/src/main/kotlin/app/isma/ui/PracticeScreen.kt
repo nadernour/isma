@@ -34,6 +34,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.keepScreenOn
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -121,7 +122,9 @@ internal fun PracticeScreen(
     onGoToVerse: (Int) -> Unit,
     onRepeatsSurahChange: (Boolean) -> Unit,
 ) {
-    BoxWithConstraints {
+    // Whoever reads along doesn't touch the phone, which would turn its screen off
+    val screen = if (uiState?.player?.isPlaying == true) Modifier.keepScreenOn() else Modifier
+    BoxWithConstraints(screen) {
         val fontScale = LocalDensity.current.fontScale
         val isWide = maxWidth > maxHeight
         // Letters that are very large for this screen need another layout
