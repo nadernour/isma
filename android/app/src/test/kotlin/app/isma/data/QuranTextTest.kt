@@ -10,7 +10,7 @@ import org.junit.Test
 private val assets = File("src/main/assets")
 private val recitations = File("../../recitation")
 
-val testQuranText = QuranText { path -> assets.resolve(path).inputStream() }
+val testQuranText = QuranText({ "S$it" }) { path -> assets.resolve(path).inputStream() }
 
 class QuranTextTest {
     private fun phrase(surah: Int, index: Int, verses: IntRange) =
@@ -111,25 +111,70 @@ class QuranTextTest {
         assertEquals(listOf(true, true, true), lines.zip(listOf("Yang", "1.", "2.")) { line, start -> line.startsWith(start) })
     }
 
+    private suspend fun footnotes(language: String, surah: Int, verse: Int) =
+        testQuranText.surah(testReciter, surah, language).translation(verse..verse).footnotes
+
+    private suspend fun allFootnotes(language: String) = (1..114).flatMap { surah ->
+        val text = testQuranText.surah(testReciter, surah, language)
+        (1..text.verses.lastIndex).flatMap { text.translation(it..it).footnotes }
+    }
+
+    /** The places and the numbers of the footnotes that this one quotes, like "2:19 [1]". */
+    private fun Footnote.quoted() =
+        quotes.map { (place, translation) -> "${place.surah}:${place.verse} ${translation.footnotes.map { it.number }}" }
+
     @Test
-    fun footnotesNameOthersByTheirVerse() = runBlocking {
-        suspend fun footnotes(surah: Int, verse: Int) =
-            testQuranText.surah(testReciter, surah, "id").translation(verse..verse).footnotes.map { it.text { "S$it" } }
+    fun indonesianFootnotesNameOthersByTheirVerse() = runBlocking {
+        suspend fun texts(surah: Int, verse: Int) = footnotes("id", surah, verse).map { it.text }
 
-        assertEquals("Lihat catatan kaki nomor 2 (S2 ayat 26).", footnotes(4, 143).last())
-        assertEquals("Lihat catatan kaki nomor 1 (S2 ayat 48), 1 (S4 ayat 85), dan 2 (S4 ayat 85)", footnotes(21, 28).single())
+        assertEquals("Lihat catatan kaki nomor 2 (S2 ayat 26).", texts(4, 143).last())
+        assertEquals("Lihat catatan kaki nomor 1 (S2 ayat 48), 1 (S4 ayat 85), dan 2 (S4 ayat 85)", texts(21, 28).single())
         // This one already names the verses, and only the numbers change
-        assertTrue(footnotes(17, 33).any { it.contains("ayat 178 catatan kaki nomor 1, Surah An-Nis\u0101` (4) ayat 92 catatan kaki nomor 2.") })
+        assertTrue(texts(17, 33).any { it.contains("ayat 178 catatan kaki nomor 1, Surah An-Nis\u0101` (4) ayat 92 catatan kaki nomor 2.") })
+    }
 
-        val all = (1..114).flatMap { surah ->
-            val text = testQuranText.surah(testReciter, surah, "id")
-            text.translation(1..text.verses.lastIndex).footnotes
+    @Test
+    fun footnotesQuoteTheVersesThatTheyReferTo() = runBlocking {
+        suspend fun quoted(language: String, surah: Int, verse: Int) = footnotes(language, surah, verse).map { it.quoted() }
+
+        // "See footnote to 2:19."
+        assertEquals(listOf("2:19 [1]"), quoted("en", 2, 29).first())
+        // "See footnotes to 2:19 and 7:54."
+        assertEquals(listOf("2:19 [1]", "7:54 [1]"), quoted("en", 10, 3).first())
+        // It doesn't say which of the two it means
+        assertEquals(listOf("2:37 [1, 2]"), quoted("en", 110, 3).single())
+        // "See footnote to verse 40." and "See previous footnote."
+        assertEquals(listOf("6:40 [1]"), quoted("en", 6, 46).first())
+        assertEquals(listOf("2:196 [4]"), quoted("en", 2, 197).first())
+        // The translators refer to 3:5, which has no footnote
+        assertEquals(emptyList<String>(), quoted("en", 14, 47).last())
+
+        assertEquals(listOf("2:26 [2]"), quoted("id", 4, 143).last())
+        assertEquals(listOf("2:48 [1]", "4:85 [1, 2]"), quoted("id", 21, 28).single())
+        // "Surah Al-Anbiy\u0101` (21) ayat 92" and "ayat 75 surah ini"
+        assertEquals(listOf("21:92 [1]"), quoted("id", 23, 52).last())
+        assertEquals(listOf("23:75 [1, 2]"), quoted("id", 23, 76).single())
+
+        val quote = footnotes("en", 110, 3).single().quotes.single()
+        assertTrue(quote.translation.text.startsWith("Then Adam received from his Lord [some] words, and"))
+        assertTrue(quote.translation.footnotes.first().text.startsWith("All\u0101h taught Adam words of repentance"))
+    }
+
+    @Test
+    fun quotedFootnotesQuoteOthersToo() = runBlocking {
+        val quote = footnotes("en", 31, 2).first().quotes.single()
+        assertEquals(VersePlace(10, 1), quote.verse)
+        assertEquals(listOf("2:1 [1]"), quote.translation.footnotes.first().quoted())
+    }
+
+    @Test
+    fun everyFootnoteThatRefersToOthersQuotesThem() = runBlocking {
+        val withoutQuotes = mapOf("en" to "footnote", "id" to "(catatan kaki|nomor|no\\.) (surah|ayat|\\d)").mapValues { (language, reference) ->
+            val refersToOthers = Regex(reference, RegexOption.IGNORE_CASE)
+            allFootnotes(language).filter { refersToOthers.containsMatchIn(it.text) != it.quotes.isNotEmpty() }.map { it.text }
         }
-        // None of them still has a number from the whole Quran
-        for (footnote in all) {
-            val namesOthers = footnote.text.contains(Regex("""nomor \d|no\. \d"""))
-            assertEquals(footnote.text, namesOthers, footnote.text { "S$it" } != footnote.text)
-        }
+        val missing = "Refer to footnote for 3:5."
+        assertEquals(mapOf("en" to listOf(missing, missing), "id" to emptyList()), withoutQuotes)
     }
 
     @Test

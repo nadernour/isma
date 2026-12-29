@@ -9,8 +9,10 @@ import app.isma.data.PracticeRepository
 import app.isma.data.QuranText
 import app.isma.data.RecitationFiles
 import app.isma.data.RecitationRepository
+import app.isma.data.surahName
 import app.isma.playback.MediaControllerPracticePlayer
 import app.isma.playback.PracticePlayer
+import java.util.Locale
 
 private val Context.practiceStore by preferencesDataStore(
     name = "practice",
@@ -30,7 +32,10 @@ class AppContainer(context: Context, val soundUrl: String = BuildConfig.SOUND_UR
         RecitationRepository(WorkManager.getInstance(context), recitationFiles)
     }
 
-    val quranText = QuranText(context.assets::open)
+    val quranText = QuranText(
+        indonesianSurahName = context.withLanguage(Locale.forLanguageTag("id")).resources::surahName,
+        openAsset = context.assets::open,
+    )
 
     val practiceRepository = PracticeRepository(context.practiceStore)
 

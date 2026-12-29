@@ -90,6 +90,18 @@ class FootnotesTest {
     }
 
     @Test
+    fun footnoteQuotesTheVerseThatItRefersTo() {
+        player = at(verse = 29)
+        showVerse()
+        numbers[0].performClick()
+
+        compose.onNodeWithText("See footnote to 2:19.").assertIsDisplayed()
+        compose.onNodeWithText("Al-Baqarah · Verse 19").assertIsDisplayed()
+        compose.onNodeWithText("Or [it is] like a rainstorm", substring = true).assertIsDisplayed()
+        compose.onNodeWithText("He has certain attributes", substring = true).assertExists()
+    }
+
+    @Test
     fun footnoteStaysOpenWhileTheRecitationGoesOn() {
         showVerse()
         numbers[0].performClick()
