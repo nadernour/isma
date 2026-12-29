@@ -33,7 +33,7 @@ class AppContainer(context: Context, val soundUrl: String = BuildConfig.SOUND_UR
     }
 
     val quranText = QuranText(
-        indonesianSurahName = context.withLanguage(Locale.forLanguageTag("id")).resources::surahName,
+        surahNames = { language -> context.withLanguage(Locale.forLanguageTag(language)).resources::surahName },
         openAsset = context.assets::open,
     )
 

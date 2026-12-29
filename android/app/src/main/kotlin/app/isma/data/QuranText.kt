@@ -72,11 +72,11 @@ private fun endOfVerse(verse: Int): String =
 /**
  * Reads the texts that come with the app.
  *
- * @param indonesianSurahName is for the Indonesian footnotes that refer to another surah.
+ * @param surahNames gets a language, for the footnotes that refer to another surah.
  * @param openAsset opens one of the files of the app.
  */
 class QuranText(
-    private val indonesianSurahName: (Int) -> String,
+    private val surahNames: (language: String) -> (Int) -> String,
     private val openAsset: (path: String) -> InputStream,
 ) {
     /** @param language of the translation. Arabic needs none, and gets the English one. */
@@ -85,10 +85,12 @@ class QuranText(
             SurahText(readVerses(surah), readTranslation(language).surah(surah), readPhrases(reciter, surah))
         }
 
-    private fun readTranslation(language: String): TranslationFile = when (language) {
-        "id" -> openAsset("quran/indonesian.txt").bufferedReader()
-            .useLines { IndonesianTranslation(it, indonesianSurahName) }
-        else -> openAsset("quran/english.txt").bufferedReader().useLines(::EnglishTranslation)
+    private fun readTranslation(language: String): TranslationFile {
+        val surahName = surahNames(language)
+        return when (language) {
+            "id" -> openAsset("quran/indonesian.txt").bufferedReader().useLines { IndonesianTranslation(it, surahName) }
+            else -> openAsset("quran/english.txt").bufferedReader().useLines { EnglishTranslation(it, surahName) }
+        }
     }
 
     private fun readVerses(surah: Int): List<List<String>> {

@@ -13,17 +13,14 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
@@ -43,10 +40,14 @@ private object ClosesAfterRest : NestedScrollConnection {
         if (available.y == 0f) Velocity(0f, -1f) else Velocity.Zero
 }
 
-/** What the translators explain at one place of the verse. */
+/**
+ * What the translators explain at one place of the verse, and under it the verses that they refer to.
+ *
+ * @param hasTitle shows the number of the footnote. It says nothing if the verse has only one.
+ */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun FootnoteSheet(footnote: Footnote, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
+fun FootnoteSheet(footnote: Footnote, hasTitle: Boolean, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
     ModalBottomSheet(onDismissRequest = onDismiss, modifier = modifier, sheetState = rememberFullSheetState()) {
         Column(
             modifier = Modifier
@@ -57,37 +58,38 @@ fun FootnoteSheet(footnote: Footnote, onDismiss: () -> Unit, modifier: Modifier 
                 .padding(start = 24.dp, end = 24.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            SheetTitle(stringResource(R.string.footnote, footnote.number))
-            FootnoteText(footnote)
+            if (hasTitle) SheetTitle(stringResource(R.string.footnote, footnote.number))
+            Text(footnote.text, style = MaterialTheme.typography.bodyLarge)
+            footnote.quotes.forEach { QuotedVerse(it, hasName = footnote.quotes.size > 1) }
         }
     }
 }
 
-/** The text of a footnote, and under it the verses that it refers to. */
+/**
+ * The verse, and under it its footnotes, beside a thin line. The numbers can't be pressed, so they have no background.
+ *
+ * @param hasName tells several verses apart. The footnote itself already names a single one.
+ */
 @Composable
-private fun FootnoteText(footnote: Footnote, modifier: Modifier = Modifier) {
-    Column(modifier, verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        Text(footnote.text, style = MaterialTheme.typography.bodyLarge)
-        footnote.quotes.forEach { QuotedVerse(it) }
-    }
-}
-
-/** The verse, and under it its footnotes. One of them can refer to yet another verse. */
-@Composable
-private fun QuotedVerse(quote: Quote) {
+private fun QuotedVerse(quote: Quote, hasName: Boolean) {
     val colors = MaterialTheme.colorScheme
     val (surah, verse) = quote.verse
-    var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text(
-            text = "${surahName(surah)} · ${stringResource(R.string.verse, verse)}",
-            style = MaterialTheme.typography.titleMedium,
-        )
+    Column(
+        modifier = Modifier
+            .drawBehind { drawRect(colors.outlineVariant, size = Size(3.dp.toPx(), size.height)) }
+            .padding(start = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        if (hasName) {
+            Text(
+                text = "${surahName(surah)} $surah:$verse",
+                fontWeight = FontWeight.Medium,
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        }
         Text(
             text = remember(quote, colors) { withFootnoteNumbers(quote.translation, colors.primary) },
-            modifier = Modifier.drawBehind { layout?.let { drawFootnoteBackgrounds(it, colors.primaryContainer) } },
             color = colors.onSurfaceVariant,
-            onTextLayout = { layout = it },
             style = MaterialTheme.typography.bodyMedium,
         )
         for (footnote in quote.translation.footnotes) {
@@ -98,7 +100,7 @@ private fun QuotedVerse(quote: Quote) {
                     fontWeight = FontWeight.Medium,
                     style = MaterialTheme.typography.bodyLarge,
                 )
-                FootnoteText(footnote)
+                Text(footnote.text, style = MaterialTheme.typography.bodyLarge)
             }
         }
     }

@@ -114,8 +114,8 @@ fun QuranTextView(text: SurahText, player: PlayerState, modifier: Modifier = Mod
                 onFootnoteClick = { openFootnote = listOf(verses.first, verses.last, it) },
             )
             openFootnote?.let { (first, last, index) ->
-                val footnote = text.translation(first..last).footnotes[index]
-                FootnoteSheet(footnote, onDismiss = { openFootnote = null })
+                val footnotes = text.translation(first..last).footnotes
+                FootnoteSheet(footnotes[index], hasTitle = footnotes.size > 1, onDismiss = { openFootnote = null })
             }
         }
     }

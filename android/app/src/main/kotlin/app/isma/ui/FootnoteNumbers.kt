@@ -14,13 +14,13 @@ import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.BaselineShift
-import androidx.compose.ui.text.withAnnotation
 import androidx.compose.ui.text.withLink
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.em
 import app.isma.data.Translation
 
-private const val FOOTNOTE = "footnote"
+/** Invisible, and keeps a number on the line of the word before it. */
+private const val WORD_JOINER = '\u2060'
 
 /** Compared with the letters of the translation. */
 private val NumberSize = 0.6.em
@@ -48,12 +48,11 @@ fun withFootnoteNumbers(
     var end = 0
     translation.footnotes.forEachIndexed { index, footnote ->
         append(translation.text, end, footnote.place)
-        val number = "\u00A0${footnote.number}\u00A0"
-        withAnnotation(FOOTNOTE, number) {
-            if (onClick == null) {
-                withStyle(style) { append(number) }
-            } else {
-                withLink(LinkAnnotation.Clickable(FOOTNOTE, TextLinkStyles(style)) { onClick(index) }) { append(number) }
+        if (onClick == null) {
+            withStyle(style) { append("$WORD_JOINER${footnote.number}") }
+        } else {
+            withLink(LinkAnnotation.Clickable("footnote", TextLinkStyles(style)) { onClick(index) }) {
+                append("\u00A0${footnote.number}\u00A0") // Room for its round background
             }
         }
         end = footnote.place
@@ -76,12 +75,12 @@ fun footnoteNear(tap: Offset, layout: TextLayoutResult, reach: Float): Int? =
         ?.takeIf { it.value <= reach }
         ?.index
 
-/** The round backgrounds of the numbers. */
+/** The round backgrounds of the numbers that can be pressed. */
 private fun footnoteBackgrounds(layout: TextLayoutResult): List<Rect> {
     val text = layout.layoutInput.text
     val letters = with(layout.layoutInput.density) { layout.layoutInput.style.fontSize.toPx() }
     val height = letters * NumberSize.value * 1.35f
-    return text.getStringAnnotations(FOOTNOTE, 0, text.length).map { number ->
+    return text.getLinkAnnotations(0, text.length).map { number ->
         val left = layout.getBoundingBox(number.start).left
         val right = layout.getBoundingBox(number.end - 1).right
         val middle = layout.getLineBaseline(layout.getLineForOffset(number.start)) - letters * NUMBER_MIDDLE

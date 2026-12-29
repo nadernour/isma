@@ -16,8 +16,13 @@ data class Footnote(val number: Int, val text: String, val place: Int, val quote
 /** A verse that a footnote refers to, with only those of its footnotes that are meant. */
 data class Quote(val verse: VersePlace, val translation: Translation)
 
-/** A footnote in the file. The translators call it by its [id], like "138" or "138 b". */
-data class Note(val verse: VersePlace, val number: Int, val id: String, val text: String)
+/**
+ * A footnote in the file.
+ *
+ * @property id is what the translators call it, like "138" or "138 b".
+ * @property word that it explains.
+ */
+data class Note(val verse: VersePlace, val number: Int, val id: String, val word: String, val text: String)
 
 /** Where a verse has a footnote, like [138] or [138 b], and a space before it that isn't needed. */
 private val NoteMark = Regex(""" \[\d+( b)?](?![\p{L}(])|\[\d+( b)?]""")
@@ -29,7 +34,7 @@ private val NoteStart = Regex("""\[(\d+(?: b)?)]\.? """)
  * The translation of the whole Quran, because a footnote can refer to any verse. The files of all languages
  * are alike, but each has its own words to refer to other footnotes.
  */
-abstract class TranslationFile(lines: Sequence<String>) {
+abstract class TranslationFile(lines: Sequence<String>, protected val surahName: (Int) -> String) {
     /** The lines of every verse. The first is its text, and the others are its footnotes. Some have several lines. */
     protected val verses: Map<VersePlace, List<String>> = lines
         .filter { it.first().isDigit() }
@@ -39,8 +44,8 @@ abstract class TranslationFile(lines: Sequence<String>) {
     /** The other footnotes that this one refers to. */
     protected abstract fun referredNotes(note: Note): List<Note>
 
-    /** What the app shows of the footnote. */
-    protected open fun text(note: Note): String = note.text
+    /** The text with the names of the surahs that it refers to. */
+    protected abstract fun text(note: Note): String
 
     /** Every verse of a surah. The first one is the basmala before it, as verse 0. */
     fun surah(number: Int): List<Translation> {
@@ -50,11 +55,16 @@ abstract class TranslationFile(lines: Sequence<String>) {
     }
 
     protected fun notes(verse: VersePlace): List<Note> {
+        val text = verses.getValue(verse).first()
+        val words = NoteMark.findAll(text).map { mark ->
+            text.take(mark.range.first).trimEnd { !it.isLetter() }.takeLastWhile { it.isLetter() }.lowercase()
+        }.toList()
         val lines = verses.getValue(verse).drop(1).joinToString("\n")
         val starts = NoteStart.findAll(lines).toList()
         val ends = starts.drop(1).map { it.range.first } + lines.length
         return starts.zip(ends).mapIndexed { index, (start, end) ->
-            Note(verse, index + 1, id = start.groupValues[1], text = lines.substring(start.range.last + 1, end).trim())
+            val note = lines.substring(start.range.last + 1, end).trim()
+            Note(verse, index + 1, id = start.groupValues[1], word = words[index], text = note)
         }
     }
 
@@ -64,7 +74,15 @@ abstract class TranslationFile(lines: Sequence<String>) {
         return notes(VersePlace(surah.toIntOrNull() ?: note.verse.surah, verse.toInt()))
     }
 
-    private fun translation(verse: VersePlace, shownNotes: List<Note> = notes(verse)): Translation {
+    /**
+     * @param isQuoted a quoted footnote doesn't quote another verse again. Where one refers to yet another verse,
+     * it is about a different word than the footnote that the user opened.
+     */
+    private fun translation(
+        verse: VersePlace,
+        shownNotes: List<Note> = notes(verse),
+        isQuoted: Boolean = false,
+    ): Translation {
         val line = verses.getValue(verse).first()
         val text = StringBuilder()
         var end = 0
@@ -77,25 +95,40 @@ abstract class TranslationFile(lines: Sequence<String>) {
         text.append(line, end, line.length)
         return Translation(
             text = text.toString(),
-            footnotes = shownNotes.map { Footnote(it.number, text(it), places[it.number - 1], quotes(it)) },
+            footnotes = shownNotes.map {
+                Footnote(it.number, text(it), places[it.number - 1], if (isQuoted) emptyList() else quotes(it))
+            },
         )
     }
 
     private fun quotes(note: Note): List<Quote> =
-        referredNotes(note).groupBy { it.verse }.map { (verse, notes) -> Quote(verse, translation(verse, notes)) }
+        referredNotes(note).groupBy { it.verse }
+            .map { (verse, notes) -> Quote(verse, translation(verse, notes, isQuoted = true)) }
 }
 
 /** Refers to verses: "See footnotes to 2:19 and 7:54", "See footnote to verse 40" or "See previous footnote". */
-class EnglishTranslation(lines: Sequence<String>) : TranslationFile(lines) {
-    private val reference = Regex("""(previous )?footnotes?([^.]*)""")
+class EnglishTranslation(lines: Sequence<String>, surahName: (Int) -> String) : TranslationFile(lines, surahName) {
+    private val reference = Regex("""(previous )?(footnotes?)([^.]*)""")
     private val versePlace = Regex("""(?:(\d+): ?)?(\d+)""")
 
     override fun referredNotes(note: Note): List<Note> = reference.findAll(note.text).toList().flatMap { match ->
-        val (previous, places) = match.destructured
+        val (previous, footnote, places) = match.destructured
         if (previous.isNotEmpty()) {
             listOf(noteBefore(note))
         } else {
-            versePlace.findAll(places).toList().flatMap { notes(it, note) }
+            versePlace.findAll(places).toList().flatMap { place ->
+                val notes = notes(place, note)
+                // One "footnote" is about the same word, like "wise" in 31:2 and 10:1. Three times the words differ
+                if (footnote == "footnote") notes.filter { it.word == note.word }.ifEmpty { notes } else notes
+            }
+        }
+    }
+
+    /** "See footnote to 2:19." becomes "See footnote to Al-Baqarah 2:19." */
+    override fun text(note: Note): String = reference.replace(note.text) { match ->
+        versePlace.replace(match.value) { place ->
+            val surah = place.groupValues[1]
+            if (surah.isEmpty()) place.value else "${surahName(surah.toInt())}\u00A0${place.value}"
         }
     }
 
@@ -106,7 +139,7 @@ class EnglishTranslation(lines: Sequence<String>) : TranslationFile(lines) {
 }
 
 /** Refers to footnotes: "catatan kaki nomor 46, 325, dan 326", and only twice to a verse: "catatan kaki ayat 75". */
-class IndonesianTranslation(lines: Sequence<String>, private val surahName: (Int) -> String) : TranslationFile(lines) {
+class IndonesianTranslation(lines: Sequence<String>, surahName: (Int) -> String) : TranslationFile(lines, surahName) {
     private val idList = Regex("""(?:nomor|no\.) \d+(?:(?:,? dan |, )\d+)*""")
     private val digits = Regex("""\d+""")
     private val versePlace = Regex("""[Cc]atatan [Kk]aki (?:Surah \S+ \((\d+)\) )?ayat (\d+)""")

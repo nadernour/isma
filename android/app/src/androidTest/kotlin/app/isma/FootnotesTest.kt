@@ -62,6 +62,7 @@ class FootnotesTest {
         numbers.assertCountEquals(2)
 
         numbers[1].performClick()
+        compose.onNodeWithText("Footnote 2").assertIsDisplayed()
         secondNote.assertIsDisplayed()
         firstNote.assertDoesNotExist()
         Espresso.pressBack()
@@ -90,13 +91,22 @@ class FootnotesTest {
     }
 
     @Test
+    fun theOnlyFootnoteOfAVerseHasNoTitle() {
+        player = at(verse = 1)
+        showVerse()
+        numbers[0].performClick()
+
+        compose.onNodeWithText("These are among the fourteen opening letters", substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Footnote 1").assertDoesNotExist()
+    }
+
+    @Test
     fun footnoteQuotesTheVerseThatItRefersTo() {
         player = at(verse = 29)
         showVerse()
         numbers[0].performClick()
 
-        compose.onNodeWithText("See footnote to 2:19.").assertIsDisplayed()
-        compose.onNodeWithText("Al-Baqarah · Verse 19").assertIsDisplayed()
+        compose.onNodeWithText("See footnote to Al-Baqarah\u00A02:19.").assertIsDisplayed()
         compose.onNodeWithText("Or [it is] like a rainstorm", substring = true).assertIsDisplayed()
         compose.onNodeWithText("He has certain attributes", substring = true).assertExists()
     }

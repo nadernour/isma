@@ -10,7 +10,7 @@ import org.junit.Test
 private val assets = File("src/main/assets")
 private val recitations = File("../../recitation")
 
-val testQuranText = QuranText({ "S$it" }) { path -> assets.resolve(path).inputStream() }
+val testQuranText = QuranText({ { surah -> "S$surah" } }) { path -> assets.resolve(path).inputStream() }
 
 class QuranTextTest {
     private fun phrase(surah: Int, index: Int, verses: IntRange) =
@@ -141,8 +141,10 @@ class QuranTextTest {
         assertEquals(listOf("2:19 [1]"), quoted("en", 2, 29).first())
         // "See footnotes to 2:19 and 7:54."
         assertEquals(listOf("2:19 [1]", "7:54 [1]"), quoted("en", 10, 3).first())
-        // It doesn't say which of the two it means
-        assertEquals(listOf("2:37 [1, 2]"), quoted("en", 110, 3).single())
+        // "Refer to footnote of 2:37." Both are about the word "Repentance"
+        assertEquals(listOf("2:37 [2]"), quoted("en", 110, 3).single())
+        // "Refer to footnotes of 6:18."
+        assertEquals(listOf("6:18 [1, 2]"), quoted("en", 11, 1).last())
         // "See footnote to verse 40." and "See previous footnote."
         assertEquals(listOf("6:40 [1]"), quoted("en", 6, 46).first())
         assertEquals(listOf("2:196 [4]"), quoted("en", 2, 197).first())
@@ -157,14 +159,50 @@ class QuranTextTest {
 
         val quote = footnotes("en", 110, 3).single().quotes.single()
         assertTrue(quote.translation.text.startsWith("Then Adam received from his Lord [some] words, and"))
-        assertTrue(quote.translation.footnotes.first().text.startsWith("All\u0101h taught Adam words of repentance"))
+        assertTrue(quote.translation.footnotes.first().text.startsWith("Literally, He who perpetually returns"))
     }
 
     @Test
-    fun quotedFootnotesQuoteOthersToo() = runBlocking {
-        val quote = footnotes("en", 31, 2).first().quotes.single()
-        assertEquals(VersePlace(10, 1), quote.verse)
-        assertEquals(listOf("2:1 [1]"), quote.translation.footnotes.first().quoted())
+    fun englishFootnotesNameTheSurahsThatTheyReferTo() = runBlocking {
+        suspend fun texts(surah: Int, verse: Int) = footnotes("en", surah, verse).map { it.text }
+
+        assertEquals("See footnotes to S2\u00A02:19 and S7\u00A07:54.", texts(10, 3).first())
+        assertEquals("See footnote to verse 40.", texts(6, 46).first())
+        // Only where it refers to a footnote
+        assertTrue(texts(6, 103).first().endsWith("See 75:22-23."))
+    }
+
+    @Test
+    fun oneEnglishFootnoteIsMeantExceptWhereTheWordsDiffer() = runBlocking {
+        val unclear = allFootnotes("en").filter { footnote ->
+            Regex("footnote\\b").containsMatchIn(footnote.text) && footnote.quotes.any { it.translation.footnotes.size > 1 }
+        }
+        assertEquals(
+            listOf(
+                "See footnote to S14\u00A014:16.",
+                "See footnote to S38\u00A038:1.",
+                "i.e., the eastern horizon, where the sun rises. See footnote to S53\u00A053:6.",
+            ),
+            unclear.map { it.text },
+        )
+    }
+
+    /** The first footnote of 38:1 refers to 2:1, which isn't what 50:1 is about. */
+    @Test
+    fun quotedFootnotesQuoteNoOthers() = runBlocking {
+        val quote = footnotes("en", 50, 1).last().quotes.single()
+        assertEquals("See footnote to S2\u00A02:1.", quote.translation.footnotes.first().text)
+        assertTrue(quote.translation.footnotes.all { it.quotes.isEmpty() })
+    }
+
+    @Test
+    fun everyQuoteExplainsSomething() = runBlocking {
+        val onlyRefers = Regex("(See|Refer to|Lihat)[^.]*(footnote|catatan kaki)[^.]*\\.?")
+        for (language in listOf("en", "id")) {
+            val quotes = allFootnotes(language).flatMap { it.quotes }
+            assertTrue(quotes.size > 100)
+            assertEquals(emptyList<Quote>(), quotes.filter { quote -> quote.translation.footnotes.all { onlyRefers.matches(it.text) } })
+        }
     }
 
     @Test
@@ -173,7 +211,7 @@ class QuranTextTest {
             val refersToOthers = Regex(reference, RegexOption.IGNORE_CASE)
             allFootnotes(language).filter { refersToOthers.containsMatchIn(it.text) != it.quotes.isNotEmpty() }.map { it.text }
         }
-        val missing = "Refer to footnote for 3:5."
+        val missing = "Refer to footnote for S3\u00A03:5."
         assertEquals(mapOf("en" to listOf(missing, missing), "id" to emptyList()), withoutQuotes)
     }
 
