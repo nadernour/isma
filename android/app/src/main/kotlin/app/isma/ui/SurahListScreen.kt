@@ -238,7 +238,7 @@ private fun MainMenu(onLanguageChange: (String) -> Unit, onManageDownloads: () -
             expanded = isOpen,
             onDismissRequest = { isOpen = false },
             shape = SingleShape,
-            containerColor = MaterialTheme.colorScheme.surfaceBright, // The list has this color too
+            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
         ) {
             val item = @Composable { icon: Int, text: Int, onClick: () -> Unit ->
                 DropdownMenuItem(
