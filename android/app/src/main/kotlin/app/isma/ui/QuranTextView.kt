@@ -103,7 +103,7 @@ fun QuranTextView(text: SurahText, player: PlayerState, modifier: Modifier = Mod
     Box(modifier.testTag(QURAN_AREA_TAG), contentAlignment = Alignment.Center) {
         if (booleanResource(R.bool.shows_arabic)) {
             ArabicText(remember(text, player.phrase) { text.arabic(player.phrase) })
-        } else {
+        } else if (text.hasTranslation) { // After a switch from Arabic, it is still being read
             val verses = player.phrase.verses
             val progress = if (player.isUsersTurn) 1f else player.turnProgress
             // The verses and the index of a footnote. It stays open while the recitation goes on to other verses

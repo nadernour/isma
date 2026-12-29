@@ -35,7 +35,7 @@ class TranslationScrollTest {
     @get:Rule
     val compose = createComposeRule()
 
-    private lateinit var text: SurahText
+    private var text by mutableStateOf<SurahText?>(null)
     private lateinit var parts: List<Phrase>
     private var player by mutableStateOf<PlayerState?>(null)
 
@@ -49,9 +49,21 @@ class TranslationScrollTest {
         player = PlayerState(parts.first())
         compose.setContent {
             DeviceConfigurationOverride(DeviceConfigurationOverride.Locales(LocaleList("en"))) {
-                IsmaTheme { player?.let { QuranTextView(text, it, Modifier.size(360.dp, 250.dp)) } }
+                IsmaTheme {
+                    text?.let { text -> player?.let { QuranTextView(text, it, Modifier.size(360.dp, 250.dp)) } }
+                }
             }
         }
+    }
+
+    /** Right after a switch from Arabic, the screen still has the text without a translation. */
+    @Test
+    fun translationAppearsAfterItWasRead() {
+        val withTranslation = text
+        text = runBlocking { testApp.container.quranText.surah(testReciter.id, 2, "ar") }
+        compose.onNode(hasTestTag(QURAN_TEXT_TAG)).assertDoesNotExist()
+        text = withTranslation
+        compose.onNode(hasTestTag(QURAN_TEXT_TAG)).assertExists()
     }
 
     @Test

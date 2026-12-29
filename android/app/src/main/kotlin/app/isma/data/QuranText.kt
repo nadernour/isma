@@ -18,9 +18,12 @@ data class WordSpan(val first: WordPlace, val last: WordPlace)
 class SurahText(
     /** The words of every verse. The first one is the basmala before the surah, as verse 0. */
     val verses: List<List<String>>,
-    private val translations: List<Translation>,
+    /** Is null in Arabic, which shows none. */
+    private val translations: List<Translation>?,
     private val phrases: List<WordSpan>,
 ) {
+    val hasTranslation get() = translations != null
+
     /** What the sheikh recites in this phrase, exactly as it is written in the Mushaf. */
     fun arabic(phrase: Phrase): String {
         val span = span(phrase)
@@ -44,7 +47,7 @@ class SurahText(
 
     /** The translation of whole verses, because he can join two of them. */
     fun translation(verses: IntRange): Translation =
-        verses.map(translations::get).reduce { before, next ->
+        verses.map(checkNotNull(translations)::get).reduce { before, next ->
             val start = before.text.length + 1
             Translation(
                 text = "${before.text} ${next.text}",
@@ -79,10 +82,11 @@ class QuranText(
     private val surahNames: (language: String) -> (Int) -> String,
     private val openAsset: (path: String) -> InputStream,
 ) {
-    /** @param language of the translation. Arabic needs none, and gets the English one. */
+    /** @param language of the translation. Arabic needs none. */
     suspend fun surah(reciter: String, surah: Int, language: String = "en"): SurahText =
         withContext(Dispatchers.IO) {
-            SurahText(readVerses(surah), readTranslation(language).surah(surah), readPhrases(reciter, surah))
+            val translations = if (language == "ar") null else readTranslation(language).surah(surah)
+            SurahText(readVerses(surah), translations, readPhrases(reciter, surah))
         }
 
     private fun readTranslation(language: String): TranslationFile {

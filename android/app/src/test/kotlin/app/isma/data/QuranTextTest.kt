@@ -44,6 +44,17 @@ class QuranTextTest {
     }
 
     @Test
+    fun arabicReadsNoTranslation() = runBlocking {
+        val opened = mutableListOf<String>()
+        val quranText = QuranText({ { "" } }) { path ->
+            opened += path
+            assets.resolve(path).inputStream()
+        }
+        assertFalse(quranText.surah(testReciter, 1, "ar").hasTranslation)
+        assertEquals(listOf("quran/arabic.txt", "words/$testReciter.txt"), opened)
+    }
+
+    @Test
     fun everyVerseHasItsTranslation() = runBlocking {
         for (language in listOf("en", "id")) for (surah in 1..114) {
             val text = testQuranText.surah(testReciter, surah, language)
