@@ -1,8 +1,11 @@
 package app.isma
 
 import android.content.res.Configuration
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
-import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ActivityScenario
@@ -111,8 +114,8 @@ class ScreenshotsTest {
                     steps.press(R.string.next_phrase)
                     steps.waitForText(R.string.verse, verse)
                 }
-                compose.onNodeWithTag(QURAN_TEXT_TAG).performClick()
-                takePicture("$name-10-footnotes")
+                compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag(QURAN_TEXT_TAG))).onFirst().performClick()
+                takePicture("$name-10-footnote")
                 Espresso.pressBack()
                 compose.waitForIdle()
             }

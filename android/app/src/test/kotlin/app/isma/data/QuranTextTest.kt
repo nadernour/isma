@@ -77,8 +77,8 @@ class QuranTextTest {
                 val text = testQuranText.surah(testReciter, surah, language)
                 (1..text.verses.lastIndex).flatMap { verse ->
                     val translation = text.translation(verse..verse)
-                    translation.footnotes.onEach { footnote ->
-                        val name = "$language $surah:$verse, footnote ${footnote.number}"
+                    translation.footnotes.onEachIndexed { index, footnote ->
+                        val name = "$language $surah:$verse, footnote ${index + 1}"
                         assertTrue(name, footnote.text.isNotBlank())
                         assertFalse(name, footnote.text.contains(Regex("""\[\d""")))
                         assertFalse(name, translation.text[footnote.place - 1].isWhitespace())
@@ -90,25 +90,46 @@ class QuranTextTest {
     }
 
     @Test
-    fun footnotesAreReadWithTheirNumbers() = runBlocking {
+    fun footnotesAreReadWithTheirPlaces() = runBlocking {
         suspend fun translation(surah: Int, verses: IntRange, language: String) =
             testQuranText.surah(testReciter, surah, language).translation(verses)
-        fun Translation.wordsBeforeNumbers() = footnotes.map { text.take(it.place).substringAfterLast(" ") to it.number }
+        fun Translation.wordsBeforeNumbers() = footnotes.map { text.take(it.place).substringAfterLast(" ") }
 
-        assertEquals(listOf("prayer," to "9", "We" to "10"), translation(2, 3..3, "en").wordsBeforeNumbers())
+        assertEquals(listOf("prayer,", "We"), translation(2, 3..3, "en").wordsBeforeNumbers())
         assertEquals(
             "At its proper times and according to its specified conditions.",
             translation(2, 3..3, "en").footnotes.first().text,
         )
         // In joined verses, the numbers of the second one move with it
-        assertEquals(listOf("prayer," to "9", "We" to "10"), translation(2, 2..3, "en").wordsBeforeNumbers().takeLast(2))
+        assertEquals(listOf("prayer,", "We"), translation(2, 2..3, "en").wordsBeforeNumbers().takeLast(2))
         // Only al-Fatihah has those of the basmala
-        assertEquals(listOf("2", "3"), translation(1, 1..1, "en").footnotes.map { it.number })
+        assertEquals(2, translation(1, 1..1, "en").footnotes.size)
         assertEquals(emptyList<Footnote>(), translation(108, 0..0, "en").footnotes)
         // A space before the number, one that is needed, and a footnote of three lines
-        assertEquals("alwāḥ", translation(7, 145..145, "id").wordsBeforeNumbers().first().first)
+        assertEquals("alwāḥ", translation(7, 145..145, "id").wordsBeforeNumbers().first())
         val lines = translation(4, 60..60, "id").footnotes.single().text.lines()
         assertEquals(listOf(true, true, true), lines.zip(listOf("Yang", "1.", "2.")) { line, start -> line.startsWith(start) })
+    }
+
+    @Test
+    fun footnotesNameOthersByTheirVerse() = runBlocking {
+        suspend fun footnotes(surah: Int, verse: Int) =
+            testQuranText.surah(testReciter, surah, "id").translation(verse..verse).footnotes.map { it.text { "S$it" } }
+
+        assertEquals("Lihat catatan kaki nomor 2 (S2 ayat 26).", footnotes(4, 143).last())
+        assertEquals("Lihat catatan kaki nomor 1 (S2 ayat 48), 1 (S4 ayat 85), dan 2 (S4 ayat 85)", footnotes(21, 28).single())
+        // This one already names the verses, and only the numbers change
+        assertTrue(footnotes(17, 33).any { it.contains("ayat 178 catatan kaki nomor 1, Surah An-Nis\u0101` (4) ayat 92 catatan kaki nomor 2.") })
+
+        val all = (1..114).flatMap { surah ->
+            val text = testQuranText.surah(testReciter, surah, "id")
+            text.translation(1..text.verses.lastIndex).footnotes
+        }
+        // None of them still has a number from the whole Quran
+        for (footnote in all) {
+            val namesOthers = footnote.text.contains(Regex("""nomor \d|no\. \d"""))
+            assertEquals(footnote.text, namesOthers, footnote.text { "S$it" } != footnote.text)
+        }
     }
 
     @Test

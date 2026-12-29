@@ -5,6 +5,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 private const val WORDS_IN_BASMALA = 4
+private const val INDONESIAN = "indonesian.txt"
 
 /** Marks such as the one for a possible stop have a space before them, but belong to that word. */
 private val SpaceBeforeMark = Regex(" (?=[\u06D6-\u06ED])")
@@ -15,10 +16,34 @@ private val FootnoteNumber = Regex(""" \[\d+( b)?](?![\p{L}(])|\[\d+( b)?]""")
 /** How the text of a footnote starts, like "[138] " or "[138]. ". */
 private val FootnoteStart = Regex("""\[(\d+(?: b)?)]\.? """)
 
-/** @property place where its number belongs in the text of the translation. */
-data class Footnote(val number: String, val text: String, val place: Int)
+/** An Indonesian footnote names others by their number in the whole Quran, like "catatan kaki nomor 46, 325, dan 326". */
+private val References = Regex("""(?:nomor|no\.) (\d+(?:(?:,? dan |, )\d+)*)""")
+private val Digits = Regex("""\d+""")
 
-/** @property text without the numbers of the footnotes. */
+/** @property place where its number belongs in the text of the translation. */
+data class Footnote(val text: String, val place: Int, private val references: List<FootnoteReference> = emptyList()) {
+    /** The text, with the numbers of other footnotes as the app counts them: "nomor 2 (Al-Baqarah ayat 26)". */
+    fun text(surahName: (Int) -> String): String = buildString {
+        var end = 0
+        for (reference in references) {
+            append(this@Footnote.text, end, reference.digits.first)
+            append(reference.number)
+            // Some already say it in their own words
+            val namesVerse = this@Footnote.text.take(reference.digits.first).contains("ayat ${reference.verse} ")
+            if (!namesVerse) append(" (${surahName(reference.surah)} ayat ${reference.verse})")
+            end = reference.digits.last + 1
+        }
+        append(this@Footnote.text, end, this@Footnote.text.length)
+    }
+}
+
+/** @property digits where the text of a footnote names the other one, which is the [number]th of its verse. */
+data class FootnoteReference(val digits: IntRange, val surah: Int, val verse: Int, val number: Int)
+
+/**
+ * @property text without the numbers of the footnotes. The translators count them through the whole
+ * Quran, up to 2017. The app counts those of a verse from 1.
+ */
 data class Translation(val text: String, val footnotes: List<Footnote>)
 
 /** A word of the Quran: the number of its verse, or 0 for the basmala, and its place in it from 0. */
@@ -81,10 +106,24 @@ private fun endOfVerse(verse: Int): String =
 
 /** Reads the texts that come with the app. [openAsset] opens one of its files. */
 class QuranText(private val openAsset: (path: String) -> InputStream) {
+    /** The surah, the verse and the number in it of every Indonesian footnote, by its number in the whole Quran. */
+    private val indonesianFootnotes: Map<String, Triple<Int, Int, Int>> by lazy {
+        openAsset("quran/$INDONESIAN").bufferedReader().useLines { lines ->
+            lines.filter { it.first().isDigit() }
+                .map { it.split("|", limit = 3) }
+                .groupBy({ (surah, verse) -> surah.toInt() to verse.toInt() }, { (_, _, text) -> text })
+                .flatMap { (place, texts) ->
+                    texts.drop(1).flatMap(FootnoteStart::findAll)
+                        .mapIndexed { index, start -> start.groupValues[1] to Triple(place.first, place.second, index + 1) }
+                }
+                .toMap()
+        }
+    }
+
     /** @param language of the translation. Arabic needs none, and gets the English one. */
     suspend fun surah(reciter: String, surah: Int, language: String = "en"): SurahText =
         withContext(Dispatchers.IO) {
-            val translation = if (language == "id") "indonesian.txt" else "english.txt"
+            val translation = if (language == "id") INDONESIAN else "english.txt"
             SurahText(readVerses(surah), readTranslations(translation, surah), readPhrases(reciter, surah))
         }
 
@@ -124,10 +163,18 @@ class QuranText(private val openAsset: (path: String) -> InputStream) {
         text.append(lines.first(), end, lines.first().length)
         val footnotes = starts.mapIndexed { index, start ->
             val note = notes.substring(start.range.last + 1, ends[index]).trim()
-            Footnote(start.groupValues[1], note, places[index])
+            Footnote(note, places[index], references(note))
         }
         return Translation(text.toString(), footnotes)
     }
+
+    private fun references(note: String): List<FootnoteReference> =
+        References.findAll(note).flatMap { Digits.findAll(note.take(it.range.last + 1), it.groups[1]!!.range.first) }
+            .map { digits ->
+                val (surah, verse, number) = indonesianFootnotes.getValue(digits.value)
+                FootnoteReference(digits.range, surah, verse, number)
+            }
+            .toList()
 
     /** Returns the number and the text of every verse. */
     private fun readVerseLines(file: String, surah: Int): List<Pair<Int, String>> =

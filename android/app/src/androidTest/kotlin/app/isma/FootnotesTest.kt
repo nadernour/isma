@@ -8,9 +8,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.DeviceConfigurationOverride
 import androidx.compose.ui.test.Locales
-import androidx.compose.ui.test.assertHasClickAction
-import androidx.compose.ui.test.assertHasNoClickAction
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.click
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -29,12 +32,17 @@ import kotlin.test.Test
 import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 
-/** A tap on a verse with footnotes opens them. */
+/** A tap on the number of a footnote opens it. */
 class FootnotesTest {
     @get:Rule
     val compose = createComposeRule()
 
     private var player by mutableStateOf(at(verse = 3))
+
+    private val verse = compose.onNodeWithTag(QURAN_TEXT_TAG)
+    private val numbers = compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag(QURAN_TEXT_TAG)))
+    private val firstNote = compose.onNodeWithText("At its proper times and according to its specified conditions.")
+    private val secondNote = compose.onNodeWithText("It is to be noted", substring = true)
 
     private fun at(verse: Int) =
         PlayerState(Phrase(testReciter.id, 2, verse, verse..verse, 1, 1, 0, 10_000, 10_000, File("")))
@@ -49,37 +57,63 @@ class FootnotesTest {
     }
 
     @Test
-    fun footnotesOpenAndStayWhileTheRecitationGoesOn() {
+    fun everyNumberOpensItsOwnFootnote() {
         showVerse()
-        val verse = compose.onNodeWithTag(QURAN_TEXT_TAG)
-        val note = compose.onNodeWithText("At its proper times and according to its specified conditions.")
-        note.assertDoesNotExist()
-        verse.assertHasClickAction().performClick()
-        note.assertIsDisplayed()
-        compose.onNodeWithText("10").assertIsDisplayed()
+        numbers.assertCountEquals(2)
 
-        player = at(verse = 12)
-        compose.waitForIdle()
-        note.assertIsDisplayed()
+        numbers[1].performClick()
+        secondNote.assertIsDisplayed()
+        firstNote.assertDoesNotExist()
         Espresso.pressBack()
         compose.waitForIdle()
-        note.assertDoesNotExist()
-        // This verse has none
-        verse.assertHasNoClickAction()
+
+        numbers[0].performClick()
+        firstNote.assertIsDisplayed()
+        secondNote.assertDoesNotExist()
     }
 
     @Test
-    fun footnotesCloseWhenTheFingerRestsAfterPullingThemDown() {
+    fun tapNearANumberIsEnough() {
         showVerse()
-        compose.onNodeWithTag(QURAN_TEXT_TAG).performClick()
-        val note = compose.onNodeWithText("At its proper times and according to its specified conditions.")
+        val number = numbers[0].fetchSemanticsNode().boundsInRoot
+        val text = verse.fetchSemanticsNode().boundsInRoot
 
-        note.performTouchInput {
+        verse.performTouchInput { click(number.bottomCenter - text.topLeft + Offset(0f, 12.dp.toPx())) }
+        firstNote.assertIsDisplayed()
+        Espresso.pressBack()
+        compose.waitForIdle()
+
+        // But the rest of the verse does nothing
+        verse.performTouchInput { click(topLeft + Offset(2f, 2f)) }
+        firstNote.assertDoesNotExist()
+        secondNote.assertDoesNotExist()
+    }
+
+    @Test
+    fun footnoteStaysOpenWhileTheRecitationGoesOn() {
+        showVerse()
+        numbers[0].performClick()
+
+        player = at(verse = 12)
+        compose.waitForIdle()
+        firstNote.assertIsDisplayed()
+        Espresso.pressBack()
+        compose.waitForIdle()
+        firstNote.assertDoesNotExist()
+        numbers.assertCountEquals(0) // This verse has none
+    }
+
+    @Test
+    fun footnoteClosesWhenTheFingerRestsAfterPullingItDown() {
+        showVerse()
+        numbers[0].performClick()
+
+        firstNote.performTouchInput {
             down(center)
             repeat(10) { moveBy(Offset(0f, 12.dp.toPx())) }
             advanceEventTime(200)
             up()
         }
-        note.assertDoesNotExist()
+        firstNote.assertDoesNotExist()
     }
 }
