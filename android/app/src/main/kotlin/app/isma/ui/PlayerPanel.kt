@@ -74,6 +74,7 @@ import kotlin.math.PI
 import kotlin.math.ceil
 import kotlin.math.cos
 import kotlin.math.sin
+import kotlinx.coroutines.delay
 
 private val RingSize = 124.dp
 private val RingRadius = 56.dp
@@ -83,6 +84,9 @@ private const val WAVES = 14
 
 /** The empty part between what is over and what is left, as a part of the ring. */
 private const val RING_GAP = 0.028f
+
+/** Between two drawings of the ring. Drawing it in every frame made the whole play screen need about twice the CPU. */
+private const val RING_PAUSE_MS = 40L
 private const val RING_STEPS = 240
 private val PlayButtonSize = 94.dp
 private val PlayIconSize = 60.dp
@@ -181,12 +185,15 @@ private fun Ring(player: PlayerState) {
     }
 }
 
-/** The time of the current frame by the clock of the phone, so that the ring moves with every frame. */
+/** The time by the clock of the phone, about 20 times a second. That is enough for the ring to move evenly. */
 @Composable
 private fun frameTime(isRunning: Boolean): LongState {
     val time = remember { mutableLongStateOf(SystemClock.elapsedRealtime()) }
     LaunchedEffect(isRunning) {
-        while (isRunning) withInfiniteAnimationFrameMillis { time.longValue = SystemClock.elapsedRealtime() }
+        while (isRunning) {
+            withInfiniteAnimationFrameMillis { time.longValue = SystemClock.elapsedRealtime() }
+            delay(RING_PAUSE_MS)
+        }
     }
     return time
 }
