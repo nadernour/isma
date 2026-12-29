@@ -15,8 +15,8 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
-import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.waitUntilAtLeastOneExists
@@ -25,6 +25,8 @@ import androidx.test.platform.app.InstrumentationRegistry
 import app.isma.data.Reciter
 import app.isma.data.surahName
 import java.io.ByteArrayOutputStream
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runBlocking
 
 private const val TIMEOUT_MS = 20_000L
 
@@ -45,13 +47,15 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
         hasText(text(R.string.number, TEST_SURAH))
     val downloadedSurah = surah and hasStateDescription(text(R.string.downloaded))
 
-    /** The download opens the surah, and a tap on a downloaded one also plays it. */
+    /** Leaves the surah paused at its start. */
     fun openTestSurah() {
         downloadTestSurahFromList()
         if (!isPractising()) {
             compose.onNode(downloadedSurah).performClick()
             waitFor(hasContentDescription(text(R.string.pause)))
             press(R.string.pause)
+            // Its parts are so short that the next one can already play
+            runBlocking(Dispatchers.Main) { testApp.container.practicePlayer.goToVerse(1) }
         }
         waitFor(hasContentDescription(text(R.string.play)))
     }
@@ -99,12 +103,24 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
         compose.onAllNodesWithText(text(R.string.practise)).fetchSemanticsNodes().isNotEmpty()
 
     fun downloadTestSurahFromList() {
+        scrollToSurah()
+        val isDownloaded = compose.onAllNodes(downloadedSurah).fetchSemanticsNodes().isNotEmpty()
+        if (!isDownloaded) pressDownloadOfTestSurah()
+        waitFor(downloadedSurah)
+    }
+
+    fun pressDownloadOfTestSurah() {
+        compose.onNode(hasContentDescription(text(R.string.download)) and hasAnyAncestor(surah)).performClick()
+    }
+
+    fun tapTestSurah() {
+        scrollToSurah()
+        compose.onNode(surah).performClick()
+    }
+
+    private fun scrollToSurah() {
         waitFor(hasScrollToNodeAction())
         compose.onNode(hasScrollToNodeAction()).performScrollToNode(surah)
-        // A tap on a downloaded surah would open it
-        val isDownloaded = compose.onAllNodes(downloadedSurah).fetchSemanticsNodes().isNotEmpty()
-        if (!isDownloaded) compose.onNode(surah).performClick()
-        if (!isDownloaded) waitFor(hasText(text(R.string.practise)))
     }
 
     fun press(@StringRes button: Int) {

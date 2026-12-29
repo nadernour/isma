@@ -41,6 +41,7 @@
     <string name="theme_phone">Same as the phone</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
+    <string name="theme_black">Black</string>
     <string name="downloads">Downloads</string>
     <string name="no_downloads">Nothing downloaded</string>
     <string name="contact_us">Contact us</string>

@@ -49,7 +49,7 @@ internal val lightColors = lightColorScheme(
     scrim = Color(0xFF000000),
     surfaceBright = Color(0xFFFFF9EC),
     surfaceContainer = Color(0xFFF4EAD5),
-    surfaceContainerHigh = Color(0xFFF7EFDE),
+    surfaceContainerHigh = Color(0xFFFFF9EC),
     surfaceContainerHighest = Color(0xFFE6DCC9),
     surfaceContainerLow = Color(0xFFF4EAD5),
     surfaceContainerLowest = Color(0xFFFFF9EC),
@@ -88,11 +88,37 @@ internal val darkColors = darkColorScheme(
     scrim = Color(0xFF000000),
     surfaceBright = Color(0xFF2B221A),
     surfaceContainer = Color(0xFF1E1711),
-    surfaceContainerHigh = Color(0xFF2B221A),
+    surfaceContainerHigh = Color(0xFF3A3029), // The menu has no visible shadow on the list
     surfaceContainerHighest = Color(0xFF3A3029),
     surfaceContainerLow = Color(0xFF1E1711),
     surfaceContainerLowest = Color(0xFF17110C),
     surfaceDim = Color(0xFF1E1711),
+)
+
+/** For the night. On many phones, black pixels are off and need no power. */
+internal val blackColors = darkColors.copy(
+    onPrimary = Color(0xFF1A1A1A),
+    secondary = Color(0xFFB4B4B4),
+    onSecondary = Color(0xFF1A1A1A),
+    secondaryContainer = Color(0xFF303030),
+    onSecondaryContainer = Color(0xFFE2E2E2),
+    background = Color(0xFF000000),
+    onBackground = Color(0xFFE2E2E2),
+    surface = Color(0xFF000000),
+    onSurface = Color(0xFFE2E2E2),
+    surfaceVariant = Color(0xFF303030),
+    onSurfaceVariant = Color(0xFFB4B4B4),
+    inverseSurface = Color(0xFFE2E2E2),
+    inverseOnSurface = Color(0xFF1A1A1A),
+    outline = Color(0xFF8C8C8C),
+    outlineVariant = Color(0xFF3D3D3D),
+    surfaceBright = Color(0xFF212121),
+    surfaceContainer = Color(0xFF000000),
+    surfaceContainerHigh = Color(0xFF303030),
+    surfaceContainerHighest = Color(0xFF303030),
+    surfaceContainerLow = Color(0xFF141414), // A sheet needs an edge on the black screen
+    surfaceContainerLowest = Color(0xFF000000),
+    surfaceDim = Color(0xFF000000),
 )
 
 // Four sizes are enough: titles, names and numbers, buttons, and small notes (bodyMedium).
@@ -104,10 +130,19 @@ private val typography = Typography().run {
     )
 }
 
+/** @param isBlack whether the dark theme is black. */
 @Composable
-fun IsmaTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+fun IsmaTheme(
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    isBlack: Boolean = false,
+    content: @Composable () -> Unit,
+) {
     MaterialExpressiveTheme(
-        colorScheme = if (darkTheme) darkColors else lightColors,
+        colorScheme = when {
+            !darkTheme -> lightColors
+            isBlack -> blackColors
+            else -> darkColors
+        },
         typography = typography,
         content = content,
     )

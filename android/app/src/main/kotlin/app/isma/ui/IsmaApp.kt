@@ -31,6 +31,8 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import app.isma.R
@@ -74,8 +76,10 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
     }
     // Changes with every tap that should play at once, see PracticeScreen
     var playRequest by remember { mutableIntStateOf(0) }
-    // The surah that opens by itself after its download, unless the user taps something else
+    // The surah that opens and plays by itself after its download, unless the user taps something else
     var awaitedSurah by rememberSaveable(uiState.reciter.id) { mutableStateOf<Int?>(null) }
+    // Whoever left the app during the download isn't surprised by its sound
+    var playsAwaited by rememberSaveable(uiState.reciter.id) { mutableStateOf(false) }
     var isManagingDownloads by rememberSaveable { mutableStateOf(false) }
     // The player goes on to the next surah by itself, also while this screen is closed
     var lastSurah by rememberSaveable(uiState.reciter.id) { mutableStateOf(uiState.lastSurah) }
@@ -89,14 +93,17 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
     val isAwaitedReady = uiState.surahs
         .any { it.surah.number == awaitedSurah && it.download == DownloadState.Ready }
     if (isAwaitedReady) {
-        // It must not replace a practice that is open on a wide screen
-        if (openSurah == null) {
+        // It must not interrupt a practice that is open on a wide screen
+        if (openSurah == null || uiState.playingSurah == null) {
             openSurah = awaitedSurah
-            playRequest = 0
+            playRequest = if (playsAwaited) maxOf(playRequest, 0) + 1 else 0
         }
         awaitedSurah = null
     }
     val activity = LocalActivity.current
+    LifecycleEventEffect(Lifecycle.Event.ON_STOP) {
+        if (activity?.isChangingConfigurations != true) playsAwaited = false
+    }
     // Kept here, so the list is where the user left it after a practice
     val listState = rememberLazyListState()
 
@@ -123,9 +130,15 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
                     awaitedSurah = null
                     playRequest = maxOf(playRequest, 0) + 1
                 },
+                onDownloadAndPlay = {
+                    awaitedSurah = it.number
+                    playsAwaited = true
+                    viewModel.download(it)
+                },
                 onPause = viewModel::pause,
                 onDownload = {
-                    awaitedSurah = it.number
+                    // After a failed download, the user may only want to have it for later
+                    if (awaitedSurah == it.number) awaitedSurah = null
                     viewModel.download(it)
                 },
                 onCancelDownload = {

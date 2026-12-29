@@ -51,6 +51,7 @@ class ReciterTest {
                 onLanguageChange = {},
                 onPlay = {},
                 onPause = {},
+                onDownloadAndPlay = {},
                 onDownload = {},
                 onCancelDownload = {},
                 onCancelDownloadOfAll = {},
