@@ -10,6 +10,7 @@ import androidx.compose.ui.test.FontScale
 import androidx.compose.ui.test.ForcedSize
 import androidx.compose.ui.test.Locales
 import androidx.compose.ui.test.WindowInsets
+import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.isRoot
@@ -159,7 +160,7 @@ class TextFitTest {
         val area = compose.onNode(hasTestTag(QURAN_AREA_TAG)).fetchSemanticsNode()
         assertTrue(text.size.height <= area.size.height, "$name is higher than its place")
         assertTrue(area.size.height > with(density) { 100.dp.toPx() }, "$name has no room")
-        val isButton = hasClickAction()
+        val isButton = hasClickAction() and !hasAnyAncestor(hasTestTag(QURAN_TEXT_TAG)) // Not the numbers of footnotes
         return compose.onAllNodes(isButton).fetchSemanticsNodes().count { button ->
             val place = button.boundsInRoot
             assertTrue(place.height >= with(density) { 40.dp.toPx() }, "A button is cut off at $name")

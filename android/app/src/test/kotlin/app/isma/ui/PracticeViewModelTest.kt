@@ -77,7 +77,7 @@ class PracticeViewModelTest {
     fun translationFollowsTheLanguage() = runTest {
         viewModel.open(alMulk)
         suspend fun translationWhen(accept: (String) -> Boolean) = viewModel.uiState.filterNotNull()
-            .mapNotNull { it.text?.translation(phrase(surah = 67)) }.first(accept)
+            .mapNotNull { it.text?.translation(phrase(surah = 67).verses)?.text }.first(accept)
         val english = translationWhen { true }
 
         viewModel.setLanguage("id")
