@@ -58,7 +58,7 @@ The playlist has every phrase once. To repeat a verse, `Repeater` jumps back jus
 | | English | Arabic | Indonesian |
 | --- | --- | --- | --- |
 | On the phone (`app_name` in `strings.xml`) | Isma Raddid | اسمع ردد | Isma Raddid |
-| In the store | Isma Raddid: Memorize Quran | اسمع ردد: حفظ القرآن الكريم | Isma Raddid: Hafalan Quran |
+| In the store | Memorize Quran: Listen, Repeat | حفظ القرآن بالتكرار: اسمع ردد | Hafalan Quran: Dengar & Ulangi |
 
 The project is called Isma, and the package `app.isma`. The package can never change once the app is in the store. The page in the store is in all three languages, and says that the app is for people who speak Arabic and for people who don't.
 
