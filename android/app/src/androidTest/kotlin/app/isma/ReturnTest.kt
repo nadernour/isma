@@ -76,7 +76,8 @@ class ReturnTest {
         compose.activityRule.scenario.moveToState(Lifecycle.State.CREATED)
         testApp.stopService(Intent(testApp, PlaybackService::class.java))
         // Only this way of waiting moves the clock of the screen, which closes the connection
-        compose.waitUntil(20_000) { !isServiceRunning() }
+        // It takes up to 21 seconds, most of them until the connection closes
+        compose.waitUntil(60_000) { !isServiceRunning() }
     }
 
     private fun comeBack() {
