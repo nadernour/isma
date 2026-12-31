@@ -67,7 +67,7 @@ The project is called Isma, and the package `app.isma`. The package can never ch
 When [recitation/](../recitation/README.md) has published his sound:
 
 1. Copy `download_bytes_RECITER.xml` into `app/src/main/res/values`.
-2. Add his name to both `strings.xml` files.
+2. Add his name to all three `strings.xml` files.
 3. Add him to the list in `data/Reciter.kt`. A test checks that the words of all his phrases are in `app/src/main/assets/words`.
 
 With more than one reciter, his name at the top of the list becomes a button to choose another. The app remembers the choice. There is one place in the whole Quran, so another reciter goes on with the same verse.
