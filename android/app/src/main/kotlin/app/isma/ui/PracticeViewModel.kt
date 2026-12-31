@@ -97,6 +97,11 @@ class PracticeViewModel(
         openSurah.value = surah
     }
 
+    /** Call it when the user comes back to the app, which may have lost its player in the meantime. */
+    fun restore() {
+        viewModelScope.launch { player.restore() }
+    }
+
     fun setVerses(verses: IntRange) {
         val surah = openSurah.value ?: return
         viewModelScope.launch {
