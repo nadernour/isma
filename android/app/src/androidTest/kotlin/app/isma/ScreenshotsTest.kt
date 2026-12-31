@@ -110,7 +110,7 @@ class ScreenshotsTest {
             steps.waitForText(R.string.repeat_each_verse)
 
             if (!language.startsWith("ar")) {
-                for (verse in listOf(1, 2, 2, 3)) { // The second one has two parts
+                for (verse in listOf(2, 2, 3)) { // The second one has two parts
                     steps.press(R.string.next_phrase)
                     steps.waitForText(R.string.verse, verse)
                 }
