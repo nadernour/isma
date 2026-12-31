@@ -327,10 +327,7 @@ private fun PracticeChoices(
     if (isChangingRepetition) {
         RepetitionSheet(
             initial = repetition,
-            range = when (uiState.verses) {
-                1..surah.verseCount -> stringResource(R.string.whole_surah)
-                else -> versesName(uiState.verses)
-            },
+            repeatRange = repeatRange(uiState.verses, surah.verseCount),
             onChange = onRepetitionChange,
             onDismiss = { isChangingRepetition = false },
         )
@@ -378,6 +375,13 @@ private fun rangeName(verses: IntRange, verseCount: Int): String = when {
     verses == 1..verseCount -> stringResource(R.string.whole_surah)
     verses.first == verses.last -> stringResource(R.string.number, verses.first)
     else -> stringResource(R.string.range, verses.first, verses.last)
+}
+
+@Composable
+private fun repeatRange(verses: IntRange, verseCount: Int): String = when {
+    verses == 1..verseCount -> stringResource(R.string.repeat_whole_surah)
+    verses.first == verses.last -> stringResource(R.string.repeat_verse, verses.first)
+    else -> stringResource(R.string.repeat_verses, verses.first, verses.last)
 }
 
 @Composable

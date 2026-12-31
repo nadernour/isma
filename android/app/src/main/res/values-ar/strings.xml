@@ -71,7 +71,7 @@
     <string name="listen_only">اسمع فقط</string>
     <string name="listen">اسمع</string>
     <string name="your_turn">ردد</string>
-    <string name="round">%1$d من %2$d</string>
+    <string name="round">المرة %1$d من %2$d</string>
     <string name="basmala">البسملة</string>
     <string name="verse">الآية %1$d</string>
     <string name="verses">الآيات %1$d–%2$d</string>
@@ -95,15 +95,13 @@
     <string name="on">نعم</string>
     <string name="off">لا</string>
     <string name="whole_surah">السورة كاملة</string>
-    <string name="repeat">التكرار</string>
-    <string name="each_part">كل مقطع من الآية الطويلة</string>
-    <string name="each_verse">كل آية</string>
+    <string name="more_options">خيارات أخرى</string>
+    <string name="each_part">تكرار كل مقطع من الآية</string>
     <string name="repeat_each_verse">تكرار كل آية</string>
-    <string name="without_end">بلا توقف</string>
-    <string name="verse_without_end">تردد كل آية حتى تضغط على التالي.</string>
-    <string name="range_without_end">ثم يبدأ الكل من جديد حتى توقفه.</string>
-    <string name="less">%1$s: أقل</string>
-    <string name="more">%1$s: أكثر</string>
+    <string name="repeat_whole_surah">تكرار السورة كاملة</string>
+    <string name="repeat_verse">تكرار الآية %1$d</string>
+    <string name="repeat_verses">تكرار الآيات %1$d–%2$d</string>
+    <string name="without_end">بلا نهاية</string>
     <plurals name="times">
         <item quantity="zero">%1$d مرة</item>
         <item quantity="one">مرة واحدة</item>
@@ -111,29 +109,5 @@
         <item quantity="few">%1$d مرات</item>
         <item quantity="many">%1$d مرة</item>
         <item quantity="other">%1$d مرة</item>
-    </plurals>
-    <plurals name="practise_each_part">
-        <item quantity="zero">وفي الآية الطويلة تردد كل مقطع %1$d مرة.</item>
-        <item quantity="one">وفي الآية الطويلة تردد كل مقطع مرة واحدة.</item>
-        <item quantity="two">وفي الآية الطويلة تردد كل مقطع مرتين.</item>
-        <item quantity="few">وفي الآية الطويلة تردد كل مقطع %1$d مرات.</item>
-        <item quantity="many">وفي الآية الطويلة تردد كل مقطع %1$d مرة.</item>
-        <item quantity="other">وفي الآية الطويلة تردد كل مقطع %1$d مرة.</item>
-    </plurals>
-    <plurals name="practise_each_verse">
-        <item quantity="zero">تردد كل آية %1$d مرة.</item>
-        <item quantity="one">تردد كل آية مرة واحدة.</item>
-        <item quantity="two">تردد كل آية مرتين.</item>
-        <item quantity="few">تردد كل آية %1$d مرات.</item>
-        <item quantity="many">تردد كل آية %1$d مرة.</item>
-        <item quantity="other">تردد كل آية %1$d مرة.</item>
-    </plurals>
-    <plurals name="practise_range">
-        <item quantity="zero">ويتكرر الكل %1$d مرة.</item>
-        <item quantity="one">ويتكرر الكل مرة واحدة.</item>
-        <item quantity="two">ويتكرر الكل مرتين.</item>
-        <item quantity="few">ويتكرر الكل %1$d مرات.</item>
-        <item quantity="many">ويتكرر الكل %1$d مرة.</item>
-        <item quantity="other">ويتكرر الكل %1$d مرة.</item>
     </plurals>
 </resources>
