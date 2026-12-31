@@ -1,6 +1,7 @@
 package app.isma.data
 
 import android.content.Context
+import android.os.SystemClock
 import androidx.work.CoroutineWorker
 import androidx.work.Data
 import androidx.work.WorkerParameters
@@ -21,6 +22,9 @@ import kotlinx.coroutines.withContext
 
 private const val MAX_RETRIES = 4
 private const val TIMEOUT_MS = 20_000
+
+/** The download waits while the WorkManager saves the progress. */
+private const val PROGRESS_INTERVAL_MS = 500L
 private const val HTTP_RANGE_NOT_SATISFIABLE = 416
 
 /**
@@ -108,6 +112,7 @@ class SurahDownloadWorker(context: Context, parameters: WorkerParameters) :
         // There must be room for the rest of the archive, and then for the unpacked surah
         if (files.freeSpace < contentLengthLong + total) throw StorageFullException()
         var percent = -1L
+        var nextReportMs = 0L
         val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
         FileOutputStream(file, append).use { output ->
             while (true) {
@@ -116,7 +121,9 @@ class SurahDownloadWorker(context: Context, parameters: WorkerParameters) :
                 if (count < 0) break
                 output.write(buffer, 0, count)
                 received += count
-                if (received * 100 / total > percent) {
+                val now = SystemClock.elapsedRealtime()
+                if (received * 100 / total > percent && now >= nextReportMs) {
+                    nextReportMs = now + PROGRESS_INTERVAL_MS
                     percent = received * 100 / total
                     setProgress(workDataOf(PROGRESS_KEY to percent / 100f, SURAH_KEY to surah))
                 }

@@ -21,6 +21,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import app.isma.AppTheme
 import app.isma.R
+import app.isma.appLanguages
 import app.isma.appTheme
 import app.isma.data.Reciter
 import app.isma.switchTheme
@@ -43,7 +44,19 @@ fun RecitersSheet(
     )
 }
 
-/** Lets the user choose how bright the app is. */
+/** Lets the user choose the language of the app and of the translation. */
+@Composable
+fun LanguageSheet(onSelect: (String) -> Unit, onDismiss: () -> Unit, modifier: Modifier = Modifier) {
+    ChoiceSheet(
+        choices = appLanguages,
+        selected = stringResource(R.string.language_code),
+        onSelect = onSelect,
+        onDismiss = onDismiss,
+        modifier = modifier,
+    )
+}
+
+/** Lets the user choose the colors of the app. */
 @Composable
 fun ThemeSheet(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
     val activity = LocalActivity.current ?: return
@@ -52,6 +65,7 @@ fun ThemeSheet(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
             AppTheme.PHONE to stringResource(R.string.theme_phone),
             AppTheme.LIGHT to stringResource(R.string.theme_light),
             AppTheme.DARK to stringResource(R.string.theme_dark),
+            AppTheme.BLACK to stringResource(R.string.theme_black),
         ),
         selected = activity.appTheme,
         onSelect = activity::switchTheme,
@@ -60,7 +74,7 @@ fun ThemeSheet(onDismiss: () -> Unit, modifier: Modifier = Modifier) {
     )
 }
 
-/** A list in which one tap chooses something and closes the sheet. */
+/** A sheet with a list, in which one tap chooses something and closes the sheet. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun <T> ChoiceSheet(
@@ -75,32 +89,45 @@ private fun <T> ChoiceSheet(
         modifier = modifier,
         sheetState = rememberFullSheetState(),
     ) {
-        Column(
+        ChoiceList(
+            choices = choices,
+            selected = selected,
+            onSelect = {
+                onDismiss()
+                onSelect(it)
+            },
             modifier = Modifier
                 .verticalScroll(rememberScrollState())
                 .padding(start = 16.dp, end = 16.dp, bottom = 16.dp),
-            verticalArrangement = Arrangement.spacedBy(JoinedGap),
-        ) {
-            choices.forEachIndexed { index, (choice, name) ->
-                val isSelected = choice == selected
-                SegmentedListItem(
-                    selected = isSelected,
-                    onClick = {
-                        onDismiss()
-                        onSelect(choice)
-                    },
-                    shapes = joinedShapes(index, choices.size),
-                    modifier = Modifier.heightIn(min = ControlHeight),
-                    colors = choiceColors(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    trailingContent = if (isSelected) {
-                        { Icon(painterResource(R.drawable.ic_check), contentDescription = null) }
-                    } else {
-                        null
-                    },
-                    content = { Text(name, style = MaterialTheme.typography.titleMedium) },
-                )
-            }
+        )
+    }
+}
+
+/** A list in which one tap chooses something. The chosen one is blue. */
+@Composable
+fun <T> ChoiceList(
+    choices: List<Pair<T, String>>,
+    selected: T,
+    onSelect: (T) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(JoinedGap)) {
+        choices.forEachIndexed { index, (choice, name) ->
+            val isSelected = choice == selected
+            SegmentedListItem(
+                selected = isSelected,
+                onClick = { onSelect(choice) },
+                shapes = joinedShapes(index, choices.size),
+                modifier = Modifier.heightIn(min = ControlHeight),
+                colors = choiceColors(),
+                verticalAlignment = Alignment.CenterVertically,
+                trailingContent = if (isSelected) {
+                    { Icon(painterResource(R.drawable.ic_check), contentDescription = null) }
+                } else {
+                    null
+                },
+                content = { Text(name, style = MaterialTheme.typography.titleMedium) },
+            )
         }
     }
 }

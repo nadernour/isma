@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Isma Raddid</string>
-    <!-- The button to the other language is written in that language -->
-    <string name="other_language">ar</string>
-    <string name="other_language_name">العربية</string>
+    <!-- The language of these texts, see AppLanguage.kt -->
+    <string name="language_code">en</string>
+    <string name="language">Language</string>
 
     <!-- The reciters -->
     <string name="minshawi">Muhammad Siddiq al-Minshawi</string>
@@ -41,6 +41,7 @@
     <string name="theme_phone">Same as the phone</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
+    <string name="theme_black">Black</string>
     <string name="downloads">Downloads</string>
     <string name="no_downloads">Nothing downloaded</string>
     <string name="contact_us">Contact us</string>
@@ -65,7 +66,7 @@
     <string name="listen_only">Listen only</string>
     <string name="listen">Listen</string>
     <string name="your_turn">Repeat</string>
-    <string name="round">%1$d of %2$d</string>
+    <string name="round">Round %1$d of %2$d</string>
     <string name="basmala">Basmala</string>
     <string name="verse">Verse %1$d</string>
     <string name="verses">Verses %1$d–%2$d</string>
@@ -74,6 +75,7 @@
     <string name="pause">Pause</string>
     <string name="previous_phrase">Repeat, or previous part</string>
     <string name="next_phrase">Next part</string>
+    <string name="footnote">Footnote %1$d</string>
     <string name="surah_and_verse">%1$s %2$d</string>
 
     <!-- Choosing what to practise -->
@@ -88,29 +90,15 @@
     <string name="on">On</string>
     <string name="off">Off</string>
     <string name="whole_surah">Whole surah</string>
-    <string name="repeat">Repeat</string>
-    <string name="each_part">Each part of a long verse</string>
-    <string name="each_verse">Each verse</string>
+    <string name="more_options">More options</string>
+    <string name="each_part">Repeat each part of a verse</string>
     <string name="repeat_each_verse">Repeat each verse</string>
+    <string name="repeat_whole_surah">Repeat the whole surah</string>
+    <string name="repeat_verse">Repeat verse %1$d</string>
+    <string name="repeat_verses">Repeat verses %1$d–%2$d</string>
     <string name="without_end">Without end</string>
-    <string name="verse_without_end">You repeat each verse until you press Next.</string>
-    <string name="range_without_end">Then all of it starts again, until you stop it.</string>
-    <string name="less">%1$s: less</string>
-    <string name="more">%1$s: more</string>
     <plurals name="times">
         <item quantity="one">Once</item>
         <item quantity="other">%1$d times</item>
-    </plurals>
-    <plurals name="practise_each_part">
-        <item quantity="one">In a long verse, you repeat each part once.</item>
-        <item quantity="other">In a long verse, you repeat each part %1$d times.</item>
-    </plurals>
-    <plurals name="practise_each_verse">
-        <item quantity="one">You repeat each verse once.</item>
-        <item quantity="other">You repeat each verse %1$d times.</item>
-    </plurals>
-    <plurals name="practise_range">
-        <item quantity="one">All of it is done once.</item>
-        <item quantity="other">All of it is done %1$d times.</item>
     </plurals>
 </resources>

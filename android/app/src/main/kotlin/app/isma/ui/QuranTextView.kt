@@ -3,9 +3,11 @@ package app.isma.ui
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.ScrollState
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.TextAutoSize
@@ -18,15 +20,21 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.booleanResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.Font
@@ -41,6 +49,7 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import app.isma.R
 import app.isma.data.SurahText
+import app.isma.data.Translation
 import app.isma.playback.POSITION_INTERVAL
 import app.isma.playback.PlayerState
 import kotlinx.coroutines.delay
@@ -50,6 +59,9 @@ const val QURAN_AREA_TAG = "room for the quran text"
 
 /** After the user has moved the translation, it stays there for so long. */
 private const val STAY_MS = 5_000L
+
+/** How far from the number of a footnote a tap still opens it. */
+private val TapReach = 24.dp
 
 private val QuranFont = FontFamily(Font(R.font.amiri_quran))
 
@@ -85,18 +97,26 @@ fun withStopMarksBesideTheirWords(text: String): AnnotatedString = buildAnnotate
     append(text, end, text.length)
 }
 
-/** In Arabic what the sheikh recites now, and in English the meaning of the whole verse. */
+/** In Arabic what the sheikh recites now, and in other languages the meaning of the whole verse. */
 @Composable
 fun QuranTextView(text: SurahText, player: PlayerState, modifier: Modifier = Modifier) {
     Box(modifier.testTag(QURAN_AREA_TAG), contentAlignment = Alignment.Center) {
         if (booleanResource(R.bool.shows_arabic)) {
             ArabicText(remember(text, player.phrase) { text.arabic(player.phrase) })
-        } else {
+        } else if (text.hasTranslation) { // After a switch from Arabic, it is still being read
+            val verses = player.phrase.verses
             val progress = if (player.isUsersTurn) 1f else player.turnProgress
+            // The verses and the index of a footnote. It stays open while the recitation goes on to other verses
+            var openFootnote by rememberSaveable(text) { mutableStateOf<List<Int>?>(null) }
             TranslationText(
-                translation = remember(text, player.phrase) { text.translation(player.phrase) },
+                translation = remember(text, verses) { text.translation(verses) },
                 recited = text.recited(player.phrase, progress),
+                onFootnoteClick = { openFootnote = listOf(verses.first, verses.last, it) },
             )
+            openFootnote?.let { (first, last, index) ->
+                val footnotes = text.translation(first..last).footnotes
+                FootnoteSheet(footnotes[index], hasTitle = footnotes.size > 1, onDismiss = { openFootnote = null })
+            }
         }
     }
 }
@@ -120,13 +140,15 @@ private fun ArabicText(text: String, modifier: Modifier = Modifier) {
  * Scrolls by itself, so that what is recited now is about in the middle.
  *
  * @param recited how much of the text is over, from 0 to 1.
+ * @param onFootnoteClick gets the index of the footnote.
  */
 @Composable
 private fun TranslationText(
-    translation: String,
+    translation: Translation,
     recited: Float,
+    onFootnoteClick: (index: Int) -> Unit,
     modifier: Modifier = Modifier,
-) = BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
+) = BoxWithConstraints(modifier) {
     val scrollState = remember(translation) { ScrollState(0) }
     var textHeight by remember(translation) { mutableIntStateOf(0) }
     var isFollowing by remember(translation) { mutableStateOf(true) }
@@ -148,14 +170,31 @@ private fun TranslationText(
         }
     }
 
-    Text(
-        text = translation,
-        modifier = Modifier
-            .testTag(QURAN_TEXT_TAG)
-            .fillMaxWidth()
-            .verticalScroll(scrollState)
-            .onSizeChanged { textHeight = it.height },
-        textAlign = TextAlign.Center,
-        style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Normal),
-    )
+    val colors = MaterialTheme.colorScheme
+    var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
+    val currentOnFootnoteClick by rememberUpdatedState(onFootnoteClick)
+    // Around the text too, because a number can be at its edge
+    val taps = Modifier.pointerInput(translation) {
+        detectTapGestures { tap ->
+            val top = (size.height - textHeight).coerceAtLeast(0) / 2 - scrollState.value
+            layout?.let { footnoteNear(tap - Offset(0f, top.toFloat()), it, TapReach.toPx()) }
+                ?.let { currentOnFootnoteClick(it) }
+        }
+    }
+    Box(Modifier.fillMaxSize().then(taps), contentAlignment = Alignment.Center) {
+        Text(
+            text = remember(translation, colors) {
+                withFootnoteNumbers(translation, colors.primary) { currentOnFootnoteClick(it) }
+            },
+            modifier = Modifier
+                .testTag(QURAN_TEXT_TAG)
+                .fillMaxWidth()
+                .verticalScroll(scrollState)
+                .onSizeChanged { textHeight = it.height }
+                .drawBehind { layout?.let { drawFootnoteBackgrounds(it, colors.primaryContainer) } },
+            onTextLayout = { layout = it },
+            textAlign = TextAlign.Center,
+            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Normal),
+        )
+    }
 }

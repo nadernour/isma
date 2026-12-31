@@ -23,7 +23,7 @@ android {
         // Android 17 can silence apps that target it while they play in the background
         targetSdk = 36
         versionCode = 2
-        versionName = "1.0"
+        versionName = "1.1"
         testInstrumentationRunner = "app.isma.IsmaTestRunner"
 
         val soundUrl = providers.gradleProperty("isma.soundUrl").get()
@@ -55,13 +55,13 @@ android {
     }
 
     bundle {
-        // The app has its own switch, so every phone needs both languages
+        // The app has its own switch, so every phone needs all languages
         language { enableSplit = false }
     }
 
     androidResources {
         generateLocaleConfig = true
-        localeFilters += listOf("en", "ar")
+        localeFilters += listOf("en", "ar", "in") // "in" is the old code of Indonesian, which Android still uses
     }
 
     buildFeatures {

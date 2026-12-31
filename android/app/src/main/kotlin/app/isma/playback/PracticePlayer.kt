@@ -48,6 +48,12 @@ interface PracticePlayer {
      */
     suspend fun open(reciter: String, surah: Int, play: Boolean = false)
 
+    /**
+     * Loads the last practice if nothing is loaded. Android stops the service some minutes after a
+     * pause, while the screen stays in memory.
+     */
+    suspend fun restore()
+
     /** Loads the practice of a surah again, after the user has chosen something else. */
     suspend fun reload(surah: Int, keepPlaying: Boolean = false)
 
@@ -95,6 +101,11 @@ class MediaControllerPracticePlayer(
             prepare()
             play()
         }
+    }
+
+    /** Any id that isn't a surah stands for the last practice, see [PracticeLibrary.phrases]. */
+    override suspend fun restore() = withController {
+        if (mediaItemCount == 0) setMediaItem(MediaItem.EMPTY)
     }
 
     override suspend fun reload(surah: Int, keepPlaying: Boolean) = withController {

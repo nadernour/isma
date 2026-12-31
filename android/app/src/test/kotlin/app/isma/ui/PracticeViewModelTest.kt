@@ -21,6 +21,7 @@ import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.mapNotNull
 import kotlinx.coroutines.job
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
@@ -33,7 +34,9 @@ class PracticeViewModelTest {
     private val alMulk = Surah(67, verseCount = 30, downloadBytes = 0)
     private val player = FakePracticePlayer()
     private val practiceRepository = PracticeRepository(InMemoryDataStore())
-    private val viewModel by lazy { PracticeViewModel(practiceRepository, player, testQuranText) }
+    private val viewModel by lazy {
+        PracticeViewModel(practiceRepository, player, testQuranText).apply { setLanguage("en") }
+    }
 
     @BeforeTest
     fun setUp() = Dispatchers.setMain(UnconfinedTestDispatcher())
@@ -68,6 +71,18 @@ class PracticeViewModelTest {
 
         assertEquals(67, viewModel.uiState.filterNotNull().first { it.player != null }.player?.phrase?.surah)
         assertEquals(emptyList(), player.calls)
+    }
+
+    @Test
+    fun translationFollowsTheLanguage() = runTest {
+        viewModel.open(alMulk)
+        suspend fun translationWhen(accept: (String) -> Boolean) = viewModel.uiState.filterNotNull()
+            .mapNotNull { it.text?.translation(phrase(surah = 67).verses)?.text }.first(accept)
+        val english = translationWhen { true }
+
+        viewModel.setLanguage("id")
+
+        assertTrue(translationWhen { it != english }.contains("Allah"))
     }
 
     @Test
@@ -121,6 +136,10 @@ private class FakePracticePlayer : PracticePlayer {
 
     override suspend fun open(reciter: String, surah: Int, play: Boolean) {
         calls += "open $surah" + if (play) " and play" else ""
+    }
+
+    override suspend fun restore() {
+        calls += "restore"
     }
 
     override suspend fun reload(surah: Int, keepPlaying: Boolean) {

@@ -1,9 +1,12 @@
 package app.isma
 
 import android.content.res.Configuration
+import android.graphics.Bitmap
+import android.graphics.Color
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.test.platform.app.InstrumentationRegistry
 import kotlin.test.AfterTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -41,6 +44,21 @@ class ThemeTest {
     }
 
     @Test
+    fun blackIsShownAtOnceAndIsKept() {
+        choose(R.string.theme_dark)
+        compose.waitUntil(20_000) { nightMode == Configuration.UI_MODE_NIGHT_YES }
+
+        choose(R.string.theme_black)
+        compose.waitUntil(20_000) { isBlack() }
+
+        compose.activityRule.scenario.recreate()
+        compose.waitUntil(20_000) { isBlack() }
+
+        choose(R.string.theme_dark)
+        compose.waitUntil(20_000) { !isBlack() }
+    }
+
+    @Test
     fun theThemeKeepsTheLanguageOfTheApp() {
         compose.runOnUiThread { compose.activity.switchLanguage("ar") }
         compose.waitUntil(20_000) { language == "ar" }
@@ -57,6 +75,13 @@ class ThemeTest {
         compose.onNodeWithText(steps.text(R.string.theme)).performClick()
         steps.waitForText(theme)
         compose.onNodeWithText(steps.text(theme)).performClick()
+    }
+
+    /** Whether the edge of the screen is black, beside the list. */
+    private fun isBlack(): Boolean {
+        compose.waitForIdle()
+        val picture = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return false
+        return picture.copy(Bitmap.Config.ARGB_8888, false).getPixel(2, picture.height / 2) == Color.BLACK
     }
 
     private val language: String

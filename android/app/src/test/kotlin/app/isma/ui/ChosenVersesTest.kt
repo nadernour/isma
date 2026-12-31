@@ -14,7 +14,7 @@ class ChosenVersesTest {
 
     @Test
     fun versesBetweenTheFirstAndTheLastAreEasyToSee() {
-        for (colors in listOf(lightColors, darkColors)) {
+        for (colors in listOf(lightColors, darkColors, blackColors)) {
             val between = colors.betweenChosen
             assertTrue(between.blue > between.red, "It isn't blue")
             assertTrue(contrast(between, colors.surfaceBright) > 1.5f, "It looks like a verse that isn't chosen")

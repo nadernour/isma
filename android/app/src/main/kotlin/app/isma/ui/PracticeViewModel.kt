@@ -48,20 +48,22 @@ class PracticeViewModel(
     private val quranText: QuranText,
 ) : ViewModel() {
     private val openSurah = MutableStateFlow<Surah?>(null)
+    private val language = MutableStateFlow<String?>(null)
     private val playerState = player.state.stateWhileUsed()
 
     @OptIn(ExperimentalCoroutinesApi::class)
     val uiState: StateFlow<PracticeUiState?> = combine(
         openSurah.filterNotNull(),
         practiceRepository.reciter,
-        ::Pair,
-    ).flatMapLatest { (surah, reciter) ->
+        language.filterNotNull(),
+        ::Triple,
+    ).flatMapLatest { (surah, reciter, language) ->
         val surahState = playerState.map { state ->
             state?.takeIf { it.phrase.reciter == reciter.id && it.phrase.surah == surah.number }
         }
         val text = flow {
             emit(null)
-            emit(quranText.surah(reciter.id, surah.number))
+            emit(quranText.surah(reciter.id, surah.number, language))
         }
         combine(
             practiceRepository.practice(reciter.id, surah),
@@ -77,6 +79,11 @@ class PracticeViewModel(
         }
     }.stateWhileUsed()
 
+    /** The language of the translation. This object stays when the user switches the language. */
+    fun setLanguage(code: String) {
+        language.value = code
+    }
+
     /** @param play whether it also starts to play. */
     fun open(surah: Surah, play: Boolean = false) {
         openSurah.value = surah
@@ -88,6 +95,11 @@ class PracticeViewModel(
     /** Shows the surah that the player has gone on to. Opening it could undo what the player did since. */
     fun follow(surah: Surah) {
         openSurah.value = surah
+    }
+
+    /** Call it when the user comes back to the app, which may have lost its player in the meantime. */
+    fun restore() {
+        viewModelScope.launch { player.restore() }
     }
 
     fun setVerses(verses: IntRange) {

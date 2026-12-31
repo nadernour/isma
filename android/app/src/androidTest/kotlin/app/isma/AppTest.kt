@@ -6,7 +6,6 @@ import androidx.annotation.StringRes
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertHeightIsAtLeast
-import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertWidthIsAtLeast
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasClickAction
@@ -373,34 +372,28 @@ class AppTest {
     @Test
     fun repetitionIsChosen() = with(steps) {
         openTestSurah()
-
         compose.onNodeWithText(text(R.string.repeat_each_verse)).performClick()
-        val rangeName = text(R.string.whole_surah)
-        waitForText(R.string.each_verse)
-        repeat(2) { compose.onNodeWithContentDescription(text(R.string.more, text(R.string.each_verse))).performClick() }
-        compose.onNodeWithContentDescription(text(R.string.less, text(R.string.each_verse))).performClick()
-        repeat(10) { compose.onNodeWithContentDescription(text(R.string.more, rangeName)).performClick() }
-        waitForText(R.string.without_end)
-        compose.onNodeWithText(text(R.string.done)).performClick()
 
-        waitFor(hasText(testApp.resources.getQuantityString(R.plurals.times, 2, 2)))
+        // One tap is enough, and the box in the lesson says it
+        val twice = hasText(testApp.resources.getQuantityString(R.plurals.times, 2, 2))
+        waitFor(twice)
+        compose.onNode(twice).performClick()
+
+        compose.waitUntilDoesNotExist(hasText(text(R.string.more_options)), 5_000)
+        waitFor(twice)
         val chosen = runBlocking { testApp.container.practiceRepository.repetition.first() }
-        assertEquals(Repetition(partRounds = 1, verseRounds = 2, Repetition.WITHOUT_END), chosen)
+        assertEquals(Repetition(partRounds = 1, verseRounds = 2, rangeRounds = 1), chosen)
     }
 
     @Test
     fun verseIsRepeatedWithoutEnd() = with(steps) {
         openTestSurah()
         compose.onNodeWithText(text(R.string.repeat_each_verse)).performClick()
-        waitForText(R.string.each_verse)
-        val more = compose.onNodeWithContentDescription(text(R.string.more, text(R.string.each_verse)))
-
-        repeat(10) { more.performClick() }
-
         waitForText(R.string.without_end)
-        waitForText(R.string.verse_without_end)
-        more.assertIsNotEnabled()
-        compose.onNodeWithText(text(R.string.done)).performClick()
+
+        compose.onNodeWithText(text(R.string.without_end)).performClick()
+
+        compose.waitUntilDoesNotExist(hasText(text(R.string.more_options)), 5_000)
         // The box in the lesson says it too, and there is no number to count to
         waitForText(R.string.without_end)
         val chosen = runBlocking { testApp.container.practiceRepository.repetition.first() }

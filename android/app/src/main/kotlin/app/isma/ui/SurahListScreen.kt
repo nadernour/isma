@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.plus
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -64,7 +65,7 @@ import app.isma.data.Surah
 import app.isma.data.reciters
 import app.isma.writeToDeveloper
 
-/** Lists all surahs. A tap downloads a surah, or plays it when it is on the phone. */
+/** Lists all surahs. A tap plays a surah, and first downloads it when it isn't on the phone. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SurahListScreen(
@@ -72,8 +73,9 @@ fun SurahListScreen(
     uiState: SurahListUiState,
     openSurah: Int?,
     onReciterChange: (Reciter) -> Unit,
-    onLanguageSwitch: () -> Unit,
+    onLanguageChange: (String) -> Unit,
     onPlay: (Surah) -> Unit,
+    onDownloadAndPlay: (Surah) -> Unit,
     onPause: () -> Unit,
     onDownload: (Surah) -> Unit,
     onCancelDownload: (Surah) -> Unit,
@@ -111,7 +113,7 @@ fun SurahListScreen(
                     hasLargeLetters = hasLargeLetters,
                     modifier = Modifier.weight(1f),
                 )
-                MainMenu(onLanguageSwitch, onManageDownloads)
+                MainMenu(onLanguageChange, onManageDownloads)
             }
         },
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
@@ -166,9 +168,10 @@ fun SurahListScreen(
                     hasLargeLetters = hasLargeLetters,
                     shapes = joinedShapes(index, surahs.size),
                     onClick = {
-                        if (download == DownloadState.Ready) onPlay(surah) else onDownload(surah)
+                        if (download == DownloadState.Ready) onPlay(surah) else onDownloadAndPlay(surah)
                     },
                     onPause = onPause,
+                    onDownload = { onDownload(surah) },
                     onCancelDownload = { onCancelDownload(surah) },
                 )
             }
@@ -218,9 +221,10 @@ private fun ContinueCard(
 
 /** What is rarely needed. The app looks and speaks like the phone until the user changes it. */
 @Composable
-private fun MainMenu(onLanguageSwitch: () -> Unit, onManageDownloads: () -> Unit) {
+private fun MainMenu(onLanguageChange: (String) -> Unit, onManageDownloads: () -> Unit) {
     val context = LocalContext.current
     var isOpen by rememberSaveable { mutableStateOf(false) }
+    var isChoosingLanguage by rememberSaveable { mutableStateOf(false) }
     var isChoosingTheme by rememberSaveable { mutableStateOf(false) }
     Box {
         FilledTonalIconButton(
@@ -234,7 +238,7 @@ private fun MainMenu(onLanguageSwitch: () -> Unit, onManageDownloads: () -> Unit
             expanded = isOpen,
             onDismissRequest = { isOpen = false },
             shape = SingleShape,
-            containerColor = MaterialTheme.colorScheme.surfaceBright, // The list has this color too
+            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
         ) {
             val item = @Composable { icon: Int, text: Int, onClick: () -> Unit ->
                 DropdownMenuItem(
@@ -249,12 +253,13 @@ private fun MainMenu(onLanguageSwitch: () -> Unit, onManageDownloads: () -> Unit
                     leadingIcon = { Icon(painterResource(icon), contentDescription = null) },
                 )
             }
-            item(R.drawable.ic_language, R.string.other_language_name, onLanguageSwitch)
+            item(R.drawable.ic_language, R.string.language) { isChoosingLanguage = true }
             item(R.drawable.ic_brightness, R.string.theme) { isChoosingTheme = true }
             item(R.drawable.ic_download, R.string.downloads, onManageDownloads)
             item(R.drawable.ic_mail, R.string.contact_us, context::writeToDeveloper)
         }
     }
+    if (isChoosingLanguage) LanguageSheet(onLanguageChange, onDismiss = { isChoosingLanguage = false })
     if (isChoosingTheme) ThemeSheet(onDismiss = { isChoosingTheme = false })
 }
 
@@ -310,6 +315,7 @@ private fun SurahItem(
     shapes: ListItemShapes,
     onClick: () -> Unit,
     onPause: () -> Unit,
+    onDownload: () -> Unit,
     onCancelDownload: () -> Unit,
 ) {
     val isReady = download == DownloadState.Ready
@@ -336,7 +342,7 @@ private fun SurahItem(
         trailingContent = {
             when (download) {
                 DownloadState.Missing, is DownloadState.Failed ->
-                    DownloadSize(surah.downloadBytes.takeIf { !hasLargeLetters })
+                    DownloadButton(surah.downloadBytes.takeIf { !hasLargeLetters }, onDownload)
                 is DownloadState.Downloading -> CancelButton(download.progress, onCancelDownload)
                 DownloadState.Ready ->
                     PlaySign(isPlaying, onPause, 48.dp, MaterialTheme.colorScheme.secondaryContainer)
@@ -383,15 +389,19 @@ private fun SurahNumber(number: Int, isReady: Boolean, hasLargeLetters: Boolean)
     }
 }
 
+/** Only downloads the surah, for later. The rest of the row also plays it. */
 @Composable
-private fun DownloadSize(bytes: Long?) {
+private fun DownloadButton(bytes: Long?, onDownload: () -> Unit) {
     Row(
         modifier = Modifier.padding(end = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         bytes?.let { Text(megabytes(it), style = MaterialTheme.typography.bodyMedium) }
-        Icon(painterResource(R.drawable.ic_download), stringResource(R.string.download))
+        // It reaches over the space around the picture, so that large letters keep their room
+        IconButton(onClick = onDownload, modifier = Modifier.size(24.dp).requiredSize(48.dp)) {
+            Icon(painterResource(R.drawable.ic_download), stringResource(R.string.download))
+        }
     }
 }
 
@@ -447,9 +457,10 @@ private fun SurahListPreview() {
             uiState = SurahListUiState(reciters.first(), surahs, DownloadState.Missing, 1, 5),
             openSurah = null,
             onReciterChange = {},
-            onLanguageSwitch = {},
+            onLanguageChange = {},
             onPlay = {},
             onPause = {},
+            onDownloadAndPlay = {},
             onDownload = {},
             onCancelDownload = {},
             onCancelDownloadOfAll = {},

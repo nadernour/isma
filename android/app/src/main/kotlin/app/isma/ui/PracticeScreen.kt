@@ -29,11 +29,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.keepScreenOn
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -42,6 +44,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.max
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import app.isma.R
@@ -85,9 +89,15 @@ fun PracticeScreen(
     onBack: (() -> Unit)?,
     viewModel: PracticeViewModel = viewModel(factory = PracticeViewModel.Factory),
 ) {
+    val language = stringResource(R.string.language_code)
+    LaunchedEffect(language) { viewModel.setLanguage(language) }
     LaunchedEffect(surah, playRequest) {
         if (playRequest == FOLLOWS_PLAYER) viewModel.follow(surah) else viewModel.open(surah, play = playRequest > 0)
     }
+    // Not at the first start, when the surah is just being opened
+    var wasLeft by remember { mutableStateOf(false) }
+    LifecycleEventEffect(Lifecycle.Event.ON_STOP) { wasLeft = true }
+    LifecycleEventEffect(Lifecycle.Event.ON_START) { if (wasLeft) viewModel.restore() }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     PracticeScreen(
@@ -119,7 +129,9 @@ internal fun PracticeScreen(
     onGoToVerse: (Int) -> Unit,
     onRepeatsSurahChange: (Boolean) -> Unit,
 ) {
-    BoxWithConstraints {
+    // Whoever reads along doesn't touch the phone, which would turn its screen off
+    val screen = if (uiState?.player?.isPlaying == true) Modifier.keepScreenOn() else Modifier
+    BoxWithConstraints(screen) {
         val fontScale = LocalDensity.current.fontScale
         val isWide = maxWidth > maxHeight
         // Letters that are very large for this screen need another layout
@@ -322,10 +334,7 @@ private fun PracticeChoices(
     if (isChangingRepetition) {
         RepetitionSheet(
             initial = repetition,
-            range = when (uiState.verses) {
-                1..surah.verseCount -> stringResource(R.string.whole_surah)
-                else -> versesName(uiState.verses)
-            },
+            repeatRange = repeatRange(uiState.verses, surah.verseCount),
             onChange = onRepetitionChange,
             onDismiss = { isChangingRepetition = false },
         )
@@ -373,6 +382,13 @@ private fun rangeName(verses: IntRange, verseCount: Int): String = when {
     verses == 1..verseCount -> stringResource(R.string.whole_surah)
     verses.first == verses.last -> stringResource(R.string.number, verses.first)
     else -> stringResource(R.string.range, verses.first, verses.last)
+}
+
+@Composable
+private fun repeatRange(verses: IntRange, verseCount: Int): String = when {
+    verses == 1..verseCount -> stringResource(R.string.repeat_whole_surah)
+    verses.first == verses.last -> stringResource(R.string.repeat_verse, verses.first)
+    else -> stringResource(R.string.repeat_verses, verses.first, verses.last)
 }
 
 @Composable

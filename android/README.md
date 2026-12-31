@@ -23,7 +23,7 @@ Run it from this folder:
 | `python3 tools/dev.py check` | Tests and checks the code without a device |
 | `python3 tools/dev.py test` | Tests the app on all the emulators at the same time |
 | `python3 tools/dev.py test android7 tablet` | Tests it on some of them |
-| `python3 tools/dev.py screenshots` | Takes pictures of every screen, in English and Arabic, light and dark, into `build/screenshots` |
+| `python3 tools/dev.py screenshots` | Takes pictures of every screen, in English, Arabic and Indonesian, light and dark, into `build/screenshots` |
 
 The devices are `android7`, `android10`, `android13`, `android17`, `tablet`, and `phone` for a real one. The tests remove the app from the device together with its downloads, so don't run them on your own phone.
 
@@ -45,9 +45,9 @@ Everything is in `app/src/main/kotlin/app/isma`:
 | `playback` | Plays the phrases in a Media3 service, also with the screen off and in the car. |
 | `ui` | The screens, written with Jetpack Compose and Material 3. |
 
-`AppContainer` connects them, `AppLanguage` switches between Arabic and English, and `AppTheme` between light and dark.
+`AppContainer` connects them, `AppLanguage` switches between Arabic, English and Indonesian, and `AppTheme` between light, dark and black.
 
-`QuranText` reads the texts and the words of every phrase from the assets. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
+`QuranText` reads the texts and the words of every phrase from the assets. `TranslationFile` reads a translation with its footnotes. Many of them only refer to another verse, like "See footnote to 2:19.", so the app shows that verse too, with the footnote that is meant. Every language says this in its own words, so a new one needs its own small subclass. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
 
 Every surah is one Opus file with his whole recitation, and `phrases.txt` tells where each phrase is in it. The player plays every phrase as a clip of that file. In the listening mode a clip ends exactly where the next one starts, so his recitation is not interrupted. To practise, a clip is twice as long as he recites, so "Listen" and "Repeat" are the two halves of it. The recording goes on in the second half, so `TurnRenderer` silences that in the sound itself, exactly to the sample. `SoundTest` records what reaches the speaker and checks both.
 
@@ -55,7 +55,7 @@ The playlist has every phrase once. To repeat a verse, `Repeater` jumps back jus
 
 ## The names of the app
 
-| | English | Arabic |
+| | English and Indonesian | Arabic |
 | --- | --- | --- |
 | On the phone (`app_name` in `strings.xml`) | Isma Raddid | اسمع ردد |
 | In the store | Quran Listen & Repeat | القرآن اسمع ردد |
