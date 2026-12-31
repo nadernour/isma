@@ -182,7 +182,7 @@ class Repeater(
         showRounds(range)
     }
 
-    /** The screen counts what is repeated next: each part of a long verse, or else the verse. */
+    /** The screen counts what is repeated next: each part, if the verse has several, or else the verse. */
     private fun showRounds(rangeRound: Int = player.rangeRound) {
         val verse = verseAround(player.currentMediaItemIndex)
         val countsParts = verse.first < verse.last && repetition.partRounds > 1

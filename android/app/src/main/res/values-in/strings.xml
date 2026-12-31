@@ -62,7 +62,7 @@
     <string name="listen_only">Dengar saja</string>
     <string name="listen">Dengarkan</string>
     <string name="your_turn">Ulangi</string>
-    <string name="round">%1$d dari %2$d</string>
+    <string name="round">Kali ke-%1$d dari %2$d</string>
     <string name="basmala">Basmalah</string>
     <string name="verse">Ayat %1$d</string>
     <string name="verses">Ayat %1$d–%2$d</string>
@@ -86,25 +86,14 @@
     <string name="on">Aktif</string>
     <string name="off">Nonaktif</string>
     <string name="whole_surah">Seluruh surah</string>
-    <string name="repeat">Pengulangan</string>
-    <string name="each_part">Setiap bagian ayat panjang</string>
-    <string name="each_verse">Setiap ayat</string>
-    <string name="repeat_each_verse">Ulangi tiap ayat</string>
-    <string name="without_end">Tanpa henti</string>
-    <string name="verse_without_end">Anda mengulangi setiap ayat sampai menekan Berikutnya.</string>
-    <string name="range_without_end">Lalu semuanya dimulai lagi sampai Anda menghentikannya.</string>
-    <string name="less">%1$s: kurangi</string>
-    <string name="more">%1$s: tambah</string>
+    <string name="more_options">Opsi lainnya</string>
+    <string name="each_part">Ulangi setiap bagian ayat</string>
+    <string name="repeat_each_verse">Ulangi setiap ayat</string>
+    <string name="repeat_whole_surah">Ulangi seluruh surah</string>
+    <string name="repeat_verse">Ulangi ayat %1$d</string>
+    <string name="repeat_verses">Ulangi ayat %1$d–%2$d</string>
+    <string name="without_end">Tanpa batas</string>
     <plurals name="times">
         <item quantity="other">%1$d kali</item>
-    </plurals>
-    <plurals name="practise_each_part">
-        <item quantity="other">Dalam ayat panjang, Anda mengulangi setiap bagian %1$d kali.</item>
-    </plurals>
-    <plurals name="practise_each_verse">
-        <item quantity="other">Anda mengulangi setiap ayat %1$d kali.</item>
-    </plurals>
-    <plurals name="practise_range">
-        <item quantity="other">Semuanya dilakukan %1$d kali.</item>
     </plurals>
 </resources>
