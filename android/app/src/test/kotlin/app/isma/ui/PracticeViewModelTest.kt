@@ -138,6 +138,10 @@ private class FakePracticePlayer : PracticePlayer {
         calls += "open $surah" + if (play) " and play" else ""
     }
 
+    override suspend fun restore() {
+        calls += "restore"
+    }
+
     override suspend fun reload(surah: Int, keepPlaying: Boolean) {
         calls += "reload $surah" + if (keepPlaying) " and keep playing" else ""
     }
