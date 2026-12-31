@@ -22,7 +22,7 @@ android {
         minSdk = 24
         // Android 17 can silence apps that target it while they play in the background
         targetSdk = 36
-        versionCode = 2
+        versionCode = 3
         versionName = "1.1"
         testInstrumentationRunner = "app.isma.IsmaTestRunner"
 

@@ -55,12 +55,12 @@ The playlist has every phrase once. To repeat a verse, `Repeater` jumps back jus
 
 ## The names of the app
 
-| | English and Indonesian | Arabic |
-| --- | --- | --- |
-| On the phone (`app_name` in `strings.xml`) | Isma Raddid | اسمع ردد |
-| In the store | Quran Listen & Repeat | القرآن اسمع ردد |
+| | English | Arabic | Indonesian |
+| --- | --- | --- | --- |
+| On the phone (`app_name` in `strings.xml`) | Isma Raddid | اسمع ردد | Isma Raddid |
+| In the store | Isma Raddid: Memorize Quran | اسمع ردد: حفظ القرآن الكريم | Isma Raddid: Hafalan Quran |
 
-The project is called Isma, and the package `app.isma`. The package can never change once the app is in the store. The page in the store is in both languages, and says that the app is for people who speak Arabic and for people who don't.
+The project is called Isma, and the package `app.isma`. The package can never change once the app is in the store. The page in the store is in all three languages, and says that the app is for people who speak Arabic and for people who don't.
 
 ## Adding a reciter
 
