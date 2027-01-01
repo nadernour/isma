@@ -68,15 +68,16 @@ class PracticeLibrary(
     }
 
     /**
-     * Returns the phrases of the next downloaded surah, or none if the practice ends with the surah
-     * of [phrase]. It ends there when the user practises only some of its verses.
+     * Returns the phrases of the next surah, or none if the practice ends with the surah of
+     * [phrase]. It ends there when the user practises only some of its verses, or hasn't downloaded
+     * the next surah. A later one would be a jump, such as from al-Baqarah to al-Ikhlas.
      */
     suspend fun phrasesOfNextSurah(phrase: Phrase): List<MediaItem> {
         val reciter = reciter(phrase.reciter)
         val isWholeSurah =
             practice(reciter, phrase.surah).verses == 1..surah(reciter, phrase.surah).verseCount
-        val next = downloadedSurahs(reciter).firstOrNull { it > phrase.surah }
-        if (!isWholeSurah || next == null) return emptyList()
+        val next = phrase.surah + 1
+        if (!isWholeSurah || next !in downloadedSurahs(reciter)) return emptyList()
         return items(practisedPhrases(reciter, next, practice(reciter, next)), reciter)
     }
 

@@ -345,6 +345,26 @@ class PlaybackTest {
     }
 
     @Test
+    fun practiceStopsBeforeAMissingSurah() = stopsBeforeAMissingSurah(isListening = false)
+
+    @Test
+    fun listeningStopsBeforeAMissingSurah() = stopsBeforeAMissingSurah(isListening = true)
+
+    private fun stopsBeforeAMissingSurah(isListening: Boolean) = practise { states, _ ->
+        downloadTestSurah(NEXT_SURAH + 1)
+        practice.setListening(isListening)
+        player.reload(TEST_SURAH)
+        states.first { it.isListening == isListening && it.phrase.index == 0 }
+
+        player.playOrPause()
+        states.first { it.isPlaying && it.phrase.index == 1 }
+
+        val end = states.first { !it.isPlaying || it.phrase.surah != TEST_SURAH }
+        assertEquals(TEST_SURAH, end.phrase.surah)
+        assertEquals(0, end.phrase.index)
+    }
+
+    @Test
     fun missingSurahDoesNotBreakThePlayer() = practise { states, _ ->
         player.reload(NEXT_SURAH)
         player.state.first { it == null }
