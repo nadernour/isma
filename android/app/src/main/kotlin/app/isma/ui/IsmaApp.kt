@@ -81,6 +81,7 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
     // Whoever left the app during the download isn't surprised by its sound
     var playsAwaited by rememberSaveable(uiState.reciter.id) { mutableStateOf(false) }
     var isManagingDownloads by rememberSaveable { mutableStateOf(false) }
+    var isReadingAbout by rememberSaveable { mutableStateOf(false) }
     // The player goes on to the next surah by itself, also while this screen is closed
     var lastSurah by rememberSaveable(uiState.reciter.id) { mutableStateOf(uiState.lastSurah) }
     if (lastSurah != uiState.lastSurah) {
@@ -114,6 +115,9 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
                 onBack = { isManagingDownloads = false },
                 modifier = modifier,
             )
+        } else if (isReadingAbout) {
+            BackHandler { isReadingAbout = false }
+            AboutScreen(onBack = { isReadingAbout = false }, modifier = modifier)
         } else {
             SurahListScreen(
                 reciters = reciters,
@@ -151,6 +155,10 @@ private fun IsmaApp(uiState: SurahListUiState, viewModel: SurahListViewModel) {
                 onManageDownloads = {
                     awaitedSurah = null
                     isManagingDownloads = true
+                },
+                onAbout = {
+                    awaitedSurah = null
+                    isReadingAbout = true
                 },
                 modifier = modifier,
                 listState = listState,

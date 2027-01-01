@@ -95,6 +95,14 @@ class Steps(private val compose: ComposeTestRule, private val context: Context =
         waitFor(hasContentDescription(text(R.string.back)))
     }
 
+    fun openAbout() {
+        waitForText(testReciter.name)
+        press(R.string.menu)
+        waitForText(R.string.about)
+        compose.onNodeWithText(text(R.string.about)).performClick()
+        waitForText(R.string.about_text)
+    }
+
     /** A sheet has a window of its own, and the list of surahs behind it has numbers too. */
     private val isInSheet = hasAnyAncestor(hasAnyDescendant(hasText(text(R.string.which_verses)))) or
         hasAnyAncestor(hasAnyDescendant(hasText(text(R.string.go_to_verse)) and !hasClickAction()))

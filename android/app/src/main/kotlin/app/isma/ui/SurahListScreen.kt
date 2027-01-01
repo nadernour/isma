@@ -47,7 +47,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -63,7 +62,6 @@ import app.isma.data.DownloadState
 import app.isma.data.Reciter
 import app.isma.data.Surah
 import app.isma.data.reciters
-import app.isma.writeToDeveloper
 
 /** Lists all surahs. A tap plays a surah, and first downloads it when it isn't on the phone. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -83,6 +81,7 @@ fun SurahListScreen(
     onDownloadAllAgain: () -> Unit,
     onCloseFailedDownload: () -> Unit,
     onManageDownloads: () -> Unit,
+    onAbout: () -> Unit,
     modifier: Modifier = Modifier,
     listState: LazyListState = rememberLazyListState(),
 ) = BoxWithConstraints(modifier) {
@@ -113,7 +112,7 @@ fun SurahListScreen(
                     hasLargeLetters = hasLargeLetters,
                     modifier = Modifier.weight(1f),
                 )
-                MainMenu(onLanguageChange, onManageDownloads)
+                MainMenu(onLanguageChange, onManageDownloads, onAbout)
             }
         },
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
@@ -221,8 +220,7 @@ private fun ContinueCard(
 
 /** What is rarely needed. The app looks and speaks like the phone until the user changes it. */
 @Composable
-private fun MainMenu(onLanguageChange: (String) -> Unit, onManageDownloads: () -> Unit) {
-    val context = LocalContext.current
+private fun MainMenu(onLanguageChange: (String) -> Unit, onManageDownloads: () -> Unit, onAbout: () -> Unit) {
     var isOpen by rememberSaveable { mutableStateOf(false) }
     var isChoosingLanguage by rememberSaveable { mutableStateOf(false) }
     var isChoosingTheme by rememberSaveable { mutableStateOf(false) }
@@ -256,7 +254,7 @@ private fun MainMenu(onLanguageChange: (String) -> Unit, onManageDownloads: () -
             item(R.drawable.ic_language, R.string.language) { isChoosingLanguage = true }
             item(R.drawable.ic_brightness, R.string.theme) { isChoosingTheme = true }
             item(R.drawable.ic_download, R.string.downloads, onManageDownloads)
-            item(R.drawable.ic_mail, R.string.contact_us, context::writeToDeveloper)
+            item(R.drawable.ic_info, R.string.about, onAbout)
         }
     }
     if (isChoosingLanguage) LanguageSheet(onLanguageChange, onDismiss = { isChoosingLanguage = false })
@@ -467,6 +465,7 @@ private fun SurahListPreview() {
             onDownloadAllAgain = {},
             onCloseFailedDownload = {},
             onManageDownloads = {},
+            onAbout = {},
         )
     }
 }

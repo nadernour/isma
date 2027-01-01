@@ -58,6 +58,7 @@ class ReciterTest {
                 onDownloadAllAgain = {},
                 onCloseFailedDownload = {},
                 onManageDownloads = {},
+                onAbout = {},
             )
         }
 }

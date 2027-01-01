@@ -49,6 +49,7 @@ import app.isma.data.SurahText
 import app.isma.data.reciters
 import app.isma.data.surahs
 import app.isma.playback.PlayerState
+import app.isma.ui.AboutScreen
 import app.isma.ui.IsmaTheme
 import app.isma.ui.PracticeScreen
 import app.isma.ui.PracticeUiState
@@ -97,6 +98,7 @@ class ScreenLayoutTest {
     private var look by mutableStateOf(Look(360, 640, 1f, "en"))
     private lateinit var density: Density
     private var isShowingList = false
+    private var isShowingAbout = false
 
     /** al-Baqarah 282 with a range of three digits has the longest texts. */
     private val phrase = Phrase(reciters.first().id, 2, 0, 282..282, 4, 17, 0, 10_000, 11_000, File(""))
@@ -167,6 +169,18 @@ class ScreenLayoutTest {
         }
     }
 
+    @Test
+    fun wordsAboutTheAppAreNeverBroken() {
+        isShowingAbout = true
+        show()
+        val sizes = listOf(Triple(320, 693, 2f), Triple(320, 640, 1.3f), Triple(360, 740, 2f), Triple(412, 915, 1f))
+        for ((width, height, scale) in sizes) for (language in listOf("en", "ar", "id")) {
+            look = Look(width, height, scale, language)
+            compose.waitForIdle()
+            checkNoWordIsBroken()
+        }
+    }
+
     private fun checkLargeLetters(width: Int, height: Int, fontScale: Float, minRoom: Int = 130) {
         show()
         for (language in listOf("en", "ar", "id")) for (isListening in listOf(false, true)) {
@@ -207,7 +221,7 @@ class ScreenLayoutTest {
             assertTrue(widest <= node.size.width + 1, "$look: “$text” is cut off")
             for (line in 0..<layout.lineCount - 1) {
                 val end = layout.getLineEnd(line)
-                val isBetweenWords = text[end - 1] in " -\u00A0" || text[end].isWhitespace()
+                val isBetweenWords = text[end - 1] in " -/\u00A0" || text[end].isWhitespace()
                 assertTrue(isBetweenWords, "$look: “$text” is broken after “${text.take(end)}”")
             }
         }
@@ -246,7 +260,13 @@ class ScreenLayoutTest {
             ) {
                 density = LocalDensity.current
                 DeviceConfigurationOverride(DeviceConfigurationOverride.WindowInsets(systemBars())) {
-                    IsmaTheme { if (isShowingList) SurahList() else Practice(text) }
+                    IsmaTheme {
+                        when {
+                            isShowingList -> SurahList()
+                            isShowingAbout -> AboutScreen(onBack = {})
+                            else -> Practice(text)
+                        }
+                    }
                 }
             }
         }
@@ -293,6 +313,7 @@ class ScreenLayoutTest {
             onDownloadAllAgain = {},
             onCloseFailedDownload = {},
             onManageDownloads = {},
+            onAbout = {},
         )
     }
 

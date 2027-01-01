@@ -49,7 +49,6 @@
     <string name="theme_black">أسود</string>
     <string name="downloads">التنزيلات</string>
     <string name="no_downloads">لا توجد تنزيلات</string>
-    <string name="contact_us">تواصل معنا</string>
     <string name="download_all">تنزيل الكل</string>
     <string name="download_all_question">تنزيل كل السور؟</string>
     <string name="download_all_explanation">الحجم نحو %1$s، ويُفضَّل استخدام الواي فاي. بعد ذلك يعمل كل شيء بدون إنترنت.</string>
@@ -110,4 +109,22 @@
         <item quantity="many">%1$d مرة</item>
         <item quantity="other">%1$d مرة</item>
     </plurals>
+
+    <!-- About the app -->
+    <string name="about">حول التطبيق</string>
+    <string name="about_verse_place">القيامة ١٨</string>
+    <string name="about_text">استمع إلى مقطع من تلاوة أحد كبار القراء، ثم ردده في الصمت الذي يليه. كرر كل آية بقدر ما تحتاج. مجاني، بلا إعلانات وبلا حساب.</string>
+    <string name="contact_us">تواصل معنا</string>
+    <string name="contact_us_for">سؤال أو اقتراح أو خطأ</string>
+    <string name="project">المشروع على GitHub</string>
+    <string name="project_for">اطلع على طريقة صنع التطبيق</string>
+    <string name="sources">المصادر</string>
+    <string name="source_arabic">النص العربي</string>
+    <string name="source_english">المعاني بالإنجليزية</string>
+    <string name="source_indonesian">المعاني بالإندونيسية</string>
+    <string name="source_font">خط المصحف</string>
+    <string name="tanzil">مشروع تنزيل</string>
+    <string name="king_fahd_complex">مجمع الملك فهد، إصدار وزارة الشؤون الدينية الإندونيسية</string>
+    <string name="version">الإصدار %1$s</string>
+    <string name="no_browser">لا يوجد على هذا الهاتف تطبيق يفتح هذه الصفحة.</string>
 </resources>

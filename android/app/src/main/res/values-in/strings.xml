@@ -40,7 +40,6 @@
     <string name="theme_black">Hitam</string>
     <string name="downloads">Unduhan</string>
     <string name="no_downloads">Belum ada unduhan</string>
-    <string name="contact_us">Hubungi kami</string>
     <string name="download_all">Unduh semua</string>
     <string name="download_all_question">Unduh semua surah?</string>
     <string name="download_all_explanation">Ukurannya sekitar %1$s. Sebaiknya gunakan Wi-Fi. Setelah itu, semuanya berfungsi tanpa internet.</string>
@@ -96,4 +95,23 @@
     <plurals name="times">
         <item quantity="other">%1$d kali</item>
     </plurals>
+
+    <!-- About the app -->
+    <string name="about">Tentang aplikasi</string>
+    <string name="about_verse_meaning">Apabila Kami telah selesai membacakannya maka ikutilah bacaannya itu.</string>
+    <string name="about_verse_place">Al-Qiyamah 75:18</string>
+    <string name="about_text">Dengarkan satu bagian ayat dari qari ternama, lalu ulangi dalam jeda setelahnya. Ulangi setiap ayat sebanyak yang Anda perlukan. Gratis, tanpa iklan dan tanpa akun.</string>
+    <string name="contact_us">Hubungi kami</string>
+    <string name="contact_us_for">Pertanyaan, saran, atau kesalahan</string>
+    <string name="project">Proyek di GitHub</string>
+    <string name="project_for">Lihat cara aplikasi ini dibuat</string>
+    <string name="sources">Sumber</string>
+    <string name="source_arabic">Teks Arab</string>
+    <string name="source_english">Terjemahan Inggris</string>
+    <string name="source_indonesian">Terjemahan Indonesia</string>
+    <string name="source_font">Font Al-Quran</string>
+    <string name="tanzil">Tanzil Project</string>
+    <string name="king_fahd_complex">Kompleks Raja Fahd, diterbitkan oleh Kementerian Agama RI</string>
+    <string name="version">Versi %1$s</string>
+    <string name="no_browser">Tidak ada aplikasi di ponsel ini yang dapat membuka halaman ini.</string>
 </resources>

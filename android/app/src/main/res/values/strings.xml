@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Isma Raddid</string>
     <!-- The language of these texts, see AppLanguage.kt -->
     <string name="language_code">en</string>
@@ -44,7 +44,6 @@
     <string name="theme_black">Black</string>
     <string name="downloads">Downloads</string>
     <string name="no_downloads">Nothing downloaded</string>
-    <string name="contact_us">Contact us</string>
     <string name="download_all">Download all</string>
     <string name="download_all_question">Download all surahs?</string>
     <string name="download_all_explanation">This is about %1$s. Wi-Fi is best. After that, everything works without internet.</string>
@@ -101,4 +100,28 @@
         <item quantity="one">Once</item>
         <item quantity="other">%1$d times</item>
     </plurals>
+
+    <!-- About the app -->
+    <string name="about">About the app</string>
+    <string name="about_basmala" translatable="false">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</string>
+    <string name="about_verse" translatable="false">فَإِذَا قَرَأْنَـٰهُ فَٱتَّبِعْ قُرْءَانَهُۥ</string>
+    <!-- Arabic shows only the verse -->
+    <string name="about_verse_meaning" tools:ignore="MissingTranslation">So when We have recited it [through Gabriel], then follow its recitation.</string>
+    <string name="about_verse_place">Al-Qiyamah 75:18</string>
+    <string name="about_text">Listen to a phrase from a great reciter, then recite it back in the silence that follows. Repeat every verse as often as you need. Free, without ads and without an account.</string>
+    <string name="contact_us">Contact us</string>
+    <string name="contact_us_for">Questions, ideas or a mistake</string>
+    <string name="project">The project on GitHub</string>
+    <string name="project_for">See how the app is made</string>
+    <string name="sources">Sources</string>
+    <string name="source_arabic">Arabic text</string>
+    <string name="source_english">Meaning in English</string>
+    <string name="source_indonesian">Meaning in Indonesian</string>
+    <string name="source_font">Quran font</string>
+    <string name="tanzil">Tanzil Project</string>
+    <string name="saheeh_international" translatable="false">Saheeh International</string>
+    <string name="king_fahd_complex">King Fahd Complex, issued by the Indonesian Ministry of Religious Affairs</string>
+    <string name="amiri_quran" translatable="false">Amiri Quran</string>
+    <string name="version">Version %1$s</string>
+    <string name="no_browser">No app on this phone can open this page.</string>
 </resources>

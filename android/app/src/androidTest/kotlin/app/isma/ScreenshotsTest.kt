@@ -8,6 +8,8 @@ import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
@@ -125,6 +127,11 @@ class ScreenshotsTest {
             takePicture("$name-11-continue")
             steps.openDownloads()
             takePicture("$name-12-downloads")
+            Espresso.pressBack()
+            steps.openAbout()
+            takePicture("$name-13-about")
+            compose.onNodeWithText(steps.text(R.string.about_text)).performTouchInput { swipeUp(endY = -5_000f) }
+            takePicture("$name-14-sources")
         }
     }
 
