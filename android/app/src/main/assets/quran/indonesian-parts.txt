@@ -1,3 +1,6770 @@
 # Which part of the Indonesian translation belongs to which part of a verse. english-parts.txt explains the lines and the rules.
 # Made for the translation version 1.0.1. Its words are never changed here, only split.
 #
+2|2|4|padanya;
+2|2|5|petunjuk bagi
+2|5|5|dan merekalah
+2|7|6|dan penglihatan
+2|7|9|Dan bagi mereka
+2|10|6|dan bagi mereka
+2|13|12|Ingatlah, sesungguhnya
+2|14|6|Dan bila mereka kembali
+2|14|11|"Sesungguhnya kami
+2|17|5|maka setelah
+2|17|12|dan membiarkan
+2|19|8|mereka menyumbat
+2|19|10|-|other word order
+2|19|12|karena (mendengar
+2|19|16|Dan Allah
+2|20|9|dan bila gelap
+2|20|13|Jikalau Allah
+2|20|19|Sesungguhnya Allah
+2|22|7|dan Dia menurunkan
+2|22|8|air (hujan)
+2|22|11|lalu Dia menghasilkan
+2|22|17|karena itu, janganlah
+2|22|21|padahal kamu
+2|23|8|buatlah satu
+2|23|12|dan ajaklah
+2|23|14|selain Allah,
+2|24|11|yang disediakan
+2|25|12|Setiap mereka
+2|25|24|Mereka diberi buah-buahan
+2|25|27|dan untuk mereka
+2|25|31|dan mereka kekal
+2|26|11|Adapun orang-orang
+2|26|19|tetapi mereka
+2|26|28|Dengan perumpamaan
+2|26|34|Dan tidak ada
+2|27|7|dan memutuskan
+2|27|14|dan membuat
+2|27|17|Mereka itulah
+2|28|6|kemudian kamu dimatikan
+2|29|8|dan Dia berkehendak
+2|29|12|lalu dijadikan-Nya
+2|29|15|Dan Dia Maha
+2|30|9|Mereka berkata,
+2|30|15|dan menumpahkan
+2|30|22|Tuhan berfirman,
+2|31|4|kemudian mengemukakannya
+2|31|8|lalu berfirman,
+2|31|10|nama benda-benda
+2|32|8|sesungguhnya Engkau-lah
+2|33|4|Maka setelah
+2|33|7|Allah berfirman, "Bukankah
+2|33|11|bahwa sesungguhnya
+2|33|16|dan mengetahui
+2|35|6|dan makanlah
+2|35|9|dimana saja
+2|35|11|dan janganlah
+2|35|15|yang menyebabkan
+2|36|7|dan Kami berfirman,
+2|36|12|dan bagi kamu
+2|37|7|Sesungguhnya Allah
+2|38|4|Kemudian jika
+2|38|8|maka barang siapa
+2|39|7|mereka kekal
+2|40|7|dan penuhilah
+2|40|9|niscaya Aku
+2|40|11|dan hanya
+2|41|6|dan janganlah kamu menjadi
+2|41|10|kepadanya,
+2|41|11|dan janganlah kamu menukarkan
+2|41|16|dan hanya
+2|44|8|Maka tidaklah
+2|45|3|Dan sesungguhnya
+2|46|5|dan bahwa
+2|48|8|dan (begitu
+2|48|12|-|its "not" is in the part before
+2|49|8|mereka menyembelih
+2|49|12|Dan pada yang
+2|54|10|maka bertobatlah
+2|54|11|kepada Tuhan
+2|54|13|dan bunuhlah
+2|54|15|Hal itu
+2|54|22|Sesungguhnya Dia-lah
+2|57|7|Makanlah dari
+2|57|12|Dan tidaklah
+2|57|14|akan tetapi
+2|58|10|dan masukilah
+2|58|13|dan katakanlah,
+2|58|18|Dan kelak
+2|59|8|Sebab itu,
+2|59|13|dari langit,
+2|60|8|Lalu memancarlah
+2|60|13|Sungguh tiap-tiap
+2|60|18|Makan dan minumlah
+2|61|8|Sebab itu,
+2|61|11|agar Dia
+2|61|18|ketimunnya,
+2|61|19|bawang putihnya,
+2|61|22|Musa berkata,
+2|61|30|Pergilah kamu
+2|61|36|Lalu ditimpakanlah
+2|61|44|Hal itu
+2|61|54|Demikian itu
+2|62|7|siapa saja
+2|62|12|dan beramal
+2|62|14|mereka akan menerima
+2|62|16|dari Tuhan
+2|62|18|tidak ada
+2|63|6|(seraya Kami
+2|63|10|dan ingatlah
+2|64|5|maka kalau
+2|67|10|Mereka berkata,
+2|67|13|Musa menjawab,
+2|68|8|Musa menjawab,
+2|68|20|maka kerjakanlah
+2|69|8|Musa menjawab,
+2|70|8|karena sesungguhnya
+2|70|12|dan sesungguhnya
+2|71|16|Mereka berkata,
+2|71|20|Kemudian mereka
+2|72|5|Dan Allah
+2|73|3|Demikianlah Allah
+2|74|11|Padahal diantara
+2|74|18|dan diantaranya
+2|74|25|dan di antaranya
+2|74|32|Dan Allah
+2|75|4|padahal segolongan
+2|75|11|lalu mereka mengubahnya
+2|75|13|setelah mereka
+2|76|6|tetapi apabila
+2|76|11|lalu mereka berkata,
+2|76|12|"Apakah kamu
+2|76|13|apa yang telah
+2|76|17|supaya dengan
+2|76|18|-|other word order
+2|76|21|tidakkah kamu
+2|79|5|lalu dikatakannya,
+2|79|11|(dengan maksud)
+2|79|13|-|other word order
+2|79|15|Maka kecelakaan besarlah
+2|80|7|Katakanlah,
+2|80|12|sehingga Allah
+2|80|16|ataukah kamu
+2|81|1|barang siapa
+2|81|10|mereka kekal
+2|82|7|mereka kekal
+2|83|5|(yaitu) janganlah
+2|83|9|dan berbuat
+2|83|11|kaum kerabat,
+2|83|15|serta ucapkanlah
+2|83|18|dirikanlah salat
+2|83|22|Kemudian, kamu
+2|84|3|(yaitu) kamu
+2|84|6|dan kamu
+2|84|11|kemudian kamu
+2|85|5|dan mengusir
+2|85|7|dari kamu
+2|85|10|kamu bantu
+2|85|12|dengan membuat
+2|85|14|tetapi jika
+2|85|18|padahal mengusir
+2|85|22|Apakah kamu
+2|85|27|Tiadalah balasan
+2|85|38|dan pada hari
+2|85|44|Allah tidak
+2|86|6|maka tidak
+2|87|8|dan telah Kami
+2|87|16|Apakah setiap
+2|87|24|maka beberapa
+2|88|3|Tetapi sebenarnya
+2|89|9|padahal sebelumnya
+2|89|16|maka setelah
+2|89|17|datang kepada mereka apa
+2|89|22|Maka laknat
+2|90|10|bahwa Allah
+2|90|15|kepada siapa
+2|90|20|Karena itu,
+2|90|24|Dan untuk
+2|91|7|mereka berkata,
+2|91|12|Dan mereka kafir
+2|91|15|sedang Al-Qur`ān
+2|91|20|Katakanlah,
+2|93|6|(seraya Kami
+2|93|11|Mereka menjawab,
+2|93|14|Dan telah
+2|93|19|Katakanlah,
+2|94|12|maka inginilah
+2|94|14|jika kamu
+2|95|6|Dan Allah
+2|96|5|bahkan (lebih
+2|96|8|Masing-masing mereka
+2|96|21|Allah Maha
+2|97|11|membenarkan apa
+2|97|12|apa (kitab-kitab)
+2|99|5|dan tak ada
+2|100|6|Bahkan sebagian
+2|101|9|sebagian dari
+2|101|15|kitab Allah ke
+2|101|17|ke belakang
+2|101|19|seolah-olah mereka
+2|102|7|padahal Sulaymān
+2|102|10|hanya setan-setan
+2|102|13|Mereka mengajarkan
+2|102|16|dan apa yang
+2|102|23|sedang keduanya
+2|102|34|Maka mereka
+2|102|42|Dan mereka itu
+2|102|51|Dan mereka mempelajari
+2|102|56|Demi, sesungguhnya
+2|102|66|dan amat
+2|102|71|kalau mereka
+2|103|9|kalau mereka mengetahui.
+2|104|9|Dan bagi
+2|105|16|Dan Allah
+2|105|21|dan Allah
+2|106|11|Tiadakah kamu
+2|107|8|Dan tiada
+2|108|10|Dan barang
+2|109|5|agar mereka
+2|109|11|karena dengki
+2|109|15|setelah nyata
+2|109|21|Maka maafkanlah
+2|109|23|sampai Allah
+2|109|27|Sesungguhnya Allah
+2|110|4|Dan kebaikan
+2|110|12|Sesungguhnya Alah
+2|111|10|Demikian itu
+2|111|12|Katakanlah,
+2|112|1|barang siapa
+2|112|7|maka baginya
+2|112|9|pada sisi
+2|112|11|dan tidak ada
+2|113|6|dan orang-orang Nasrani
+2|113|15|Demikian pula
+2|113|22|Maka Allah
+2|114|13|Mereka itu
+2|114|21|Mereka di dunia
+2|115|3|maka kemana
+2|115|8|Sesungguhnya Allah
+2|116|4|Maha Suci
+2|116|5|bahkan apa
+2|116|11|semua tunduk
+2|117|3|dan bila
+2|118|10|Demikian pula
+2|118|17|hati mereka
+2|118|19|Sesungguhnya Kami
+2|119|5|dan kamu
+2|120|9|Katakanlah,
+2|120|15|Dan sesungguhnya
+2|121|9|Dan barang
+2|123|8|dan tidak akan diterima
+2|123|12|dan tidak akan memberi
+2|123|15|dan tidak (pula)
+2|124|6|Allah berfirman, "Sesungguhnya
+2|124|11|Ibrāhīm berkata,
+2|124|14|Allah berfirman, "Janji-Ku
+2|125|11|Dan telah Kami
+2|125|15|"Bersihkanlah
+2|125|19|yang iktikaf,
+2|126|18|Allah berfirman,
+2|126|28|dan itulah
+2|127|10|sesungguhnya Engkau-lah
+2|128|9|dan tunjukkanlah
+2|128|11|dan terimalah
+2|128|13|Sesungguhnya Engkau-lah
+2|129|12|Sesungguhnya Engkau-lah
+2|130|9|dan sungguh
+2|130|13|dan sesungguhnya
+2|132|5|(Ibrāhīm berkata),
+2|132|11|maka janganlah
+2|133|7|ketika ia
+2|133|14|Mereka menjawab,
+2|133|17|dan Tuhan nenek
+2|133|22|(yaitu) Tuhan
+2|133|24|dan kami
+2|134|4|baginya apa
+2|134|10|dan kamu
+2|135|6|Katakanlah,
+2|135|11|Dan bukanlah
+2|136|10|Ismā`īl,
+2|136|11|Ishāq,
+2|136|13|dan anak
+2|136|14|dan apa yang diberikan
+2|136|18|serta apa
+2|136|21|dari Tuhan-nya.
+2|136|23|Kami tidak
+2|136|28|dan kami
+2|137|8|dan jika
+2|137|14|Maka Allah
+2|137|16|Dan Dia-lah
+2|138|2|Dan siapakah
+2|138|7|Dan hanya
+2|139|7|bagi kami
+2|139|11|dan hanya
+2|140|12|Katakanlah,
+2|140|17|dan siapakah
+2|140|25|Dan Allah
+2|141|10|dan kamu
+2|142|11|Katakanlah,
+2|142|15|Dia memberi
+2|143|12|Dan Kami tidak
+2|143|27|Dan sungguh
+2|143|35|dan Allah
+2|143|40|Sesungguhnya Allah
+2|144|9|Palingkanlah mukamu
+2|144|14|Dan dimana
+2|144|20|Dan sesungguhnya
+2|144|29|dan Allah
+2|145|10|dan kamu pun
+2|145|14|dan sebagian
+2|145|19|Dan sesungguhnya jika kamu mengikuti
+2|146|7|Dan sesungguhnya
+2|148|4|Maka berlomba-lombalah
+2|148|6|Di mana
+2|148|13|Sesungguhnya Allah
+2|149|8|sesungguhnya ketentuan
+2|149|12|Dan Allah
+2|150|8|Dan dimana
+2|150|14|agar tidak
+2|150|19|kecuali orang-orang
+2|150|22|diantara mereka.
+2|150|23|Maka janganlah
+2|150|26|Dan agar
+2|151|8|dan menyucikan
+2|151|9|dan mengajarkan
+2|151|12|serta mengajarkan
+2|153|6|sesungguhnya Allah
+2|154|8|bahkan (sebenarnya)
+2|155|10|Dan berikanlah
+2|157|6|dan mereka
+2|158|6|Maka barang
+2|158|17|Dan barang
+2|159|8|setelah Kami
+2|159|15|mereka itu
+2|159|16|dilaknati Allah
+2|159|18|dan dilaknati
+2|160|8|dan Aku-lah
+2|162|2|tidak akan
+2|164|8|bahtera yang
+2|164|13|membawa apa
+2|164|16|dan apa yang
+2|164|23|lalu dengan
+2|164|24|-|other word order
+2|164|26|sesudah mati
+2|164|28|dan Dia sebarkan
+2|164|30|segala jenis
+2|164|33|dan pengisaran
+2|164|35|dan awan
+2|164|37|antara langit
+2|164|40|sungguh (terdapat)
+2|165|11|Adapun orang-orang
+2|165|16|Dan jika
+2|167|12|Demikianlah Allah
+2|168|8|dan janganlah
+2|168|12|karena sesungguhnya
+2|169|4|dan mengatakan
+2|170|14|"(Apakah mereka
+2|171|12|Mereka tuli,
+2|172|8|dan bersyukurlah
+2|172|10|jika benar-benar
+2|173|12|Tetapi barang
+2|173|21|Sesungguhnya Allah Maha
+2|174|12|mereka itu
+2|174|13|sebenarnya tidak
+2|174|19|dan Allah
+2|174|24|dan tidak menyucikan
+2|175|7|Maka alangkah
+2|176|6|dan sesungguhnya
+2|177|8|akan tetapi
+2|177|15|malaikat-malaikat,
+2|177|16|kitab-kitab,
+2|177|18|dan memberikan
+2|177|20|yang dicintainya
+2|177|22|kepada kerabatnya,
+2|177|24|anak-anak yatim,
+2|177|28|dan orang-orang yang meminta-minta;
+2|177|29|dan (memerdekakan)
+2|177|31|mendirikan salat,
+2|177|33|dan menunaikan
+2|177|35|dan orang-orang yang menepati
+2|177|39|dan orang-orang yang sabar
+2|177|43|dan dalam
+2|177|45|Mereka itulah
+2|177|48|dan mereka itulah
+2|178|8|orang merdeka dengan
+2|178|14|Maka barang
+2|178|25|Yang demikian
+2|178|30|Barang siapa
+2|180|9|berwasiat untuk
+2|180|13|(ini adalah)
+2|181|10|Sesungguhnya Allah
+2|182|12|Sesungguhnya Allah
+2|184|2|Maka barang
+2|184|13|Dan wajib
+2|184|19|Barang siapa
+2|184|25|Dan berpuasa
+2|184|29|jika kamu
+2|185|12|Karena itu,
+2|185|17|dan barang
+2|185|27|Allah menghendaki
+2|185|35|Dan hendaklah
+2|186|6|Aku mengabulkan
+2|186|11|maka hendaklah
+2|187|7|mereka adalah
+2|187|13|Allah mengetahui
+2|187|23|Maka sekarang
+2|187|30|dan makan
+2|187|42|Kemudian sempurnakanlah
+2|187|47|(tetapi) janganlah
+2|187|53|Itulah larangan
+2|187|58|Demikianlah Allah
+2|188|9|supaya kamu
+2|188|11|dari harta
+2|188|15|padahal kamu
+2|189|3|Katakanlah,
+2|189|8|dan bukanlah
+2|189|19|Dan masuklah
+2|189|23|dan bertakwalah
+2|190|8|karena sesungguhnya
+2|191|7|dan fitnah
+2|191|11|Dan janganlah
+2|191|19|Jika mereka
+2|191|22|Demikanlah balasan
+2|193|8|Jika mereka
+2|194|6|Oleh sebab
+2|194|15|Bertakwalah kepada
+2|195|9|dan berbuat
+2|195|10|karena sesungguhnya
+2|196|4|Jika kamu
+2|196|10|dan jangan
+2|196|17|Jika ada
+2|196|33|Apabila kamu
+2|196|44|Tetapi jika
+2|196|55|Itulah sepuluh
+2|196|58|Demikian itu
+2|196|66|Dan bertakwalah
+2|197|3|barang siapa
+2|197|15|Dan apa
+2|197|21|Berbekallah,
+2|197|26|dan bertakwalah
+2|198|8|Maka apabila
+2|198|12|berzikirlah kepada
+2|198|17|Dan berzikirlah
+2|198|20|dan sesungguhnya
+2|199|8|sesungguhnya Allah
+2|200|10|Maka di
+2|202|5|dan Allah
+2|203|5|Barang siapa
+2|203|17|bagi orang
+2|203|19|Dan bertakwalah
+2|204|8|dan dipersaksikannya
+2|204|14|padahal ia
+2|205|9|dan binatang
+2|205|10|dan Allah
+2|206|8|Maka cukuplah
+2|206|10|Dan sungguh
+2|207|8|dan Allah
+2|208|11|Sesungguhnya setan
+2|210|13|Dan hanya
+2|211|8|Dan barang
+2|212|9|Padahal orang-orang
+2|212|14|Dan Allah
+2|213|4|(Setelah timbul
+2|213|9|dan Allah menurunkan
+2|213|12|dengan benar,
+2|213|13|untuk memberi
+2|213|18|-|no Indonesian words of its own
+2|213|19|Tidaklah berselisih
+2|213|32|Maka Allah
+2|213|42|Dan Allah
+2|214|12|Mereka ditimpa
+2|214|15|serta diguncangkan
+2|214|16|sehingga berkatalah
+2|214|25|Ingatlah, sesungguhnya
+2|215|3|Jawablah, "Apa
+2|215|11|orang-orang miskin,
+2|215|14|Dan apa
+2|216|6|Boleh jadi
+2|216|13|dan boleh
+2|216|20|Allah mengetahui,
+2|217|6|Katakanlah,
+2|217|10|tetapi menghalangi
+2|217|24|Dan berbuat
+2|217|28|Mereka tidak
+2|217|37|Barang siapa
+2|217|45|maka mereka
+2|217|51|dan mereka itulah
+2|217|54|mereka kekal
+2|218|13|dan Allah
+2|219|4|Katakanlah, "Pada
+2|219|10|tetapi dosa
+2|219|14|Dan mereka
+2|219|17|Katakanlah, "Yang
+2|219|19|Demikianlah Allah
+2|220|3|Dan mereka
+2|220|6|Katakalah,
+2|220|10|dan jika
+2|220|13|dan Allah
+2|220|18|Dan jikalau
+2|220|22|Sesungguhnya Allah
+2|221|5|Sesungguhnya wanita
+2|221|12|Dan janganlah kamu menikahkan
+2|221|17|Sesungguhnya budak
+2|221|24|Mereka mengajak
+2|221|28|sedang Allah
+2|221|34|Dan Allah
+2|222|3|Katakanlah,
+2|222|10|dan janganlah
+2|222|14|Apabila mereka
+2|222|21|Sesungguhnya Allah
+2|223|7|Dan kerjakanlah
+2|223|9|dan bertakwalah
+2|223|14|Dan berilah
+2|224|11|Dan Allah
+2|225|11|Dan Allah
+2|226|7|Kemudian jika
+2|228|5|Tidak boleh
+2|228|21|Dan suami-suaminya
+2|228|29|Dan para
+2|228|34|Akan tetapi,
+2|228|37|Dan Allah
+2|229|2|Setelah itu
+2|229|7|bTidak halal
+2|229|15|kecuali kalau
+2|229|18|tidak akan dapat
+2|229|22|Jika kamu
+2|229|34|Itulah hukum-hukum
+2|229|39|Barang siapa
+2|230|11|Kemudian jika suami yang
+2|230|24|Itulah hukum-hukum
+2|231|10|Janganlah kamu rujuki
+2|231|14|Barang siapa
+2|231|20|Janganlah kamu jadikan
+2|231|25|Dan ingatlah
+2|231|37|Dan bertakwalah
+2|232|5|maka janganlah
+2|232|7|kawin lagi
+2|232|14|Itulah yang
+2|232|24|Itu lebih
+2|232|28|Allah mengetahui,
+2|233|10|Dan kewajiban
+2|233|16|Seseorang tidak
+2|233|21|Janganlah seorang
+2|233|29|dan waris
+2|233|33|Apabila keduanya
+2|233|43|Dan jika
+2|233|56|Bertakwalah kamu
+2|234|10|Kemudian apabila
+2|234|21|Allah mengetahui
+2|235|13|Allah mengetahui bahwa
+2|235|17|dalam pada
+2|235|21|kecuali sekadar
+2|235|26|Dan janganlah
+2|235|34|Dan ketahuilah
+2|235|42|dan ketahuilah
+2|236|13|Dan hendaklah
+2|237|10|maka bayarlah
+2|237|13|kecuali jika
+2|237|16|atau dimaafkan
+2|237|22|dan pemaafan
+2|237|26|Dan janganlah
+2|237|30|Sesungguhnya Allah
+2|239|5|Kemudian apabila
+2|239|9|sebagaimana Allah
+2|240|12|Akan tetapi,
+2|240|24|Dan Allah
+2|243|17|Sesungguhnya Allah
+2|245|11|Dan Allah
+2|246|10|yaitu ketika
+2|246|17|supaya kami
+2|246|21|Nabi mereka
+2|246|30|Mereka menjawab,
+2|246|43|Maka tatkala
+2|246|51|Dan Allah
+2|247|10|Mereka menjawab,
+2|247|25|Nabi (mereka)
+2|247|35|Allah memberikan
+2|247|40|Dan Allah
+2|248|13|dan sisa
+2|248|14|dari peninggalan
+2|248|18|dan keluarga
+2|248|22|Sesungguhnya pada
+2|249|4|ia berkata,
+2|249|9|Maka siapa
+2|249|14|Dan barang
+2|249|19|-|other word order
+2|249|24|Kemudian mereka
+2|249|29|Maka tatkala Ṭālūt dan
+2|249|42|Orang-orang yang meyakini
+2|249|57|Dan Allah
+2|250|4|mereka pun
+2|250|9|dan kokohkanlah
+2|251|3|dan (dalam
+2|251|6|kemudian Allah
+2|251|10|dan mengajarkan
+2|251|13|Seandainya Allah
+2|251|21|Tetapi Allah
+2|252|6|dan sesungguhnya
+2|253|6|Di antara
+2|253|13|Dan Kami
+2|253|21|Dan kalau
+2|253|34|akan tetapi
+2|253|36|maka ada
+2|253|42|Seandainya Allah
+2|254|3|belanjakanlah (di
+2|254|6|sebelum datang
+2|254|16|dan tidak ada lagi syafaat.
+2|254|18|Dan orang-orang
+2|255|7|tidak mengantuk
+2|255|12|Kepunyaan-Nya apa
+2|255|19|Tiada yang
+2|255|26|Allah mengetahui
+2|255|32|dan mereka tidak
+2|255|40|Kursi Allah
+2|255|44|Dan Allah
+2|255|47|dan Allah
+2|256|4|sesungguhnya telah
+2|256|9|Karena itu,
+2|256|21|Dan Allah
+2|257|9|Dan orang-orang
+2|257|18|Mereka itu
+2|257|21|mereka kekal
+2|258|8|karena Allah
+2|258|12|Ketika Ibrāhīm
+2|258|19|orang itu berkata,
+2|258|23|Ibrāhīm berkata,
+2|258|38|dan Allah
+2|259|16|Maka Allah
+2|259|22|Allah bertanya,
+2|259|25|Ia menjawab,
+2|259|31|Allah berfirman,
+2|259|36|lihatlah kepada makanan
+2|259|42|dan lihatlah kepada keledai
+2|259|48|dan lihatlah kepada tulang
+2|259|56|Maka tatkala
+2|260|8|Allah berfirman, "Belum
+2|260|16|Allah berfirman, "(Kalau
+2|260|21|lalu cincanglah
+2|260|23|(Allah berfirman),
+2|260|34|Dan ketahuilah
+2|261|17|Allah melipatgandakan
+2|261|21|Dan Allah
+2|262|14|mereka memperoleh
+2|262|16|di sisi
+2|262|18|Tidak ada
+2|262|21|dan tidak (pula)
+2|263|8|Allah Maha
+2|264|3|janganlah kamu
+2|264|8|seperti orang
+2|264|11|karena ria
+2|264|13|dan dia
+2|264|18|Maka perumpamaan
+2|264|23|kemudian batu
+2|264|25|lalu menjadilah
+2|264|27|Mereka tidak
+2|264|33|dan Allah
+2|265|7|dan untuk
+2|265|10|seperti sebuah
+2|265|12|yang terletak
+2|265|13|yang disiram
+2|265|15|maka kebun
+2|265|18|Jika hujan
+2|265|23|Dan Allah
+2|266|9|yang mengalir
+2|266|13|Dia mempunyai
+2|266|18|kemudian datanglah
+2|266|20|sedang dia
+2|266|28|Demikianlah Allah
+2|267|13|Dan janganlah
+2|267|24|Dan ketahuilah
+2|268|5|sedangkan Allah
+2|268|10|Dan Allah
+2|269|4|Dan barang
+2|269|11|Dan hanya
+2|270|11|Orang-orang yang
+2|271|5|Dan jika
+2|271|12|Dan Allah
+2|271|16|dan Allah
+2|272|8|Dan apa saja harta yang baik yang kamu nafkahkan (di
+2|272|13|Dan janganlah
+2|272|19|Dan apa saja harta yang baik yang kamu nafkahkan, niscaya
+2|273|6|mereka tidak dapat
+2|273|11|orang yang tidak
+2|273|14|karena memelihara
+2|273|16|Kamu kenal
+2|273|18|mereka tidak meminta
+2|273|22|Dan apa
+2|274|7|maka mereka
+2|274|9|di sisi
+2|274|11|Tidak ada
+2|274|14|dan tidak (pula)
+2|275|13|Keadaan mereka
+2|275|20|padahal Allah
+2|275|25|Orang-orang yang telah
+2|275|37|Orang yang mengulangi
+2|275|42|mereka kekal
+2|276|5|Dan Allah
+2|277|9|mereka mendapat
+2|277|13|Tidak ada
+2|279|8|Dan jika
+2|280|7|Dan menyedekahkan
+2|280|11|jika kamu
+2|281|6|Kemudian masing-masing
+2|282|10|Dan hendaklah
+2|282|14|Dan janganlah
+2|282|22|maka hendaklah ia
+2|282|34|Jika yang
+2|282|51|Dan saksikanlah dengan
+2|282|55|Jika tak
+2|282|71|Janganlah saksi-saksi
+2|282|77|dan janganlah kamu
+2|282|86|Yang demikian
+2|282|95|(Tulislah muamalahmu
+2|282|99|tunai yang
+2|282|101|di antara kamu, maka
+2|282|107|Dan saksikanlah apabila
+2|282|110|dan janganlah penulis
+2|282|115|Jika kamu
+2|282|120|Dan bertakwalah
+2|282|122|Allah mengajarmu
+2|282|124|dan Allah
+2|283|9|Akan tetapi,
+2|283|20|dan janganlah
+2|283|23|Dan barang
+2|283|28|dan Allah
+2|284|7|Dan jika
+2|284|17|Maka Allah
+2|284|20|dan menyiksa
+2|284|23|dan Allah
+2|285|8|Semuanya beriman
+2|285|14|(Mereka mengatakan),
+2|285|20|dan mereka
+2|286|6|Ia mendapat
+2|286|12|(Mereka berdoa),
+2|286|19|Ya Tuhan kami, janganlah Engkau bebankan
+2|286|30|Ya Tuhan kami, janganlah Engkau pikulkan
+2|286|37|-|no Indonesian words of its own
+2|286|38|Beri maaflah
+2|286|43|Engkau-lah Penolong
+3|3|8|dan menurunkan
+3|4|4|dan Dia
+3|4|6|Sesungguhnya orang-orang
+3|4|14|dan Allah
+3|6|7|Tak ada
+3|7|13|Adapun orang-orang
+3|7|26|padahal tidak
+3|7|31|Dan orang-orang
+3|7|37|semuanya itu
+3|7|41|Dan tidak
+3|8|12|karena sesungguhnya
+3|9|8|Sesungguhnya Allah
+3|10|12|Dan mereka itu
+3|11|6|mereka mendustakan ayat-ayat
+3|11|11|Dan Allah sangat
+3|12|7|Dan itulah tempat
+3|13|7|Segolongan berperang
+3|13|18|Allah menguatkan
+3|13|23|Sesungguhnya pada
+3|14|16|Itulah kesenangan
+3|14|20|dan di sisi
+3|15|5|Untuk orang-orang
+3|15|14|mereka kekal
+3|15|16|Dan (mereka dikaruniai)
+3|15|18|serta keridaan
+3|15|21|Dan Allah Maha
+3|18|12|Tak ada Tuhan
+3|19|5|Tiada berselisih
+3|19|18|Barang siapa
+3|20|8|Dan katakanlah kepada
+3|20|14|Jika mereka masuk
+3|20|18|dan jika mereka
+3|20|23|Dan Allah Maha
+3|21|9|dan membunuh orang-orang
+3|21|10|orang-orang yang menyuruh
+3|21|15|maka gembirakanlah
+3|23|14|kemudian sebagian dari
+3|24|9|Mereka diperdayakan
+3|24|10|dalam agama mereka
+3|26|8|dan Engkau cabut
+3|26|12|Engkau muliakan
+3|26|15|dan Engkau hinakan
+3|26|18|Di tangan
+3|26|20|Sesungguhnya Engkau
+3|27|8|Engkau keluarkan yang hidup
+3|27|12|dan Engkau keluarkan
+3|27|16|Dan Engkau beri
+3|28|8|Barang siapa berbuat
+3|28|21|Dan Allah memperingatkan
+3|28|24|Dan hanya kepada
+3|29|10|Allah mengetahui apa-apa
+3|29|17|Dan Allah Maha
+3|30|9|begitu (juga) kejahatan
+3|30|20|dan Allah memperingatkan
+3|30|23|Dan Allah sangat
+3|31|11|Allah Maha Pengampun
+3|32|4|jika kamu berpaling,
+3|34|4|Dan Allah Maha
+3|35|12|Karena itu terimalah
+3|35|14|Sesungguhnya Engkau-lah
+3|36|7|dan Allah lebih
+3|36|11|dan anak laki-laki
+3|36|14|Sesungguhnya aku telah
+3|36|17|dan aku mohon
+3|37|7|dan Allah menjadikan
+3|37|9|Setiap Zakariyyā
+3|37|17|Zakariyyā berkata,
+3|37|22|Maryam menjawab,
+3|37|27|Sesungguhnya Allah memberi
+3|38|4|seraya berkata,
+3|38|12|Sesungguhnya Engkau
+3|39|7|(katanya), "Sesungguhnya
+3|39|10|dengan kelahiran (seorang
+3|39|11|yang membenarkan
+3|39|12|kalimat (yang datang)
+3|39|13|(yang datang) dari
+3|39|15|menjadi ikutan,
+3|39|16|menahan diri
+3|40|11|Berfirman Allah,
+3|41|5|Allah berfirman,
+3|41|14|Dan sebutlah
+3|44|6|padahal kamu tidak
+3|44|15|Dan kamu tidak
+3|45|4|sesungguhnya Allah menggembirakan
+3|45|9|namanya Al-Masih
+3|45|14|seorang terkemuka
+3|45|15|di dunia dan
+3|45|18|dan termasuk
+3|47|9|Allah berfirman (dengan
+3|47|15|Apabila Allah
+3|49|10|yaitu aku membuat
+3|49|13|dari tanah
+3|49|15|berbentuk burung;
+3|49|17|kemudian aku meniupnya,
+3|49|23|dan aku menyembuhkan
+3|49|30|dan aku kabarkan
+3|49|37|Sesungguhnya pada
+3|50|12|dan aku datang
+3|51|5|Inilah jalan
+3|52|10|Para ῌawāriyyūn
+3|54|3|Dan Allah sebaik-baik
+3|55|8|serta membersihkan
+3|55|12|dan menjadikan
+3|55|18|hingga hari
+3|55|21|Kemudian hanya
+3|55|24|lalu Aku
+3|55|26|tentang hal-hal
+3|57|7|dan Allah tidak
+3|61|9|maka katakanlah
+3|61|11|kita memanggil anak-anak
+3|61|14|istri-istri kami
+3|61|15|dan istri-istri kamu,
+3|61|16|diri kami
+3|61|18|kemudian marilah
+3|61|20|dan kita minta
+3|62|5|dan tak ada
+3|62|10|dan sesungguhnya Allah,
+3|64|9|bahwa tidak kita
+3|64|13|dan tidak kita
+3|64|17|dan tidak (pula)
+3|64|25|Jika mereka
+3|65|2|mengapa kamu
+3|65|6|padahal Taurat
+3|65|10|melainkan sesudah
+3|65|13|Apakah kamu tidak
+3|66|2|(sewajarnya) bantah-membantah
+3|66|7|maka kenapa
+3|66|14|Allah mengetahui
+3|67|6|akan tetapi
+3|67|10|dan sekali-kali
+3|68|10|dan Allah adalah
+3|69|7|padahal mereka (sebenarnya)
+3|72|11|pada permulaan
+3|72|13|dan ingkarilah
+3|72|15|supaya mereka
+3|73|11|dan (janganlah kamu
+3|73|13|kepada seseorang seperti
+3|73|17|dan (jangan pula
+3|73|21|Katakanlah, "Sesungguhnya karunia
+3|73|29|dan Allah Maha
+3|74|4|dan Allah mempunyai
+3|75|9|dan di antara
+3|75|17|kecuali jika
+3|75|22|Yang demikian itu
+3|76|1|siapa yang menepati
+3|77|8|mereka itu
+3|77|9|tidak mendapat bagian
+3|77|14|dan Allah tidak
+3|77|17|dan tidak akan melihat
+3|77|22|dan tidak (pula)
+3|78|6|supaya kamu
+3|78|9|padahal ia bukan dari Alkitab;
+3|78|13|dan mereka mengatakan,
+3|78|18|padahal ia bukan dari sisi
+3|78|23|Mereka berkata dusta
+3|78|27|sedang mereka
+3|79|9|lalu dia berkata
+3|79|14|-|no Indonesian words of its own
+3|79|18|Akan tetapi (dia
+3|79|19|(dia berkata), "Hendaklah
+3|79|21|karena kamu selalu
+3|80|7|Apakah (patut)
+3|81|10|kemudian datang
+3|81|12|seorang rasul
+3|81|13|yang membenarkan
+3|81|16|niscaya kamu
+3|81|19|Allah berfirman, "Apakah
+3|81|25|Mereka menjawab,
+3|81|27|Allah berfirman, "Kalau
+3|83|4|padahal kepada-Nya-lah
+3|84|6|dan yang diturunkan
+3|84|10|Ismā`īl,
+3|84|11|Ishāq,
+3|84|13|dan anak-anaknya,
+3|84|14|dan apa yang diberikan
+3|84|18|dan para nabi
+3|84|21|Kami tidak
+3|84|26|dan hanya
+3|86|7|serta mereka
+3|86|11|dan keterangan-keterangan
+3|86|13|Allah tidak
+3|90|8|sekali-kali tidak
+3|90|11|dan mereka itulah
+3|91|16|Bagi mereka
+3|92|7|Dan apa saja
+3|93|17|Katakanlah,
+3|95|3|Maka ikutilah
+3|95|7|dan bukanlah
+3|97|5|barang siapa memasukinya
+3|97|9|mengerjakan haji
+3|97|18|Barang siapa mengingkari
+3|99|14|Allah sekali-kali
+3|101|9|Barang siapa
+3|103|6|dan ingatlah
+3|103|16|lalu menjadilah
+3|103|19|dan kamu telah
+3|103|27|Demikianlah
+3|104|11|Merekalah orang-orang
+3|105|10|Mereka itulah
+3|106|5|Adapun
+3|107|7|mereka kekal
+3|108|6|dan tiadalah
+3|109|7|dan kepada
+3|110|12|Sekiranya ahli
+3|110|19|di antara mereka
+3|111|4|dan jika
+3|112|6|kecuali jika
+3|112|13|dan mereka kembali
+3|112|17|dan mereka diliputi
+3|112|20|Yang demikian itu karena
+3|112|30|Yang demikian itu disebabkan
+3|113|2|di antara ahli
+3|114|12|mereka itu
+3|115|6|dan Allah Maha
+3|116|12|Dan mereka adalah
+3|116|15|mereka kekal
+3|117|11|yang menimpa
+3|117|12|tanaman kaum
+3|117|14|yang menganiaya diri sendiri,
+3|117|17|Allah tidak
+3|118|8|(karena) mereka
+3|118|11|Mereka menyukai
+3|118|14|Telah nyata
+3|118|19|dan apa
+3|118|23|Sungguh telah
+3|119|5|dan kamu beriman
+3|119|8|Apabila mereka menjumpai
+3|119|12|dan apabila
+3|119|19|Katakanlah (kepada
+3|119|22|Sesungguhnya Allah
+3|120|9|Jika kamu bersabar
+3|120|16|Sesungguhnya Allah
+3|121|8|Dan Allah Maha
+3|122|8|Karena itu,
+3|123|6|Karena itu
+3|125|1|jika kamu
+3|125|4|dan mereka datang
+3|125|8|niscaya Allah
+3|125|10|dengan lima
+3|125|12|malaikat yang
+3|126|8|karenanya.
+3|126|9|Dan kemenanganmu
+3|129|7|Dia memberi
+3|129|13|dan Allah Maha
+3|130|8|dan bertakwalah
+3|134|10|Allah menyukai
+3|135|7|mereka ingat
+3|135|9|lalu memohon
+3|135|11|dan siapa
+3|135|16|Dan mereka tidak
+3|136|12|dan itulah
+3|140|8|Dan masa
+3|140|20|Dan Allah tidak
+3|144|9|Apakah jika
+3|144|16|Barang siapa
+3|144|24|dan Allah akan
+3|145|10|Barang siapa
+3|145|16|dan barang siapa
+3|145|22|Dan kami
+3|146|7|Mereka tidak
+3|146|9|karena bencana
+3|146|14|dan tidak lesu
+3|146|18|Allah menyukai
+3|147|13|dan tetapkanlah
+3|147|15|dan tolonglah
+3|148|7|Dan Allah
+3|149|7|niscaya mereka
+3|149|8|ke belakang
+3|151|14|Tempat kembali
+3|151|16|dan itulah
+3|152|7|sampai pada
+3|152|13|dan mendurhakai
+3|152|14|sesudah Allah
+3|152|20|Di antaramu
+3|152|28|Kemudian Allah
+3|152|35|Dan Allah mempunyai
+3|153|10|karena itu Allah
+3|153|11|kesedihan atas
+3|153|13|supaya kamu
+3|153|21|Allah Maha
+3|154|8|yang meliputi
+3|154|11|sedang segolongan
+3|154|15|mereka menyangka
+3|154|19|seperti sangkaan
+3|154|21|Mereka berkata,
+3|154|28|Katakanlah, "Sesungguhnya
+3|154|33|Mereka menyembunyikan
+3|154|40|mereka berkata,
+3|154|50|Katakanlah, "Sekiranya
+3|154|62|Dan Allah (berbuat
+3|154|71|Allah Maha
+3|155|7|hanya saja
+3|155|13|dan sesungguhnya Allah
+3|155|17|Sesungguhnya Allah
+3|156|7|yang mengatakan
+3|156|9|apabila mereka
+3|156|13|atau mereka
+3|156|16|"Kalau mereka
+3|156|23|Akibat (dari
+3|156|26|rasa penyesalan
+3|156|29|Allah menghidupkan
+3|156|32|Dan Allah melihat
+3|159|6|Sekiranya
+3|159|14|Karena itu,
+3|159|21|Kemudian apabila
+3|159|26|Sesungguhnya Allah
+3|160|6|jika Allah membiarkan
+3|160|14|Karena itu,
+3|161|5|Barang siapa
+3|161|12|kemudian tiap-tiap
+3|162|11|Dan itulah
+3|163|4|dan Allah
+3|164|11|yang membacakan
+3|164|14|membersihkan (jiwa)
+3|164|15|dan mengajarkan
+3|164|18|Dan sesungguhnya
+3|165|9|Katakanlah,
+3|165|14|Sesungguhnya Allah
+3|167|3|Kepada mereka
+3|167|12|Mereka berkata,
+3|167|17|Mereka pada
+3|167|23|Mereka mengatakan
+3|167|29|Dan Allah lebih
+3|168|8|Katakanlah,
+3|169|8|bahkan mereka
+3|170|6|dan mereka bergirang
+3|170|13|bahwa tidak
+3|172|9|Bagi orang-orang
+3|174|11|Dan Allah mempunyai
+3|176|6|sesungguhnya mereka
+3|176|11|Allah berkehendak
+3|176|19|dan bagi
+3|178|9|Sesungguhnya Kami
+3|178|14|dan bagi
+3|179|14|Dan Allah sekali-kali
+3|179|27|Karena itu,
+3|179|30|dan jika kamu
+3|180|12|Sebenarnya
+3|180|16|Harta yang
+3|180|22|Dan kepunyaan
+3|180|26|Dan Allah mengetahui
+3|181|11|Kami akan mencatat
+3|183|14|Katakanlah,
+3|185|4|Dan sesungguhnya
+3|185|9|Barang siapa
+3|185|17|Kehidupan dunia
+3|186|4|Dan (juga)
+3|186|11|dan dari
+3|186|16|Jika kamu
+3|187|9|dan jangan
+3|187|11|lalu mereka
+3|187|14|dan mereka menukarnya
+3|187|18|Amatlah
+3|188|6|dan mereka suka
+3|188|12|janganlah kamu menyangka
+3|188|14|terlepas dari
+3|188|17|dan bagi
+3|189|4|dan Allah
+3|191|7|dan mereka memikirkan
+3|191|12|(seraya berkata), "Ya
+3|191|17|Maha Suci
+3|192|7|dan tidak
+3|193|10|Ya Tuhan kami, ampunilah
+3|194|10|Sesungguhnya Engkau
+3|195|13|(karena) sebagian
+3|195|16|Maka orang-orang
+3|195|24|yang berperang,
+3|195|26|pastilah akan Ku-hapuskan
+3|195|29|dan pastilah
+3|195|30|ke dalam surga
+3|195|31|yang mengalir
+3|195|39|Dan Allah
+3|197|5|dan Jahanam
+3|198|16|Dan apa
+3|199|13|sedang mereka
+3|199|15|dan mereka tidak
+3|199|21|Mereka memperoleh
+3|199|26|Sesungguhnya Allah
+3|200|6|dan bertakwalah
+4|1|9|dan darinya
+4|1|12|dan dari keduanya
+4|1|17|Dan bertakwalah
+4|1|23|Sesungguhnya Allah
+4|2|12|Sesungguhnya tindakan-tindakan
+4|3|15|Kemudian jika
+4|3|24|Yang demikian
+4|4|4|Kemudian jika
+4|6|10|maka serahkanlah
+4|6|13|Dan janganlah
+4|6|19|Barang siapa
+4|6|23|dan barang siapa
+4|6|28|Kemudian apabila
+4|6|34|Dan cukuplah
+4|7|6|dan bagi
+4|7|12|baik sedikit
+4|7|17|menurut bagian
+4|11|4|Yaitu bagian
+4|11|8|dan jika anak
+4|11|17|jika anak perempuan
+4|11|22|Dan untuk
+4|11|33|jika orang yang
+4|11|42|jika yang meninggal itu mempunyai beberapa
+4|11|48|(Pembagian-pembagian tersebut
+4|11|55|(Tentang) orang tuamu
+4|11|63|Ini adalah
+4|11|66|Sesungguhnya Allah
+4|12|10|Jika istri-istrimu
+4|12|18|sesudah dipenuhi wasiat yang mereka
+4|12|25|Para istri
+4|12|34|Jika kamu mempunyai
+4|12|42|sesudah dipenuhi wasiat yang kamu
+4|12|49|Jika seseorang
+4|12|64|Tetapi jika
+4|12|73|sesudah dipenuhi wasiat yang dibuat
+4|12|82|(Allah menetapkan
+4|12|85|dan Allah Maha
+4|13|3|Barang siapa
+4|13|15|dan itulah
+4|15|9|Kemudian apabila
+4|16|4|kemudian jika
+4|16|9|Sesungguhnya Allah
+4|17|8|yang kemudian
+4|17|12|maka mereka itulah
+4|17|16|dan Allah
+4|18|5|(yang) hingga
+4|18|14|Dan tidak (pula
+4|18|19|Bagi orang-orang
+4|19|10|dan janganlah
+4|19|21|Dan bergaullah
+4|19|23|Kemudian bila
+4|20|13|Apakah
+4|22|11|Sesungguhnya perbuatan
+4|23|7|anak-anak perempuan dari saudara-saudaramu yang laki-laki;
+4|23|9|anak-anak perempuan dari saudara-saudaramu yang perempuan;
+4|23|11|ibu-ibumu yang menyusui
+4|23|12|yang menyusui
+4|23|14|saudara perempuan
+4|23|17|ibu-ibu istrimu
+4|23|19|anak-anak istrimu
+4|23|20|yang dalam
+4|23|23|dari istri
+4|23|25|yang telah kamu
+4|23|28|tetapi jika
+4|23|33|maka tidak
+4|23|36|(dan diharamkan
+4|23|41|dan menghimpunkan
+4|23|49|sesungguhnya Allah
+4|24|7|(Allah telah
+4|24|10|Dan dihalalkan
+4|24|21|Maka istri-istri
+4|24|28|dan tiadalah
+4|24|37|Sesungguhnya Allah
+4|25|16|Allah mengetahui
+4|25|19|sebagian kamu
+4|25|22|karena itu
+4|25|28|sedang mereka
+4|25|29|bukan pezina
+4|25|31|dan bukan (pula)
+4|25|34|dan apabila
+4|25|46|(Kebolehan
+4|25|51|dan kesabaran
+4|25|55|Dan Allah
+4|26|11|Dan Allah
+4|28|5|dan manusia
+4|29|3|janganlah kamu saling
+4|29|8|kecuali dengan
+4|29|12|yang berlaku
+4|29|15|Dan janganlah
+4|29|18|sesungguhnya Allah
+4|30|8|Yang demikian
+4|32|9|(Karena) bagi
+4|32|17|dan mohonlah
+4|32|21|Sesungguhnya Allah
+4|33|7|Dan (jika
+4|33|12|Sesungguhnya Allah
+4|34|14|Sebab itu,
+4|34|21|Wanita-wanita yang
+4|34|29|Kemudian jika
+4|34|35|Sesungguhnya Allah
+4|35|4|maka kirimlah
+4|35|11|Jika kedua
+4|35|17|Sesungguhnya Allah
+4|36|6|Dan berbuat
+4|36|8|karib kerabat,
+4|36|12|tetangga yang dekat
+4|36|15|dan tetangga
+4|36|17|dan teman
+4|36|19|ibnus sabīl,
+4|36|24|Sesungguhnya Allah
+4|37|11|Dan Kami
+4|38|11|Barang siapa
+4|39|11|Dan adalah
+4|40|6|dan jika
+4|43|3|janganlah kamu salat,
+4|43|12|(jangan pula
+4|43|17|hingga kamu mandi.
+4|43|19|Dan jika
+4|43|31|atau kamu telah
+4|43|33|perempuan,
+4|43|34|kemudian kamu
+4|43|36|air, maka
+4|43|37|maka bertayamumlah
+4|43|38|dengan tanah
+4|43|43|Sesungguhnya Allah
+4|45|3|Dan cukuplah Allah menjadi pelindung
+4|46|19|Sekiranya
+4|46|30|akan tetapi
+4|46|34|Mereka tidak
+4|47|10|sebelum Kami
+4|47|15|lalu Kami
+4|47|18|atau Kami
+4|47|20|sebagaimana
+4|47|24|Dan ketetapan
+4|48|13|Barang siapa
+4|49|6|Sebenarnya
+4|50|6|Dan cukuplah
+4|51|11|dan mengatakan
+4|51|14|bahwa mereka
+4|52|4|Barang siapa
+4|54|9|Sesungguhnya Kami
+4|54|15|dan Kami telah
+4|55|8|Dan cukuplah
+4|56|7|Setiap kali
+4|56|15|Sesungguhnya Allah
+4|57|13|mereka di dalamnya
+4|57|17|dan Kami
+4|58|15|Sesungguhnya Allah memberi
+4|58|20|Sesungguhnya Allah Maha
+4|59|10|Kemudian jika
+4|59|24|Yang demikian
+4|60|14|Mereka hendak
+4|60|15|berhakim
+4|60|17|kepada ṭāgūt
+4|60|19|padahal mereka
+4|60|24|Dan setan
+4|62|7|kemudian mereka
+4|62|11|kami sekali-kali
+4|64|8|Sesungguhnya jikalau
+4|65|9|kemudian mereka
+4|65|15|terhadap putusan
+4|65|17|dan mereka menerima
+4|66|16|Dan sesungguhnya kalau mereka
+4|69|15|Dan mereka itulah
+4|70|4|dan Allah
+4|72|4|bMaka jika
+4|74|9|Barang siapa
+4|75|12|yang semuanya
+4|75|15|keluarkanlah
+4|75|19|yang zalim
+4|75|21|dan berilah kami pelindung
+4|76|6|dan orang-orang
+4|76|12|sebab itu
+4|76|15|karena sesungguhnya
+4|77|12|Setelah diwajibkan
+4|77|16|tiba-tiba
+4|77|19|takut kepada
+4|77|21|seperti takutnya
+4|77|23|bahkan lebih
+4|77|26|Mereka berkata,
+4|77|37|Katakanlah,
+4|77|41|dan akhirat
+4|77|45|dan kamu tidak
+4|78|9|dan jika
+4|78|17|dan kalau
+4|78|24|Katakanlah,
+4|78|29|Maka mengapa
+4|79|6|dan apa
+4|79|12|Kami mengutusmu
+4|79|15|Dan cukuplah
+4|80|6|Dan barang
+4|81|6|sebagian dari
+4|81|12|Allah menulis
+4|81|16|maka berpalinglah
+4|81|21|Cukuplah
+4|82|3|Kalau kiranya
+4|83|8|-|no Indonesian words of its own
+4|83|9|Dan kalau
+4|83|21|Kalau tidaklah
+4|84|8|Kobarkanlah
+4|84|10|Mudah-mudahan
+4|84|17|Allah amat
+4|85|8|Dan barang
+4|85|16|Allah Maha
+4|86|8|Sesungguhnya Allah
+4|87|5|Sesungguhnya Dia
+4|87|12|Dan siapakah
+4|88|9|Apakah kamu
+4|88|15|Barang siapa
+4|89|7|Maka janganlah
+4|89|16|Maka jika
+4|89|22|dan janganlah
+4|90|17|Kalau Allah
+4|90|23|Tetapi jika
+4|91|14|Karena itu,
+4|91|26|dan merekalah
+4|92|8|dan barang siapa
+4|92|12|(hendaklah) ia memerdekakan
+4|92|15|serta membayar
+4|92|22|Jika ia
+4|92|33|Dan jika
+4|92|47|Barang siapa yang
+4|92|56|Dan adalah
+4|93|8|dan Allah
+4|93|12|serta menyediakan
+4|94|8|maka telitilah dan
+4|94|9|dan janganlah
+4|94|17|dengan maksud
+4|94|21|karena di sisi
+4|94|25|Begitu
+4|94|33|Sesungguhnya Allah
+4|95|14|Allah melebihkan orang-orang yang berjihad dengan
+4|95|22|Kepada masing-masing
+4|95|26|dan Allah
+4|96|4|Dan adalah
+4|97|6|(kepada mereka)
+4|97|9|Mereka menjawab,
+4|97|14|Para malaikat
+4|97|22|Orang-orang itu
+4|97|25|dan Jahanam
+4|99|6|Dan adalah
+4|100|11|Barang siapa keluar
+4|100|27|Dan adalah
+4|101|17|Sesungguhnya orang-orang
+4|102|10|dan menyandang senjata,
+4|102|12|kemudian apabila
+4|102|14|maka hendaklah mereka
+4|102|17|dan hendaklah datang
+4|102|24|dan hendaklah mereka
+4|102|27|Orang-orang kafir
+4|102|39|Dan tidak
+4|102|54|dan siap
+4|102|56|Sesungguhnya Allah
+4|103|9|Kemudian apabila
+4|103|13|Sesungguhnya salat
+4|104|5|Jika kamu
+4|104|12|sedang kamu
+4|104|18|Dan adalah
+4|105|11|dan janganlah
+4|106|2|Sesungguhnya Allah
+4|107|6|Sesungguhnya Allah
+4|108|16|Dan adalah
+4|109|7|Maka siapakah
+4|109|13|Atau siapakah
+4|111|7|Dan Allah
+4|113|10|Tetapi mereka
+4|113|14|dan mereka tidak
+4|113|18|Dan (juga
+4|113|28|Dan adalah
+4|114|16|Dan barang
+4|115|13|Kami biarkan
+4|115|18|dan Jahanam
+4|116|13|Barang siapa
+4|118|2|dan setan
+4|119|10|Barang siapa
+4|120|2|padahal setan
+4|122|13|Allah telah
+4|122|16|Dan siapakah
+4|123|6|Barang siapa
+4|125|13|Dan Allah
+4|126|7|dan adalah
+4|127|3|Katakanlah,
+4|127|7|dan apa yang dibacakan
+4|127|15|yang kamu tidak
+4|127|21|sedang kamu ingin
+4|127|22|mengawini mereka,
+4|127|24|dan tentang
+4|127|31|Dan kebajikan
+4|128|15|dan perdamaian
+4|128|17|walaupun
+4|128|20|Dan jika kamu
+4|129|8|karena itu
+4|129|14|Dan jika
+4|130|7|Dan adalah
+4|131|7|dan sungguh
+4|131|18|Tetapi jika
+4|131|28|dan Allah
+4|132|7|Cukuplah
+4|133|7|Dan adalah
+4|134|10|Dan Allah
+4|135|3|jadilah kamu
+4|135|11|atau ibu
+4|135|14|Jika ia
+4|135|22|Maka janganlah
+4|135|27|Dan jika
+4|136|3|tetaplah beriman
+4|136|6|dan kepada
+4|136|16|Barang siapa
+4|137|7|kamudian kafir
+4|137|9|kemudian bertambah
+4|137|12|maka sekali-kali
+4|137|17|dan tidak (pula)
+4|139|7|Apakah
+4|140|14|maka janganlah
+4|140|17|sehingga mereka
+4|140|22|Karena sesungguhnya
+4|140|25|Sesungguhnya Allah
+4|141|9|mereka berkata, "Bukankah kami (turut
+4|141|13|Dan jika
+4|141|18|"Bukankah kami turut
+4|141|24|Maka Allah
+4|141|29|dan Allah sekali-kali
+4|142|6|Dan apabila
+4|142|12|Mereka bermaksud
+4|142|14|Dan tidaklah
+4|143|9|Barang siapa
+4|144|10|Inginkah
+4|146|9|Maka mereka
+4|146|12|dan kelak
+4|147|7|Dan Allah
+4|148|10|Allah adalah
+4|150|11|dengan mengatakan,
+4|150|12|"Kami beriman
+4|150|14|dan kami kafir
+4|150|16|serta bermaksud
+4|151|4|Kami telah
+4|152|13|Dan adalah
+4|153|9|Maka sesungguhnya
+4|153|15|Mereka berkata,
+4|153|19|Maka mereka
+4|153|22|dan mereka menyembah
+4|153|33|Dan telah
+4|154|4|Dan kami perintahkan
+4|154|9|dan Kami perintahkan
+4|155|6|dan mereka membunuh
+4|155|10|dan mengatakan,
+4|155|13|Bahkan,
+4|157|16|Sesungguhnya orang-orang
+4|157|23|Mereka tidak
+4|157|31|mereka tidak (pula)
+4|158|4|Dan adalah
+4|159|9|Dan di hari
+4|161|9|Kami telah
+4|162|14|dan orang-orang yang mendirikan
+4|162|16|menunaikan
+4|162|17|zakat,
+4|162|18|dan yang
+4|163|10|dan Kami telah
+4|163|11|kepada Ibrāhīm,
+4|163|17|ʻIsa,
+4|163|18|Ayyūb,
+4|163|22|Dan Kami
+4|164|10|Dan Allah
+4|165|11|Dan adalah
+4|166|10|Cukuplah
+4|169|6|Dan yang
+4|170|11|Dan jika
+4|170|19|Dan adalah
+4|171|12|Sesungguhnya Al-Masih,
+4|171|25|Maka berimanlah
+4|171|28|dan janganlah kamu mengatakan, "(Tuhan
+4|171|31|berhentilah
+4|171|34|Sesungguhnya Allah
+4|171|38|Maha Suci
+4|171|43|segala yang
+4|171|50|Cukuplah
+4|172|10|Barang siapa
+4|173|10|Adapun orang-orang yang enggan
+4|175|6|niscaya Allah
+4|175|10|dan limpahan
+4|175|11|Dan menunjuki
+4|176|6|(yaitu), jika
+4|176|18|dan saudaranya
+4|176|25|tetapi jika
+4|176|32|Dan jika
+4|176|41|Allah menerangkan
+4|176|46|Dan Allah
+5|1|5|Dihalalkan bagimu
+5|1|18|Sesungguhnya Allah menetapkan
+5|2|3|janganlah kamu melanggar
+5|2|12|-|its "not" is in the part before
+5|2|14|dan jangan (pula)
+5|2|23|dan apabila kamu
+5|2|26|Dan janganlah sekali-kali
+5|2|37|Dan tolong-menolonglah kamu
+5|2|41|dan jangan tolong-menolong
+5|2|46|Dan bertakwalah kamu
+5|2|48|sesungguhnya Allah amat
+5|3|11|yang tercekik,
+5|3|12|yang dipukul,
+5|3|13|yang jatuh,
+5|3|14|yang ditanduk,
+5|3|15|dan diterkam binatang
+5|3|21|dan (diharamkan bagimu)
+5|3|28|(mengundi nasib dengan
+5|3|30|Pada hari ini, orang-orang
+5|3|39|Pada hari ini, telah
+5|3|50|Maka barang siapa
+5|4|4|Katakanlah, "Dihalalkan bagimu
+5|4|8|dan (buruan yang
+5|4|13|kamu mengajarnya menurut
+5|4|17|Maka makanlah dari
+5|4|25|Dan bertakwalah kepada
+5|4|27|sesungguhnya Allah amat
+5|5|4|Makanan (sembelihan) orang-orang
+5|5|10|dan makanan kamu
+5|5|13|(Dan dihalalkan mangawini)
+5|5|16|dan wanita-wanita yang menjaga
+5|5|23|bila kamu telah
+5|5|26|dengan maksud menikahinya,
+5|5|27|tidak dengan maksud
+5|5|29|dan tidak (pula)
+5|5|32|Barang siapa yang
+5|6|7|maka basuhlah mukamu
+5|6|12|dan sapulah kepalamu,
+5|6|17|dan jika kamu junub
+5|6|21|dan jika kamu sakit
+5|6|33|atau menyentuh perempuan,
+5|6|35|perempuan, lalu
+5|6|36|lalu kamu tidak
+5|6|38|air, maka
+5|6|39|maka bertayamumlah dengan
+5|6|42|sapulah mukamu dan
+5|6|46|Allah tidak hendak
+5|6|53|tetapi Dia hendak
+5|6|56|dan menyempurnakan nikmat-Nya
+5|6|59|supaya kamu bersyukur.
+5|7|12|Dan bertakwalah kepada
+5|7|14|sesungguhnya Allah Mengetahui
+5|8|8|Dan janganlah sekali-kali
+5|8|12|untuk berlaku tidak
+5|8|15|Berlaku adillah, karena
+5|8|19|Dan bertakwalah kepada
+5|8|21|sesungguhnya Allah Maha
+5|11|7|di waktu suatu
+5|11|14|maka Allah menahan
+5|11|17|Dan bertakwalah kepada
+5|11|19|dan hanya kepada
+5|12|11|dan Allah berfirman,
+5|12|15|sesungguhnya jika kamu
+5|12|23|dan kamu pinjamkan
+5|12|27|sesungguhnya Aku akan
+5|12|30|Dan sesungguhnya kamu
+5|12|31|ke dalam surga
+5|12|36|Maka barang siapa
+5|13|4|dan Kami jadikan
+5|13|7|Mereka suka mengubah
+5|13|13|dari apa yang
+5|13|16|dan kamu (Muhammad)
+5|13|25|maka maafkanlah mereka
+5|13|28|sesungguhnya Allah menyukai
+5|14|7|tetapi mereka (sengaja)
+5|14|12|maka Kami timbulkan
+5|14|15|dan kebencian sampai
+5|14|19|Dan kelak Allah
+5|15|5|menjelaskan kepadamu banyak
+5|15|13|dan banyak (pula
+5|15|16|Sesungguhnya telah datang
+5|16|8|dan (dengan kitab
+5|16|14|dan menunjuki mereka
+5|16|15|ke jalan yang
+5|17|10|Katakanlah, "Maka siapakah
+5|17|28|Kepunyaan Allah-lah kerajaan
+5|17|34|Dia menciptakan apa
+5|17|37|Dan Allah Maha
+5|18|7|Katakanlah, "Maka mengapa
+5|18|11|(Kamu bukanlah anak-anak
+5|18|16|Dia mengampuni bagi
+5|18|22|Dan Kepunyaan Allah-lah
+5|18|28|Dan kepada Allah-lah
+5|19|5|menjelaskan (syariat Kami)
+5|19|7|ketika terputus (pengiriman)
+5|19|11|agar kamu tidak
+5|19|13|"Tidak ada datang
+5|19|19|Sesungguhnya telah datang
+5|19|23|Allah Maha Kuasa
+5|20|9|ketika Dia mengangkat
+5|20|13|dan dijadikan-Nya kamu
+5|20|15|dan diberikan-Nya kepadamu
+5|20|16|apa yang belum
+5|21|8|dan janganlah kamu
+5|21|12|maka kamu menjadi
+5|22|6|sesungguhnya kami sekali-kali
+5|22|12|Jika mereka ke
+5|23|15|Dan hanya kepada
+5|24|9|karena itu pergilah
+5|24|13|sesungguhnya kami hanya
+5|25|8|Sebab itu, pisahkanlah
+5|26|4|selama empat puluh
+5|26|6|(selama itu) mereka
+5|26|9|Maka janganlah kamu
+5|27|16|Ia berkata (
+5|27|18|Berkata Habil,
+5|28|11|Sesungguhnya aku takut
+5|29|10|dan yang demikian
+5|31|11|Berkata Qābīl,
+5|31|22|Karena itu jadilah
+5|32|7|bahwa barang siapa
+5|32|8|barang siapa yang membunuh
+5|32|17|maka seakan-akan dia
+5|32|21|Dan barang siapa
+5|32|24|dia telah memelihara
+5|32|27|Dan sesungguhnya telah
+5|33|6|dan membuat kerusakan
+5|33|10|hanyalah mereka dibunuh
+5|33|12|atau disalib,
+5|33|14|atau dipotong tangan
+5|33|20|atau dibuang dari
+5|33|24|Yang demikian itu
+5|33|29|dan di akhirat
+5|36|12|untuk menebusi diri
+5|36|18|niscaya (tebusan itu)
+5|36|21|dan mereka beroleh
+5|37|9|dan mereka beroleh
+5|38|10|Dan Allah Maha
+5|39|10|Sesungguhnya Allah Maha
+5|40|14|Dan Allah Maha
+5|41|16|dan (juga) di
+5|41|26|mereka mengubah perkataan-perkataan
+5|41|31|Mereka mengatakan, "Jika
+5|41|40|Barang siapa yang
+5|41|50|Mereka itu adalah
+5|41|58|Mereka beroleh kehinaan
+5|42|4|Jika mereka (orang
+5|42|11|jika kamu berpaling
+5|42|17|Dan jika kamu
+5|42|22|sesungguhnya Allah menyukai
+5|43|12|Dan mereka sungguh-sungguh
+5|44|6|yang dengan kitab
+5|44|13|oleh orang-orang alim
+5|44|15|disebabkan mereka diperintahkan
+5|44|20|dan mereka menjadi
+5|44|23|Karena itu, janganlah
+5|44|32|Barang siapa yang
+5|45|6|mata dengan mata,
+5|45|8|hidung dengan hidung,
+5|45|10|telinga dengan telinga,
+5|45|12|gigi dengan gigi,
+5|45|16|Barang siapa yang
+5|45|22|Barang siapa tidak
+5|46|12|Dan Kami telah
+5|46|14|sedang di dalamnya
+5|46|17|dan membenarkan kitab
+5|47|7|Barang siapa tidak
+5|48|12|maka putuskanlah perkara
+5|48|14|menurut apa yang
+5|48|17|dan janganlah kamu
+5|48|24|Untuk tiap-tiap umat
+5|48|29|Sekiranya Allah menghendaki,
+5|48|40|maka berlomba-lombalah berbuat
+5|48|42|Hanya kepada Allah-lah
+5|49|9|Dan berhati-hatilah kamu
+5|49|10|supaya mereka tidak
+5|49|18|Jika mereka berpaling
+5|49|28|Dan sesungguhnya kebanyakan
+5|50|3|dan (hukum) siapakah
+5|51|8|sebagian mereka adalah
+5|51|11|Barang siapa di
+5|51|16|Sesungguhnya Allah tidak
+5|52|12|Mudah-mudahan Allah akan
+5|53|11|Rusak binasalah segala
+5|54|8|maka kelak Allah
+5|54|14|yang bersikap lemah
+5|54|17|yang bersikap keras
+5|54|20|yang berjihad di
+5|54|21|di jalan Allah,
+5|54|24|dan yang tidak
+5|54|28|Itulah karunia Allah,
+5|54|34|dan Allah Maha
+5|57|3|janganlah kamu mengambil
+5|57|10|-|other word order
+5|57|16|-|other word order
+5|57|18|Dan bertakwalah kepada
+5|58|7|Yang demikian itu
+5|59|6|hanya lantaran kami
+5|59|10|kepada apa yang diturunkan kepada
+5|59|13|dan kepada apa
+5|60|9|yaitu orang-orang yang
+5|60|20|Mereka itu lebih
+5|61|11|dan Allah lebih
+5|62|9|Sesungguhnya amat buruk
+5|63|9|Sesungguhnya amat buruk
+5|64|5|sebenarnya tangan merekalah
+5|64|10|(Tidak demikian), tetapi
+5|64|16|Dan Al-Qur`ān yang
+5|64|26|Dan Kami telah
+5|64|33|Setiap mereka menyalakan
+5|64|39|dan mereka berbuat
+5|64|43|dan Allah tidak
+5|66|10|niscaya mereka akan
+5|66|13|dan dari bawah
+5|66|16|Di antara mereka
+5|66|19|Dan alangkah buruknya
+5|67|8|Dan jika tidak
+5|67|14|Allah memelihara kamu
+5|67|18|Sesungguhnya Allah tidak
+5|68|15|Sesungguhnya apa yang
+5|68|25|maka janganlah kamu
+5|69|7|siapa saja (di
+5|69|12|dan beramal saleh,
+5|69|14|maka tidak ada
+5|69|17|dan tidak (pula)
+5|70|5|dan telah Kami
+5|70|8|Tetapi setiap datang
+5|71|15|Dan Allah Maha
+5|72|10|padahal Al-Masih (sendiri)
+5|72|18|Sesungguhnya orang yang
+5|72|29|tidaklah ada bagi
+5|73|8|padahal sekali-kali tidak
+5|73|14|Jika mereka tidak
+5|74|5|Dan Allah Maha
+5|75|16|Perhatikan bagaimana Kami
+5|76|12|Dan Allah-lah Yang
+5|77|9|Dan janganlah kamu
+5|77|17|dan mereka telah
+5|77|19|dan mereka tersesat
+5|78|12|Yang demikian itu,
+5|79|6|Sesungguhnya amat buruklah
+5|80|6|Sesungguhnya amat buruklah
+5|81|11|tapi kebanyakan dari
+5|82|9|Dan sesungguhnya kamu
+5|82|18|Yang demikian itu
+5|83|6|kamu lihat mata
+5|83|15|seraya berkata, "Ya
+5|85|11|Dan itulah balasan
+5|87|12|Sesungguhnya Allah tidak
+5|88|6|dan bertakwalah kepada
+5|89|11|maka kafarat (melanggar)
+5|89|15|yaitu dari makanan
+5|89|25|Barang siapa tidak
+5|89|31|Yang demikian itu
+5|89|36|Dan jagalah sumpahmu.
+5|89|38|Demikianlah Allah menerangkan
+5|90|12|Maka jauhilah perbuatan-perbuatan
+5|90|13|agar kamu mendapat
+5|91|11|dan menghalangi kamu
+5|91|17|maka berhentilah kamu
+5|92|5|Jika kamu berpaling,
+5|93|9|apabila mereka bertakwa
+5|93|13|dan mengerjakan amalan-amalan
+5|93|15|kemudian mereka tetap
+5|93|17|dan beriman, kemudian
+5|93|21|Dan Allah menyukai
+5|94|3|sesungguhnya Allah akan
+5|94|8|yang mudah didapat
+5|94|11|supaya Allah mengetahui
+5|94|16|Barang siapa yang
+5|95|8|Barang siapa di
+5|95|12|maka dendanya ialah
+5|95|18|menurut putusan dua
+5|95|20|dua orang yang
+5|95|23|sebagai hadya yang
+5|95|26|atau (dendanya) membayar
+5|95|30|atau berpuasa seimbang
+5|95|37|Allah telah memaafkan
+5|95|41|Dan barang siapa
+5|95|46|Allah Maha Kuasa
+5|96|8|dan diharamkan atasmu
+5|96|15|Dan bertakwalah kepada
+5|97|11|(Allah menjadikan yang)
+5|99|5|dan Allah mengetahui
+5|100|9|maka bertakwalah kepada
+5|101|7|yang jika diterangkan
+5|101|11|dan jika kamu
+5|101|19|Allah memaafkan (kamu)
+5|101|22|Allah Maha Pengampun
+5|103|7|-|its "not" is in the part before
+5|103|11|Akan tetapi, orang-orang
+5|103|18|dan kebanyakan mereka
+5|104|16|Dan apakah mereka
+5|105|5|tiadalah orang yang
+5|105|11|Hanya kepada Allah
+5|106|11|dua orang yang adil
+5|106|15|atau dua orang
+5|106|19|jika kamu dalam
+5|106|27|Kamu tahan kedua
+5|106|35|"(Demi Allah) kami
+5|106|43|dan tidak (pula)
+5|106|47|sesungguhnya kami kalau
+5|107|6|maka dua orang
+5|107|9|-|other word order
+5|107|14|lalu keduanya bersumpah
+5|107|15|dengan nama Allah,
+5|107|16|"Sesungguhnya persaksian kami
+5|107|17|labih layak diterima
+5|107|20|dan kami tidak
+5|107|22|sesungguhnya kami kalau
+5|108|7|dan (lebih dekat
+5|108|9|akan dikembalikan sumpahnya
+5|108|14|Dan bertakwalah kepada
+5|108|17|Allah tidak memberi
+5|109|11|sesungguhnya Engkau-lah yang
+5|110|11|di waktu Aku menguatkan
+5|110|15|Kamu dapat berbicara
+5|110|20|dan (ingatlah) di waktu Aku mengajar
+5|110|26|dan (ingatlah pula)
+5|110|32|dengan ijin-Ku, kemudian
+5|110|38|Dan (ingatlah) waktu
+5|110|42|dan (ingatlah) di waktu kamu
+5|110|46|dan (ingatlah) di waktu Aku menghalangi
+5|110|54|lalu orang-orang kafir
+5|110|58|"Ini tidak lain
+5|112|15|ʻIsa menjawab,
+5|114|11|(yang hari turunnya)
+5|114|14|yaitu orang-orang yang
+5|114|18|beri rezekilah kami,
+5|115|5|barang siapa yang
+5|115|9|maka sesungguhnya Aku
+5|115|11|dengan siksaan yang
+5|116|15|`Isa menjawab,
+5|116|17|tidaklah patut bagiku
+5|116|26|Jika aku pernah
+5|116|31|Engkau mengetahui apa
+5|116|40|Sesungguhnya Engkau Maha
+5|117|12|dan adalah aku
+5|117|18|Maka setelah Engkau
+5|117|24|Dan Engkau adalah
+5|118|4|dan jika Engkau
+5|119|7|Bagi mereka surga
+5|119|16|Allah rida terhadap
+5|119|21|Itulah keberuntungan yang
+5|120|6|dan Dia Maha
+6|1|9|namun orang-orang yang
+6|2|5|sesudah itu ditentukan-Nya
+6|2|8|dan ada lagi
+6|2|11|kemudian kamu masih
+6|5|5|maka kelak akan
+6|6|8|padahal (generasi itu),
+6|6|15|dan Kami curahkan
+6|6|16|hujan yang lebat
+6|6|18|-|other word order
+6|6|19|dan Kami jadikan
+6|6|24|kemudian Kami binasakan
+6|6|25|karena dosa mereka
+6|6|26|dan Kami ciptakan
+6|7|8|tentulah orang-orang kafir
+6|7|11|"Ini tidak lain
+6|8|5|Dan kalau Kami
+6|12|6|Katakanlah, "Kepunyaan Allah".
+6|12|8|Dia telah menetapkan
+6|12|12|Dia sungguh-sungguh akan
+6|12|19|Orang-orang yang merugikan
+6|13|6|Dan Dialah Yang
+6|14|8|padahal Dia memberi
+6|14|12|Katakanlah, "Sesungguhnya aku
+6|16|6|Dan itulah keberuntungan
+6|17|9|Dan jika Dia
+6|18|4|Dan Dia-lah Yang
+6|19|5|Katakanlah, "Allah, Dia
+6|19|7|Dia menjadi saksi
+6|19|10|Dan Al-Qur`ān ini
+6|19|18|Apakah sesungguhnya kamu
+6|19|25|Katakanlah, "Aku tidak
+6|19|28|Katakanlah, "Sesungguhnya Dia
+6|20|7|Orang-orang yang merugikan
+6|21|10|Sesungguhnya orang-orang yang
+6|24|5|dan hilanglah dari
+6|25|4|padahal Kami telah
+6|25|13|Dan jika pun
+6|25|20|Sehingga apabila mereka
+6|25|24|orang-orang kafir itu
+6|25|27|"Al-Qur`ān ini tidak
+6|28|8|Sekiranya mereka dikembalikan
+6|30|6|Berfirman Allah, "Bukankah
+6|30|10|Mereka menjawab, "Sungguh
+6|30|13|Berfirman Allah, "Karena
+6|31|6|sehingga apabila kiamat
+6|31|11|mereka berkata, "Alangkah
+6|31|13|terhadap kelalaian kami
+6|31|17|Sambil mereka memikul
+6|31|22|Ingatlah, amatlah buruk
+6|32|6|Dan sungguh kampung
+6|32|11|Maka tidakkah kamu
+6|33|6|(janganlah kamu bersedih
+6|33|9|akan tetapi orang-orang
+6|34|13|Tak ada seorang
+6|34|17|Dan sesungguhnya telah datang
+6|35|5|maka jika kamu
+6|35|16|lalu kamu dapat
+6|35|18|Kalau Allah menghendaki,
+6|35|24|sebab itu janganlah
+6|36|4|dan orang-orang yang
+6|37|7|Katakanlah, "Sesungguhnya Allah
+6|38|12|Tiadalah Kami alpakan
+6|38|18|kemudian kepada Tuhan-lah
+6|39|7|Barang siapa yang
+6|40|9|apakah kamu menyeru
+6|42|6|kemudian Kami siksa
+6|42|8|dan kemelaratan, supaya
+6|43|5|Bahkan hati mereka
+6|43|8|dan setan pun
+6|44|5|Kami pun membukakan
+6|44|10|sehingga apabila mereka
+6|44|15|Kami siksa mereka
+6|44|17|maka ketika itu
+6|45|5|Segala puji bagi
+6|46|16|Perhatikanlah, bagaimana Kami
+6|48|6|Barang siapa yang
+6|50|10|dan tidak (pula) aku mengatakan
+6|50|15|Aku tidak mengikuti
+6|50|21|Katakanlah, "Apakah sama
+6|50|26|Maka apakah kamu
+6|51|8|sedang bagi mereka
+6|51|15|agar mereka bertakwa.
+6|52|9|Kamu tidak memikul
+6|52|15|dan mereka pun
+6|52|21|yang menyebabkan kamu
+6|53|11|(Allah berfirman), "Tidakkah
+6|54|8|Tuhan-mu telah menetapkan
+6|54|13|(yaitu) bahwasanya barang
+6|54|19|kemudian ia bertobat
+6|54|24|maka sesungguhnya Allah
+6|56|10|Katakanlah, "Aku tidak
+6|57|8|Bukanlah wewenangku (untuk
+6|57|13|Menetapkan hukum itu
+6|57|17|Dia menerangkan yang
+6|58|11|Dan Allah lebih
+6|59|7|dan Dia mengetahui
+6|59|12|dan tiada sehelai
+6|59|23|dan tidak sesuatu
+6|59|27|melainkan tertulis dalam
+6|60|8|kemudian Dia membangunkan
+6|60|10|pada siang hari
+6|60|11|untuk disempurnakan umur(mu)
+6|60|14|kemudian kepada Allah-lah
+6|60|17|lalu Dia memberitahukan
+6|61|4|dan diutus-Nya kepadamu
+6|61|7|sehingga apabila datang
+6|62|6|Ketahuilah bahwa segala
+6|63|7|yang kamu berdoa
+6|63|10|(dengan mengatakan), "Sesungguhnya
+6|63|14|tentulah kami menjadi
+6|65|10|atau dari bawah
+6|65|14|atau Dia mencampurkan
+6|65|17|dan merasakan kepada
+6|65|21|Perhatikanlah, betapa Kami
+6|66|5|Katakanlah, "Aku ini
+6|67|3|dan kelak kamu
+6|68|13|Dan jika setan
+6|70|9|Peringatkanlah (mereka) dengan
+6|70|16|Tidak akan ada
+6|70|24|Dan jika ia
+6|70|31|Mereka itulah orang-orang
+6|70|36|Bagi mereka (disediakan)
+6|71|10|dan (apakah) kita
+6|71|17|seperti orang yang
+6|71|20|di pesawangan yang
+6|71|23|dia mempunyai kawan-kawan
+6|71|29|Katakanlah, "Sesungguhnya petunjuk
+6|71|35|dan kita disuruh
+6|72|4|Dan Dia-lah Tuhan
+6|73|6|Dan benarlah perkataan-Nya
+6|73|10|-|other word order
+6|73|12|dan di tangan-Nya-lah
+6|73|18|Dia mengetahui yang
+6|73|21|Dan Dia-lah Yang
+6|76|9|Tetapi tatkala bintang
+6|77|7|Tetapi setelah bulan
+6|78|9|Maka tatkala matahari
+6|80|2|Dia berkata, "Apakah
+6|80|8|Dan aku tidak
+6|80|18|Pengetahuan Tuhan-ku meliputi
+6|80|23|Maka apakah kamu
+6|81|15|Maka manakah di
+6|81|19|jika kamu mengetahui?"
+6|82|6|mereka itulah orang-orang
+6|82|9|dan mereka itu
+6|83|6|Kami tinggikan siapa
+6|83|10|Sesungguhnya Tuhan-mu Maha
+6|84|4|Kepada keduanya masing-masing
+6|84|6|dan kepada Nūḥ
+6|84|18|Demikianlah Kami memberi
+6|85|4|Semuanya termasuk orang-orang
+6|86|4|Masing-masing Kami lebihkan
+6|87|4|Dan Kami telah
+6|88|9|Seandainya mereka mempersekutukan
+6|89|6|Jika orang-orang (Quraisy)
+6|90|4|maka ikutilah petunjuk
+6|90|6|Katakanlah, "Aku tidak
+6|90|11|Al-Qur`an itu tidak
+6|91|14|Katakanlah, "Siapakah yang
+6|91|25|kamu jadikan kitab
+6|91|26|lembaran-lembaran kertas yang
+6|91|27|kamu perlihatkan (sebagiannya)
+6|91|30|padahal telah diajarkan
+6|91|37|Katakanlah, "Allah-lah (yang
+6|91|39|kemudian (sesudah kamu
+6|92|13|Orang-orang yang beriman
+6|92|18|dan mereka selalu
+6|93|7|atau yang berkata,
+6|93|15|dan orang yang berkata,
+6|93|22|Alangkah dahsyatnya sekiranya
+6|93|34|Di hari ini,
+6|94|12|dan Kami tiada
+6|94|18|bahwa mereka itu
+6|94|21|Sungguh telah terputuslah
+6|95|5|Dia mengeluarkan yang
+6|95|13|(Yang memiliki sifat-sifat)
+6|95|15|maka mengapa kamu
+6|96|8|Itulah ketentuan Allah
+6|97|11|Sesungguhnya Kami telah
+6|98|8|Sesungguhnya telah Kami
+6|99|6|lalu Kami tumbuhkan
+6|99|11|maka Kami keluarkan
+6|99|14|Kami keluarkan dari tanaman
+6|99|18|dan dari mayang
+6|99|24|dan kebun-kebun anggur,
+6|99|25|anggur, dan
+6|99|27|dan (Kami keluarkan
+6|99|32|Perhatikanlah buahnya di
+6|99|38|Sesungguhnya pada yang
+6|100|11|Maha Suci Allah
+6|101|3|Bagaimana Dia mempunyai
+6|101|11|Dia menciptakan segala
+6|101|14|dan Dia mengetahui
+6|102|3|tidak ada Tuhan
+6|102|7|Pencipta segala sesuatu,
+6|102|11|dan Dia adalah
+6|103|6|dan Dia-lah Yang
+6|104|5|maka barang siapa
+6|104|8|dan barang siapa
+6|104|11|Dan aku (Muhammad)
+6|106|6|tidak ada Tuhan
+6|106|10|dan berpalinglah dari
+6|107|5|Dan Kami tidak
+6|107|9|dan kamu sekali-kali
+6|108|12|Demikianlah Kami jadikan
+6|108|17|Kemudian kepada Tuhan
+6|108|21|lalu Dia memberitakan
+6|109|9|Katakanlah, "Sesungguhnya mukjizat-mukjizat
+6|109|14|Dan apakah yang
+6|110|9|dan Kami biarkan
+6|111|12|niscaya mereka tidak
+6|111|15|kecuali jika Allah
+6|112|15|Jikalau Tuhan-mu menghendaki,
+6|112|20|maka tinggalkanlah mereka
+6|114|10|Orang-orang yang telah
+6|114|19|Maka janganlah kamu
+6|115|5|Tidak ada yang
+6|115|8|dan Dia-lah yang
+6|116|10|Mereka tidak lain
+6|117|8|dan Dia lebih
+6|119|19|Dan sesungguhnya kebanyakan
+6|119|25|Sesungguhnya Tuhan-mu, Dia-lah
+6|120|4|Sesungguhnya orang yang
+6|121|10|Sesungguhnya setan itu
+6|121|16|dan jika kamu
+6|122|4|dan Kami berikan
+6|122|11|serupa dengan orang
+6|122|18|Demikianlah Kami jadikan
+6|123|7|agar mereka melakukan
+6|123|9|Dan mereka tidak
+6|124|13|Allah lebih mengetahui
+6|124|18|Orang-orang yang berdosa
+6|125|8|Dan barang siapa
+6|125|20|Begitulah Allah menimpakan
+6|126|4|Sesungguhnya Kami telah
+6|127|5|dan Dia-lah Pelindung
+6|128|9|lalu berkatalah kawan-kawan
+6|128|22|Allah berfirman, "Neraka
+6|128|31|Sesungguhnya Tuhan-mu Maha
+6|130|7|yang menyampaikan kepadamu
+6|130|10|dan memberi peringatan
+6|130|11|terhadap pertemuanmu dengan
+6|130|14|Mereka berkata, "Kami
+6|130|18|kehidupan dunia telah
+6|130|21|dan mereka menjadi
+6|132|4|Dan Tuhan-mu tidak
+6|133|4|Jika Dia menghendaki,
+6|133|7|dan menggantimu dengan
+6|133|12|sebagaimana Dia telah
+6|134|4|dan kamu sekali-kali
+6|135|7|Kelak kamu akan
+6|135|14|Sesungguhnya, orang-orang yang
+6|136|8|lalu mereka berkata
+6|136|9|sesuai dengan persangkaan
+6|136|14|Maka saji-sajian yang
+6|136|21|dan saji-sajian yang
+6|136|28|Amat buruklah ketetapan
+6|137|12|Dan kalau Allah
+6|137|17|maka tinggalkanlah mereka
+6|138|5|tidak boleh memakannya,
+6|138|11|dan ada binatang ternak yang diharamkan
+6|138|14|dan ada binatang ternak yang mereka
+6|138|22|Kelak Allah akan
+6|139|6|adalah khusus untuk
+6|139|8|dan diharamkan atas
+6|139|11|dan jika yang
+6|139|17|Kelak Allah akan
+6|139|19|Sesungguhnya Allah Maha
+6|140|15|Sesungguhnya mereka telah
+6|141|7|pohon kurma, tanam-tanaman
+6|141|11|zaitun dan delima
+6|141|13|yang serupa (bentuk
+6|141|14|dan tidak sama
+6|141|16|Makanlah dari buahnya
+6|141|27|Sesungguhnya Allah tidak
+6|142|4|Makanlah dari rezeki
+6|142|12|Sesungguhnya setan itu
+6|143|2|sepasang domba, sepasang
+6|143|8|Katakanlah, "Apakah dua
+6|143|18|Terangkanlah kepadaku dengan
+6|143|20|jika kamu memang
+6|144|6|Katakanlah, "Apakah dua
+6|144|11|ataukah yang ada
+6|144|16|Apakah kamu menyaksikan
+6|144|23|Maka siapakah yang
+6|144|34|Sesungguhnya Allah tidak
+6|145|11|kecuali kalau makanan
+6|145|15|atau darah yang
+6|145|18|atau daging babi
+6|145|21|karena sesungguhnya semua
+6|145|29|Barang siapa yang
+6|146|7|dan dari sapi
+6|146|13|selain lemak yang
+6|146|17|atau yang di
+6|146|23|Demikianlah, Kami hukum
+6|146|26|dan sesungguhnya Kami
+6|148|14|Demikian pulalah orang-orang
+6|148|22|Katakanlah, "Adakah kamu
+6|148|29|Kamu tidak mengikuti
+6|148|33|dan kamu tidak
+6|149|4|maka jika Dia
+6|150|9|Jika mereka mempersaksikan,
+6|150|14|dan janganlah kamu
+6|150|20|dan orang-orang yang tidak
+6|151|7|yaitu janganlah kamu
+6|151|11|berbuat baiklah terhadap
+6|151|13|dan janganlah kamu membunuh anak-anak
+6|151|16|karena takut kemiskinan.
+6|151|18|Kami akan memberi
+6|151|21|dan janganlah kamu mendekati
+6|151|29|dan janganlah kamu membunuh jiwa
+6|151|37|Demikian itu yang
+6|152|11|Dan sempurnakanlah takaran
+6|152|15|Kami tidak memikulkan
+6|152|20|Dan apabila kamu
+6|152|27|dan penuhilah janji
+6|152|30|Yang demikian itu
+6|153|5|dan janganlah kamu
+6|153|12|Yang demikian itu
+6|154|8|dan untuk menjelaskan
+6|154|11|dan sebagai petunjuk
+6|154|12|dan rahmat agar
+6|154|13|agar mereka beriman
+6|157|10|Sesungguhnya telah datang
+6|157|17|Maka siapakah yang
+6|157|25|Kelak Kami akan
+6|158|14|Pada hari datangnya
+6|158|33|Katakanlah, "Tunggulah olehmu
+6|159|10|Sesungguhnya urusan mereka
+6|160|6|dan barang siapa
+6|161|12|dan Ibrāhīm itu
+6|163|3|dan demikian itulah
+6|164|9|Dan tidaklah seorang
+6|164|15|dan seorang yang
+6|164|20|Kemudian kepada Tuhan-mulah
+6|165|5|dan Dia meninggikan
+6|165|10|untuk mengujimu tentang
+6|165|14|Sesungguhnya Tuhan-mu amat
+7|3|11|Amat sedikitlah kamu
+7|8|3|maka barang siapa
+7|10|8|Amat sedikitlah kamu
+7|11|4|kemudian Kami katakan
+7|11|9|maka mereka pun
+7|11|10|kecuali iblis.
+7|11|12|Dia tidak termasuk
+7|12|7|Menjawab iblis, "Saya
+7|17|11|Dan Engkau tidak
+7|18|5|Sesungguhnya barang siapa
+7|20|3|untuk menampakkan kepada
+7|20|10|dan setan berkata,
+7|20|13|-|other word order
+7|20|14|-|a mistake in the translation: "dan" (and) instead of "dari" (from)
+7|20|17|melainkan supaya kamu
+7|20|21|atau tidak menjadi
+7|22|2|Tatkala keduanya telah
+7|22|14|Kemudian Tuhan mereka
+7|22|16|"Bukankah Aku telah
+7|24|5|Dan kamu mempunyai
+7|26|9|Dan pakaian takwa
+7|26|13|Yang demikian itu
+7|27|5|sebagaimana ia telah
+7|27|10|ia menanggalkan dari
+7|27|13|untuk memperlihatkan kepada
+7|27|15|Sesungguhnya ia dan
+7|27|23|Sesungguhnya Kami telah
+7|28|10|Katakanlah, "Sesungguhnya Allah
+7|28|16|Mengapa kamu mengada-adakan
+7|29|4|Dan (katakanlah), "Luruskanlah
+7|29|13|Sebagaimana Dia telah
+7|30|6|Sesungguhnya mereka menjadikan
+7|31|11|Sesungguhnya Allah tidak
+7|32|11|Katakanlah, "Semuanya itu
+7|32|21|Demikianlah Kami menjelaskan
+7|33|10|dan perbuatan dosa,
+7|33|14|(mengharamkan) mempersekutukan Allah
+7|33|17|dengan sesuatu yang
+7|33|22|dan (mengharamkan) mengada-adakan
+7|34|3|maka apabila telah
+7|34|9|dan tidak dapat
+7|35|9|maka barang siapa
+7|35|15|dan tidak (pula)
+7|36|8|mereka kekal di
+7|37|10|Orang-orang itu akan
+7|37|15|hingga bila datang
+7|37|20|(di waktu itu)
+7|37|21|"Di mana (berhala-berhala)
+7|37|28|Orang-orang musyrik itu
+7|37|31|dan mereka mengakui
+7|37|34|bahwa mereka adalah
+7|38|13|Setiap suatu umat
+7|38|18|sehingga apabila mereka
+7|38|21|-|no Indonesian words of its own
+7|38|23|berkatalah orang-orang yang
+7|38|26|"Ya Tuhan kami,
+7|38|29|sebab itu datangkanlah
+7|38|34|Allah berfirman, "Masing-masing
+7|40|6|sekali-kali tidak akan
+7|40|11|dan tidak (pula)
+7|40|14|hingga unta masuk
+7|40|20|Demikianlah Kami memberi
+7|41|7|Demikianlah Kami memberi
+7|42|9|mereka itulah penghuni-penghuni
+7|42|12|mereka kekal di
+7|43|10|dan mereka berkata,
+7|43|13|yang telah menunjuki
+7|43|16|Dan kami sekali-kali
+7|43|23|Sesungguhnya telah datang
+7|43|28|Dan diserukan kepada
+7|44|12|Maka apakah kamu
+7|44|14|-|other word order
+7|44|18|Mereka (penduduk neraka)
+7|44|20|Kemudian seorang penyeru
+7|46|2|dan di atas
+7|46|8|Dan mereka menyeru
+7|46|14|Mereka belum lagi
+7|48|6|dengan mengatakan,
+7|48|7|"Harta yang kamu
+7|48|11|-|other word order
+7|49|7|(Kepada orang mukmin
+7|50|14|Mereka (penghuni surga)
+7|51|8|Maka pada hari
+7|53|4|Pada hari datangnya
+7|53|7|berkatalah orang-orang yang
+7|53|17|maka adakah bagi
+7|53|19|pemberi syafaat yang
+7|53|23|atau dapatkah kami
+7|53|26|yang lain dari
+7|53|30|Sungguh mereka telah
+7|54|14|Dia menutupkan malam
+7|54|17|yang mengikutinya dengan
+7|54|19|dan (diciptakan-Nya pula)
+7|54|24|Ingatlah, menciptakan dan
+7|54|28|Maha Suci Allah,
+7|55|4|Sesungguhnya Allah tidak
+7|56|9|Sesungguhnya rahmat Allah
+7|57|8|hingga apabila angin
+7|57|13|Kami halau ke
+7|57|16|lalu Kami turunkan
+7|57|17|hujan di daerah
+7|57|20|dengan sebab hujan
+7|57|24|Seperti itulah Kami
+7|58|6|dan tanah yang tidak
+7|58|12|Demikianlah Kami mengulangi
+7|59|5|lalu ia berkata,
+7|59|14|Sesungguhnya (kalau kamu
+7|64|10|Sesungguhnya mereka adalah
+7|65|4|Ia berkata,
+7|65|13|Maka mengapa kamu
+7|69|10|Dan ingatlah oleh
+7|69|18|dan Tuhan telah melebihkan
+7|69|22|Maka ingatlah nikmat-nikmat
+7|70|10|maka datangkanlah azab
+7|71|8|Apakah kamu sekalian
+7|71|11|yang kamu beserta
+7|71|12|-|other word order
+7|71|14|padahal Allah sekali-kali
+7|71|20|Maka tunggulah (azab
+7|72|10|dan tiadalah mereka
+7|73|4|Ia berkata,
+7|73|13|Sesungguhnya telah datang
+7|73|18|Unta betina Allah
+7|73|23|maka biarkanlah dia
+7|73|28|dan janganlah kamu
+7|74|7|dan memberikan tempat
+7|74|10|Kamu dirikan istana-istana
+7|74|14|dan kamu pahat
+7|74|17|maka ingatlah nikmat-nikmat
+7|74|20|dan janganlah kamu
+7|75|8|yang telah beriman
+7|75|11|"Tahukah kamu bahwa
+7|75|17|Mereka menjawab,
+7|81|7|malah kamu ini
+7|82|10|sesungguhnya mereka adalah
+7|84|3|maka perhatikanlah bagaimana
+7|85|4|Ia berkata,
+7|85|13|Sesungguhnya telah datang
+7|85|18|Maka sempurnakanlah takaran
+7|85|21|dan janganlah kamu kurangkan
+7|85|25|dan janganlah kamu membuat
+7|85|31|Yang demikian itu
+7|86|14|Dan ingatlah di
+7|86|19|Dan perhatikanlah bagaimana
+7|87|11|maka bersabarlah,
+7|87|12|hingga Allah menetapkan
+7|87|16|dan Dia adalah
+7|88|6|"Sesungguhnya kami akan
+7|88|13|kecuali kamu kembali
+7|88|17|Berkata Syuʻayb,
+7|89|14|Dan tidaklah patut
+7|89|25|Pengetahuan Tuhan kami
+7|89|30|Kepada Allah sajalah
+7|89|33|Ya Tuhan kami,
+7|92|7|orang-orang yang mendustakan Syuʻayb mereka
+7|93|10|Maka bagaimana aku
+7|94|6|melainkan Kami timpakan
+7|94|9|kesempitan dan penderitaan
+7|95|7|dan mereka berkata,
+7|95|8|"Sesungguhnya nenek moyang
+7|95|13|maka Kami timpakan
+7|95|15|sedang mereka tidak
+7|96|6|pastilah Kami akan
+7|96|8|berkah dari langit
+7|96|12|tetapi mereka mendustakan
+7|96|14|maka Kami siksa
+7|99|3|Tiadalah yang merasa
+7|100|13|dan Kami kunci
+7|101|6|Dan sungguh telah
+7|101|17|Demikianlah Allah mengunci
+7|103|11|Maka perhatikanlah bagaimana
+7|105|9|Sesungguhnya aku datang
+7|116|2|Maka tatkala mereka
+7|117|6|Maka sekonyong-konyong tongkat
+7|123|8|Sesungguhnya (perbuatan ini)
+7|123|17|maka kelak kamu
+7|126|10|(Mereka berdo`a),
+7|127|13|Firʻawn menjawab,
+7|128|6|sesungguhnya bumi (ini)
+7|128|14|Dan kesudahan yang
+7|129|10|Musa menjawab,
+7|131|6|Dan jika mereka
+7|131|13|Ketahuilah, sesungguhnya kesialan
+7|133|9|tetapi mereka tetap
+7|133|10|dan mereka adalah
+7|134|6|mohonkanlah untuk kami
+7|134|12|Sesungguhnya jika kamu
+7|134|16|pasti kami akan
+7|134|18|dan akan kami
+7|136|2|maka Kami tenggelamkan
+7|136|8|dan mereka adalah
+7|137|11|Dan telah sempurnalah
+7|137|15|untuk Bani
+7|137|20|Dan Kami hancurkan
+7|137|26|dan apa yang telah dibangun
+7|138|11|Bani Isrā`īl berkata,
+7|138|19|Musa menjawab,
+7|141|8|yaitu mereka membunuh
+7|141|12|Dan pada yang
+7|142|11|Dan berkata Musa
+7|143|11|Tuhan berfirman,
+7|143|23|Tatkala Tuhan-nya menampakkan
+7|143|32|Maka setelah Musa
+7|144|8|sebab itu berpegang
+7|144|11|dan hendaklah kamu
+7|145|11|maka (Kami berfirman),
+7|145|13|dan suruhlah kaummu
+7|145|17|nanti Aku akan
+7|146|9|Mereka jika melihat
+7|146|16|Dan jika mereka
+7|146|23|tetapi jika mereka
+7|146|29|Yang demikian itu
+7|147|7|Mereka tidak diberi
+7|148|11|Apakah mereka tidak
+7|148|19|Mereka menjadikannya (sebagai
+7|149|8|mereka pun berkata,
+7|149|15|pastilah kami menjadi
+7|150|12|Apakah kamu hendak
+7|150|15|Dan Musa pun
+7|150|22|Hārūn berkata,
+7|151|8|dan Engkau adalah
+7|152|12|Demikianlah Kami memberi
+7|153|3|kemudian bertobat sesudah
+7|153|8|sesungguhnya Tuhan kamu
+7|154|7|dan dalam tulisannya
+7|154|11|untuk orang-orang yang
+7|155|6|Maka ketika mereka
+7|155|9|Musa berkata,
+7|155|14|dan aku sebelum
+7|155|17|Apakah Engkau membinasakan
+7|155|22|Itu hanyalah cobaan
+7|155|26|Engkau sesatkan dengan
+7|155|33|Engkau-lah Yang memimpin
+7|155|35|maka ampunilah kami
+7|155|38|dan Engkau-lah pemberi
+7|156|8|sesungguhnya kami kembali
+7|156|11|Allah berfirman,
+7|156|21|Maka akan Aku
+7|156|24|yang menunaikan zakat
+7|157|5|yang (namanya) mereka
+7|157|12|yang menyuruh mereka
+7|157|14|dan melarang mereka
+7|157|17|dan menghalalkan bagi
+7|157|20|dan mengharamkan bagi
+7|157|23|dan membuang dari
+7|157|26|dan belenggu-belenggu yang
+7|157|30|Maka orang-orang yang
+7|158|13|tidak ada Tuhan
+7|158|17|Yang menghidupkan dan
+7|158|19|maka berimanlah kamu
+7|158|20|kepada Allah dan rasul-Nya,
+7|158|22|nabi yang umi
+7|160|5|dan Kami wahyukan
+7|160|15|Maka memancarlah darinya
+7|160|20|Sesungguhnya tiap-tiap suku
+7|160|25|Dan Kami naungkan
+7|160|32|(Kami berfirman), "Makanlah
+7|160|37|Mereka tidak menganiaya
+7|161|12|dan masukilah pintu
+7|161|15|niscaya Kami ampuni
+7|161|18|Kelak akan Kami
+7|162|9|maka Kami timpakan
+7|162|12|dari langit disebabkan
+7|162|14|disebabkan kezaliman mereka
+7|163|11|di waktu datang
+7|163|14|-|no Indonesian words of its own
+7|163|17|dan di hari-hari
+7|163|22|Demikianlah Kami mencoba
+7|164|13|Mereka menjawab,
+7|165|10|dan Kami timpakan
+7|165|13|siksaan yang keras,
+7|167|12|Sesungguhnya Tuhan-mu amat
+7|168|4|di antaranya ada orang-orang
+7|168|9|Dan Kami coba
+7|168|12|agar mereka kembali
+7|169|10|dan berkata,
+7|169|13|Dan kelak jika
+7|169|18|Bukankah perjanjian Taurat
+7|169|33|Dan kampung akhirat
+7|169|38|Maka apakah kamu
+7|171|6|dan mereka yakin
+7|171|10|(Dan Kami katakan
+7|171|14|serta ingatlah selalu
+7|172|9|dan Allah mengambil
+7|172|14|Mereka menjawab,
+7|172|16|kami menjadi saksi
+7|172|17|(Kami lakukan yang
+7|173|11|Maka apakah Engkau
+7|175|8|lalu dia diikuti
+7|175|10|maka jadilah dia
+7|176|10|maka perumpamaannya seperti
+7|176|20|Demikian itulah perumpamaan
+7|176|26|Maka ceritakanlah (kepada
+7|178|5|dan barang siapa
+7|179|7|mereka mempunyai hati,
+7|179|12|dan mereka mempunyai mata
+7|179|22|Mereka itu seperti
+7|179|27|Mereka itulah orang-orang
+7|180|5|dan tinggalkanlah orang-orang
+7|180|10|Nanti mereka akan
+7|183|2|Sesungguhnya rencana-Ku amat
+7|184|2|bahwa teman mereka
+7|184|6|Dia (Muhammad itu)
+7|185|11|dan kemungkinan telah
+7|185|18|Maka kepada berita
+7|186|6|Dan Allah membiarkan
+7|187|5|Katakanlah, "Sesungguhnya pengetahuan tentang kiamat
+7|187|15|Kiamat itu amat
+7|187|19|Kiamat itu tidak
+7|187|23|Mereka bertanya kepadamu
+7|187|27|Katakanlah, "Sesungguhnya pengetahuan tentang bari
+7|187|32|tetapi kebanyakan manusia
+7|188|11|Dan sekiranya aku
+7|188|21|Aku tidak lain
+7|189|11|Maka setelah dicampurinya,
+7|189|14|kandungan yang ringan,
+7|189|18|Kemudian tatkala dia
+7|190|8|Maka Maha Tinggi
+7|193|6|sama saja (hasilnya)
+7|194|8|Maka serulah berhala-berhala
+7|194|11|jika kamu memang
+7|195|4|atau mempunyai tangan
+7|195|9|atau mempunyai mata
+7|195|14|atau mempunyai telinga
+7|195|19|Katakanlah, "Panggillah berhala-berhalamu
+7|198|6|Dan kamu melihat
+7|200|7|Sesungguhnya Allah Maha
+7|201|3|bila mereka ditimpa
+7|201|9|maka ketika itu
+7|203|7|Katakanlah, "Sesungguhnya aku
+7|203|15|Al-Qur`ān ini adalah
+7|205|6|dan dengan tidak
+7|205|12|dan janganlah kamu
+8|1|3|Katakanlah, "Harta rampasan
+8|1|7|sebab itu bertakwalah
+8|1|12|dan taatlah kepada
+8|2|8|dan apabila dibacakan
+8|2|14|dan hanya kepada
+8|4|4|Mereka akan memperoleh
+8|7|7|sedang kamu menginginkan
+8|7|14|dan Allah menghendaki
+8|7|20|dan memusnahkan orang-orang
+8|10|8|Dan kemenangan itu
+8|10|14|Sesungguhnya Allah Maha
+8|11|5|dan Allah menurunkan
+8|11|10|untuk menyucikan kamu
+8|11|11|dengan hujan itu
+8|11|12|dan menghilangkan dari
+8|11|16|dan untuk menguatkan
+8|11|19|dan memperteguh dengannya
+8|12|10|Kelak akan Aku
+8|13|5|dan barang siapa
+8|16|4|kecuali berbelok untuk
+8|16|7|atau hendak menggabungkan
+8|16|11|maka sesungguhnya orang
+8|16|14|dari Allah, dan
+8|16|18|Dan amat buruklah
+8|17|5|dan bukan kamu
+8|17|12|(Allah berbuat demikian
+8|17|17|Sesungguhnya Allah Maha
+8|19|5|dan jika kamu berhenti;
+8|19|10|dan jika kamu kembali,
+8|19|13|dan angkatan perangmu
+8|19|20|dan sesungguhnya Allah
+8|23|6|Dan jikalau Allah
+8|24|3|penuhilah seruan Allah
+8|24|10|dan ketahuilah bahwa
+8|24|17|dan sesungguhnya kepada-Nya-lah
+8|25|8|Dan ketahuilah bahwa
+8|26|11|maka Allah memberi
+8|26|12|dan dijadikan-Nya kamu
+8|26|14|dan diberi-Nya kamu
+8|29|14|Dan Allah mempunyai
+8|30|10|Mereka memikirkan tipu
+8|30|13|Dan Allah sebaik-baik
+8|31|4|mereka berkata,
+8|31|12|(Al-Qur`ān) ini tidak
+8|32|10|maka hujanilah kami
+8|32|15|atau datangkanlah kepada
+8|33|6|Dan tidaklah (pula)
+8|34|13|Orang-orang yang berhak
+8|35|8|Maka rasakanlah azab
+8|36|9|Mereka akan menafkahkan
+8|36|10|kemudian menjadi sesalan
+8|36|14|dan mereka akan
+8|36|16|Dan ke dalam
+8|37|15|Mereka itulah orang-orang
+8|39|9|Jika mereka berhenti
+8|40|6|Dia adalah sebaik-baik
+8|41|5|maka sesungguhnya seperlima
+8|41|9|kerabat rasul, anak-anak
+8|41|11|anak-anak yatim, orang-orang
+8|41|12|orang-orang miskin dan
+8|41|13|dan ibnus sabīl,
+8|41|15|jika kamu beriman
+8|41|18|kepada Allah dan
+8|41|19|dan kepada apa
+8|41|23|di hari Furqān,
+8|41|28|Dan Allah Maha
+8|42|10|Sekiranya kamu mengadakan
+8|42|15|akan tetapi (Allah
+8|42|21|yaitu agar orang
+8|42|26|dan agar orang
+8|42|27|-|other word order
+8|42|31|Sesungguhnya Allah Maha
+8|43|6|Dan sekiranya Allah
+8|43|16|Sesungguhnya Allah Maha
+8|44|7|dan kamu ditampakkan-Nya
+8|44|8|pada penglihatan mata mereka,
+8|44|15|Dan hanyalah kepada
+8|46|9|Sesungguhnya Allah beserta
+8|47|13|Dan (ilmu) Allah
+8|48|15|Maka tatkala kedua
+8|48|18|setan itu balik
+8|48|21|seraya berkata,
+8|48|25|sesungguhnya saya dapat
+8|48|33|Dan Allah sangat
+8|49|10|(Allah berfirman),
+8|52|6|Mereka mengingkari ayat-ayat
+8|52|12|Sesungguhnya Allah Maha
+8|53|3|sekali-kali tidak akan
+8|53|10|hingga kaum itu
+8|53|14|dan sesungguhnya Allah
+8|54|6|Mereka mendustakan ayat-ayat
+8|54|9|maka Kami membinasakan
+8|54|11|dan Kami tenggelamkan
+8|54|14|dan kesemuanya adalah
+8|58|9|Sesungguhnya Allah tidak
+8|59|5|Sesungguhnya mereka tidak
+8|60|9|(yang dengan persiapan
+8|60|14|dan orang orang
+8|60|17|yang kamu tidak
+8|60|21|Apa saja yang kamu
+8|61|8|Sesungguhnya Dia-lah Yang
+8|62|7|Dia-lah yang memperkuatmu
+8|63|3|Walaupun kamu membelanjakan
+8|63|17|Sesungguhnya Dia Maha
+8|65|6|Jika ada dua
+8|65|13|Dan jika ada
+8|66|8|Maka jika ada
+8|66|15|dan jika diantaramu
+8|66|23|Dan Allah beserta
+8|67|11|Kamu menghendaki harta
+8|67|17|Dan Allah Maha
+8|69|5|dan bertakwalah kepada
+8|69|7|sesungguhnya Allah Maha
+8|70|8|"Jika Allah mengetahui
+8|70|14|niscaya Dia akan
+8|70|16|dari apa yang telah
+8|70|19|dan Dia akan
+8|70|21|Dan Allah Maha
+8|71|10|Dan Allah Maha
+8|72|10|dan orang-orang yang memberikan
+8|72|13|mereka itu satu
+8|72|17|Dan (terhadap) orang-orang
+8|72|29|(Akan tetapi) jika
+8|72|41|Dan Allah Maha
+8|73|5|Jika kamu (hai
+8|74|14|Mereka memperoleh ampunan
+8|75|9|Orang-orang yang mempunyai
+8|75|17|Sesungguhnya Allah Maha
+9|3|15|Kemudian jika kamu
+9|3|20|dan jika kamu
+9|3|27|Dan beritakanlah kepada
+9|4|5|dan mereka tidak
+9|4|9|dan tidak (pula)
+9|4|13|maka terhadap mereka
+9|4|14|-|other word order
+9|4|18|Sesungguhnya Allah menyukai
+9|5|14|Jika mereka bertobat,
+9|5|22|Sesungguhnya Allah Maha
+9|6|13|Demikian itu disebabkan
+9|7|8|kecuali orang-orang yang
+9|7|14|Maka selama mereka
+9|7|17|hendaklah kamu berlaku
+9|7|19|Sesungguhnya Allah menyukai
+9|8|10|Mereka menyenangkan hatimu
+9|9|8|Sesungguhnya amat buruklah
+9|10|7|Dan mereka itulah
+9|11|9|Dan Kami menjelaskan
+9|12|9|maka perangilah pemimpin-pemimpin
+9|12|12|karena sesungguhnya mereka
+9|12|16|agar supaya mereka
+9|13|12|Mengapakah kamu takut
+9|13|13|Padahal Allah-lah yang
+9|15|3|Dan Allah menerima
+9|15|8|Allah maha Mengetahui
+9|16|10|dan tidak mengambil
+9|16|12|-|other word order
+9|16|17|-|other word order
+9|16|20|Dan Allah Maha
+9|17|11|Itulah orang-orang yang
+9|18|4|ialah orang-orang yang
+9|18|9|serta tetap mendirikan
+9|18|17|maka merekalah orang-orang
+9|19|15|Mereka tidak sama
+9|19|19|dan Allah tidak
+9|20|13|dan itulah orang-orang
+9|22|3|Sesungguhnya di sisi
+9|23|3|janganlah kamu jadikan
+9|23|8|jika mereka lebih
+9|23|13|dan siapa di
+9|24|7|kaum keluargamu, harta
+9|24|8|harta kekayaan yang
+9|24|10|perniagaan yang kamu
+9|24|11|yang kamu khawatirkan
+9|24|13|dan rumah-rumah tempat
+9|24|14|yang kamu sukai,
+9|24|15|adalah lebih kamu
+9|24|17|dari pada Allah
+9|24|20|dan dari berjihad
+9|24|23|maka tunggulah sampai
+9|24|24|sampai Allah mendatangkan
+9|24|28|Dan Allah tidak
+9|25|6|dan (ingatlah) peperangan
+9|25|11|maka jumlah yang
+9|25|15|dan bumi yang
+9|26|15|dan demikianlah pembalasan
+9|27|9|Allah Maha Pengampun
+9|28|13|Dan jika kamu
+9|28|23|Sesungguhnya Allah Maha
+9|29|8|dan mereka tidak
+9|29|14|dan tidak beragama
+9|29|18|(yaitu orang-orang) yang
+9|29|22|sampai mereka membayar
+9|29|25|dengan patuh sedang
+9|29|27|sedang mereka dalam
+9|30|10|Demikian itulah ucapan
+9|30|13|mereka meniru perkataan
+9|30|19|Dilaknati Allah-lah mereka;
+9|30|21|bagaimana mereka sampai
+9|31|10|padahal mereka hanya
+9|31|12|-|its "not" is in the part before
+9|31|16|tidak ada Tuhan
+9|31|20|Maha suci Allah
+9|34|8|benar-benar memakan harta
+9|34|12|dan mereka menghalang-halangi
+9|34|16|Dan orang-orang yang
+9|35|11|(lalu dikatakan) kepada
+9|35|15|maka rasakanlah sekarang
+9|36|18|Itulah (ketetapan) agama
+9|36|21|maka janganlah kamu
+9|36|25|dan perangilah kaum
+9|36|31|dan ketahuilah bahwasanya
+9|37|9|mereka menghalalkannya pada
+9|37|11|dan mengharamkannya pada
+9|37|13|agar mereka dapat
+9|37|18|maka mereka menghalalkan
+9|37|22|(Setan) menjadikan mereka
+9|37|26|Dan Allah tidak
+9|38|15|Apakah kamu puas
+9|38|20|Padahal kenikmatan hidup
+9|39|11|Allah Maha Kuasa
+9|40|5|(yaitu) ketika orang-orang
+9|40|11|ketika keduanya berada
+9|40|15|di waktu dia
+9|40|23|Maka Allah menurunkan
+9|40|27|dan membantunya dengan
+9|40|31|dan Allah menjadikan
+9|40|36|Dan kalimat Allah
+9|40|40|Allah Maha Perkasa
+9|41|9|Yang demikian itu
+9|42|11|Mereka akan bersumpah
+9|44|11|Dan Allah mengetahui
+9|47|14|Dan Allah mengetahui
+9|49|7|Ketahuilah, bahwa mereka
+9|49|11|Dan sesungguhnya Jahanam
+9|50|4|dan jika kamu
+9|51|10|dan hanyalah kepada
+9|52|7|Dan Kami menunggu-nunggu
+9|52|16|atau (azab) dengan
+9|52|18|Sebab itu tunggulah,
+9|53|8|Sesungguhnya kamu adalah
+9|54|11|dan mereka tidak
+9|54|14|melainkan dengan malas,
+9|54|17|dan tidak (pula)
+9|55|5|Sesungguhnya Allah menghendaki
+9|59|7|dan berkata,
+9|59|8|"Cukuplah Allah bagi
+9|59|10|Allah akan memberikan
+9|59|15|sesungguhnya kami adalah
+9|60|8|untuk (memerdekakan) budak,
+9|60|10|orang-orang yang berutang,
+9|60|11|untuk jalan Allah,
+9|60|14|dan orang-orang yang sedang
+9|60|16|sebagai suatu ketetapan
+9|60|19|dan Allah Maha
+9|61|7|Katakanlah, "Ia mempercayai
+9|61|19|Dan orang-orang yang
+9|63|13|Itu adalah kehinaan
+9|64|10|Katakanlah kepada mereka,
+9|65|7|Katakanlah, "Apakah dengan
+9|66|6|Jika Kami memaafkan
+9|67|5|mereka menyuruh membuat
+9|67|12|Mereka telah lupa
+9|67|15|Sesungguhnya orang-orang munafik
+9|68|9|Cukuplah neraka itu
+9|68|11|dan Allah melaknati
+9|68|13|dan bagi mereka
+9|69|10|Maka mereka telah
+9|69|12|dan kamu telah
+9|69|14|sebagaimana orang-orang yang
+9|69|23|Mereka itu, amalannya
+9|69|29|dan mereka itulah
+9|70|15|Telah datang kepada
+9|70|18|maka Allah tidaklah
+9|71|5|Mereka menyuruh (mengerjakan)
+9|71|17|Mereka itu akan
+9|71|20|sesungguhnya Allah Maha
+9|72|16|Dan keridaan Allah
+9|72|20|itu adalah keberuntungan
+9|73|7|Tempat mereka ialah
+9|73|9|Dan itu adalah
+9|74|15|dan mereka tidak mencela
+9|74|24|Maka jika mereka
+9|74|29|dan jika mereka
+9|74|38|dan mereka sekali-kali
+9|79|14|Allah akan membalas
+9|79|17|dan untuk mereka
+9|80|15|Yang demikian itu
+9|80|20|Dan Allah tidak
+9|81|6|dan mereka tidak
+9|81|14|dan mereka berkata,
+9|81|15|"Janganlah kamu berangkat
+9|81|19|Katakanlah, "Api neraka
+9|81|24|jika mereka mengetahui.
+9|83|17|Sesungguhnya kamu telah
+9|84|11|Sesungguhnya mereka telah
+9|85|4|Sesungguhnya Allah menghendaki
+9|88|8|Dan mereka itulah
+9|88|11|dan mereka itulah (pula)
+9|89|10|Itulah kemenangan yang
+9|90|11|Kelak orang-orang yang
+9|91|18|Tidak ada jalan
+9|91|23|Dan Allah Maha
+9|92|13|lalu mereka kembali,
+9|92|14|sedang mata mereka
+9|92|19|lantaran mereka tidak
+9|93|7|Mereka rela berada
+9|94|5|Katakanlah, "Janganlah kamu
+9|94|16|Dan Allah serta
+9|94|20|kemudian kamu dikembalikan
+9|94|26|lalu Dia memberitakan
+9|95|8|Maka berpalinglah dari
+9|95|10|karena sesungguhnya mereka
+9|96|4|Tetapi jika sekiranya
+9|97|13|Dan Allah Maha
+9|98|10|merekalah yang akan
+9|98|13|Dan Allah Maha
+9|99|15|Ketahuilah, sesungguhnya nafkah
+9|99|19|Kelak Allah akan
+9|99|23|Sesungguhnya Allah Maha
+9|100|8|Allah rida kepada
+9|100|13|dan Allah menyediakan
+9|100|16|yang mengalir sungai-sungai
+9|100|22|Itulah kemenangan yang
+9|101|5|dan (juga) di
+9|101|8|Mereka keterlaluan dalam
+9|101|13|(tetapi) Kami-lah yang
+9|101|15|Nanti, mereka akan
+9|102|8|Mudah-mudahan, Allah menerima
+9|102|13|Sesungguhnya Allah Maha
+9|103|9|Sesungguhnya doa kamu
+9|103|13|Dan Allah Maha
+9|105|7|dan kamu akan
+9|105|12|lalu diberitakan-Nya kepada
+9|106|9|Dan Allah Maha
+9|107|15|Mereka sesungguhnya bersumpah,
+9|107|16|"Kami tidak menghendaki,
+9|108|4|Sesungguhnya masjid yang
+9|108|15|Di dalamnya, ada
+9|108|20|Dan Allah menyukai
+9|109|9|ataukah orang-orang yang
+9|109|17|lalu bangunannya itu
+9|109|19|ke dalam neraka
+9|109|22|Dan Allah tidak
+9|110|12|Dan Allah Maha
+9|111|10|Mereka berperang pada
+9|111|16|(Itu telah menjadi)
+9|111|23|Dan siapakah yang
+9|111|28|Maka bergembiralah dengan
+9|111|33|dan itulah kemenangan
+9|112|6|yang menyuruh berbuat
+9|112|8|dan mencegah berbuat
+9|112|11|dan yang memelihara
+9|112|14|Dan gembirakanlah orang-orang
+9|114|10|Maka tatkala jelas
+9|114|18|Sesungguhnya Ibrāhīm adalah
+9|115|13|Sesungguhnya Allah Maha
+9|116|6|Dia menghidupkan dan
+9|116|8|Dan sekali-kali tidak
+9|117|7|yang mengikuti nabi
+9|117|12|setelah hati segolongan
+9|117|23|Sesungguhnya Allah Maha
+9|118|11|dan jiwa mereka
+9|118|14|serta mereka telah
+9|118|15|bahwa tidak ada
+9|118|22|Kemudian, Allah menerima
+9|118|26|Sesungguhnya Allah-lah Yang
+9|120|18|Yang demikian itu ialah
+9|120|25|-|its "not" is in the part before
+9|120|30|dan tidak (pula) menginjak
+9|120|32|suatu tempat yang
+9|120|33|yang membangkitkan amarah
+9|120|35|dan tidak menimpakan
+9|120|40|melainkan dituliskanlah bagi
+9|120|46|Sesungguhnya Allah tidak
+9|121|6|dan tidak melintasi
+9|121|12|karena Allah akan
+9|122|5|Mengapa tidak pergi
+9|122|15|dan untuk memberi
+9|122|17|apabila mereka telah
+9|123|11|dan ketahuilah bahwasanya
+9|124|11|Adapun orang-orang yang
+9|127|14|Allah telah memalingkan
+9|129|5|tidak ada Tuhan
+9|129|9|Hanya kepada-Nya aku
+9|129|11|dan Dia adalah
+10|1|1|Inilah ayat-ayat Al-Qur`ān
+10|2|11|dan gembirakanlah orang-orang
+10|2|14|bahwa mereka mempunyai
+10|2|16|kedudukan yang tinggi
+10|2|20|Orang-orang kafir berkata,
+10|3|16|Tiada seorang pun
+10|3|23|(Zat) yang demikian
+10|3|27|Maka apakah kamu
+10|4|3|sebagai janji yang
+10|4|6|sesungguhnya Allah menciptakan
+10|4|17|Dan untuk orang-orang
+10|5|13|Allah tidak menciptakan
+10|5|19|Dia menjelaskan tanda-tanda
+10|9|8|di bawah mereka
+10|10|7|Dan penutup doa
+10|11|10|Maka Kami biarkan
+10|12|6|duduk atau berdiri,
+10|12|10|tetapi setelah Kami
+10|12|18|untuk (menghilangkan) bahaya
+10|12|21|Begitulah orang-orang yang
+10|13|13|Demikianlah Kami memberi
+10|15|16|Katakanlah, "Tidaklah patut
+10|15|25|Aku tidak mengikut,
+10|15|31|Sesungguhnya aku takut
+10|16|10|Sesungguhnya aku telah
+10|16|16|Maka apakah kamu
+10|17|10|Sesungguhnya, tiadalah beruntung
+10|18|14|Katakanlah, "Apakah kamu
+10|18|25|Maha Suci Allah
+10|19|7|Kalau tidaklah karena
+10|20|7|Maka katakanlah, "Sesungguhnya
+10|20|11|sebab itu tunggu
+10|21|13|Katakanlah, "Allah lebih
+10|21|17|Sesungguhnya malaikat-malaikat Kami
+10|22|6|Sehingga apabila kamu
+10|22|11|dan meluncurlah bahtera
+10|22|15|dan mereka bergembira
+10|22|17|datanglah angin badai,
+10|22|20|dan (apabila) gelombang
+10|22|25|dan mereka yakin
+10|22|26|bahwa mereka telah
+10|22|29|maka mereka berdoa
+10|22|31|dengan mengikhlaskan ketaatan
+10|22|34|(Mereka berkata), "Sesungguhnya
+10|22|38|pastilah kami akan
+10|23|9|Hai manusia, sesungguhnya
+10|23|15|(hasil kezalimanmu) itu
+10|23|18|kemudian kepada Kami-lah
+10|23|21|lalu Kami kabarkan
+10|24|8|lalu tumbuhlah dengan
+10|24|12|di antaranya ada
+10|24|16|Hingga apabila bumi
+10|24|21|dan memakai (pula)
+10|24|22|dan pemilik-pemiliknya mengira
+10|24|27|tiba-tiba datanglah kepadanya
+10|24|29|pada waktu malam
+10|24|32|lalu Kami jadikan
+10|24|34|seakan-akan belum pernah
+10|24|38|Demikianlah Kami menjelaskan
+10|26|4|Dan muka mereka
+10|26|10|Mereka itulah penghuni
+10|26|13|mereka kekal di
+10|27|8|Tidak ada bagi
+10|27|14|seakan-akan muka mereka
+10|27|21|Mereka itulah penghuni
+10|27|24|mereka kekal di
+10|28|10|Lalu, Kami pisahkan
+10|30|6|dan mereka dikembalikan
+10|30|11|dan lenyaplah dari
+10|31|10|dan siapakah yang mengeluarkan
+10|31|15|dan mengeluarkan yang
+10|31|19|dan siapakah yang mengatur
+10|31|22|Maka mereka akan
+10|31|24|Maka katakanlah, "Mangapa
+10|32|4|maka tidak ada
+10|32|9|Maka bagaimanakah kamu
+10|34|9|katakanlah, "Allah-lah yang
+10|34|15|maka bagaimanakah kamu
+10|35|8|Katakanlah, "Allah-lah yang
+10|35|12|Maka apakah orang-orang
+10|35|25|Mengapa kamu (berbuat
+10|36|5|Sesungguhnya persangkaan itu
+10|36|12|Sesungguhnya Allah Maha
+10|37|9|akan tetapi (Al-Qur`ān
+10|37|16|tidak ada keraguan
+10|38|3|Katakanlah, "(Kalau benar
+10|39|9|Demikianlah orang-orang yang
+10|39|14|Maka perhatikanlah bagaimana
+10|40|9|Tuhan-mu lebih mengetahui
+10|42|4|Apakah kamu dapat
+10|43|4|apakah dapat kamu
+10|45|11|Sesungguhnya rugilah orang-orang
+10|47|3|maka apabila telah
+10|49|11|Tiap-tiap umat mempunyai
+10|49|14|Apabila telah datang
+10|49|20|dan tidak (pula) mendahulukan(nya).
+10|51|5|-|no Indonesian words of its own
+10|51|6|Apakah sekarang (baru
+10|53|3|Katakanlah, "Ya, demi
+10|53|8|dan kamu sekali-kali
+10|54|10|dan mereka menyembunyikan
+10|54|15|Dan telah diberi
+10|54|18|sedang mereka tidak
+10|55|7|Ingatlah, sesungguhnya janji
+10|57|7|dan penyembuh bagi
+10|57|11|dan petunjuk serta
+10|59|8|lalu kamu jadikan
+10|59|12|Katakanlah, "Apakah Allah
+10|59|16|atau kamu mengada-adakan
+10|60|9|Sesungguhnya Allah benar-benar
+10|61|9|dan kamu tidak mengerjakan
+10|61|17|di waktu kamu
+10|61|20|Tidak luput dari
+10|61|32|Tidak ada yang
+10|61|36|-|other word order
+10|64|7|Tidak ada perubahan
+10|64|11|Yang demikian itu
+10|65|3|Sesungguhnya kekuasaan itu
+10|65|7|Dia-lah Yang Maha
+10|66|9|Dan orang-orang yang menyeru
+10|66|17|Mereka tidak mengikuti
+10|67|9|Sesungguhnya pada yang
+10|68|4|Maha Suci Allah;
+10|68|5|Dia-lah Yang Maha
+10|68|7|kepunyaan-Nya apa yang
+10|68|14|Kamu tidak mempunyai
+10|68|19|Pantaskah kamu
+10|70|6|kemudian Kami rasakan
+10|70|10|disebabkan kekafiran mereka
+10|71|8|jika terasa berat
+10|71|14|dengan ayat-ayat Allah
+10|71|16|maka kepada Allah-lah
+10|71|19|karena itu bulatkanlah
+10|71|21|dan (kumpulkanlah) sekutu-sekutumu
+10|71|22|Kemudian, janganlah
+10|71|28|lalu lakukanlah
+10|72|6|Upahku tidak lain
+10|73|8|dan Kami tenggelamkan
+10|73|12|Maka perhatikanlah bagaimana
+10|74|17|Demikianlah Kami mengunci
+10|81|8|sesungguhnya Allah akan
+10|81|11|Sesungguhnya Allah tidak
+10|83|14|Sesungguhnya Firʻawn itu
+10|85|4|Ya Tuhan kami
+10|87|14|serta gembirakanlah
+10|88|2|"Ya Tuhan kami, sesungguhnya
+10|88|4|telah memberi kepada
+10|88|12|ya Tuhan Kami, akibatnya
+10|88|16|Ya Tuhan kami, binasakanlah
+10|88|23|maka mereka tidak
+10|90|9|hingga bila Firʻawn
+10|90|13|berkatalah dia
+10|90|15|bahwa tidak ada
+10|90|24|dan saya termasuk
+10|92|7|dan sesungguhnya kebanyakan
+10|93|14|Sesungguhnya Tuhan kamu
+10|94|13|Sesungguhnya telah datang
+10|98|6|selain kaum Yūnus
+10|98|9|Tatkala mereka (kaum
+10|98|11|Kami hilangkan dari
+10|98|13|azab yang menghinakan
+10|98|18|dan Kami beri
+10|99|9|Maka apakah kamu
+10|100|8|dan Allah menimpakan
+10|101|6|Tidaklah bermanfaat tanda
+10|102|9|Katakanlah, "Maka
+10|103|5|demikianlah menjadi kewajiban
+10|104|9|maka (ketahuilah) aku
+10|104|16|tetapi aku menyembah
+10|104|21|dan aku telah
+10|106|10|sebab jika kamu
+10|107|9|Dan jika Allah
+10|107|15|Dia memberikan kebaikan
+10|107|21|dan Dia-lah Yang
+10|108|8|sebab itu barang
+10|108|13|Dan barang siapa
+10|108|18|Dan aku bukanlah
+10|109|8|dan Dia adalah
+11|1|1|(inilah) suatu kitab
+11|2|4|Sesungguhnya aku (Muhammad)
+11|3|6|(Jika kamu mengerjakan
+11|3|12|dan Dia akan memberi
+11|3|17|Jika kamu berpaling
+11|4|3|dan Dia Maha
+11|5|6|Ingatlah, pada waktu
+11|5|15|sesungguhnya Allah Maha
+11|6|12|Semuanya tertulis
+11|7|16|dan jika kamu
+11|8|10|lngatlah, pada waktu
+11|10|10|sesungguhnya dia sangat
+11|12|9|karena khawatir bahwa
+11|12|11|"Mengapa tidak diturunkan
+11|12|19|Sesungguhnya kamu hanyalah
+11|12|22|dan Allah Pemelihara
+11|13|3|Katakanlah, "(Kalau
+11|13|9|dan panggillah
+11|13|15|jika kamu memang
+11|14|3|maka (katakanlah olehmu)
+11|14|8|dan bahwasanya tidak
+11|14|13|maka maukah kamu
+11|17|15|Mereka itu beriman
+11|17|18|Dan barang siapa
+11|17|25|karena itu janganlah
+11|17|30|Sesungguhnya (Al-Qur`ān) itu
+11|18|7|Mereka itu akan
+11|18|11|dan para saksi
+11|18|18|Ingatlah, kutukan Allah
+11|20|14|Siksaan itu
+11|20|17|Mereka selalu tidak
+11|23|8|mereka itu adalah
+11|23|11|mereka kekal di
+11|24|6|Adakah kedua golongan
+11|24|9|Maka tidakkah kamu
+11|26|5|Sesungguhnya aku khawatir
+11|27|8|melainkan (sebagai) seorang
+11|27|11|dan kami tidak melihat orang-orang
+11|27|18|yang lekas percaya
+11|27|20|dan kami tidak melihat kamu
+11|28|9|dan diberinya aku
+11|28|13|tetapi rahmat itu
+11|28|15|Apa akan kami
+11|29|5|Upahku hanyalah dari
+11|29|10|dan aku sekali-kali
+11|29|15|Sesungguhnya mereka akan
+11|30|7|Maka tidakkah kamu
+11|31|9|dan tidak (pula)
+11|31|13|dan tidak juga
+11|31|22|Allah lebih mengetahui
+11|31|27|sesungguhnya aku, kalau
+11|34|14|Dia adalah Tuhan-mu
+11|35|3|Katakanlah, "Jika
+11|37|9|sesungguhnya mereka itu
+11|38|10|Berkatalah Nūḥ
+11|40|6|Kami berfirman,
+11|40|9|dari masing-masing binatang
+11|40|13|dan keluargamu,
+11|40|14|kecuali orang yang
+11|40|21|Dan tidak beriman
+11|41|7|Sesungguhnya Tuhan-ku
+11|42|9|sedang anak itu
+11|42|12|"Hai anakku,
+11|42|15|dan janganlah kamu
+11|43|7|Nūḥ berkata,
+11|43|17|Dan gelombang menjadi
+11|44|4|dan hai langit
+11|44|6|dan air pun
+11|44|8|perintah pun diselesaikan
+11|44|10|dan bahtera itu
+11|46|6|sesungguhnya (perbuatannya) perbuatan
+11|46|10|Sebab itu janganlah
+11|46|17|Sesungguhnya Aku memperingatkan
+11|47|12|Dan sekiranya Engkau
+11|47|16|niscaya aku akan
+11|48|11|Dan ada (pula)
+11|49|6|tidak pernah kamu
+11|49|15|Maka bersabarlah;
+11|49|16|sesungguhnya kesudahan yang
+11|50|4|Ia berkata,
+11|50|13|Kamu hanyalah mengada-adakan
+11|51|5|Upahku tidak lain
+11|51|11|Maka tidakkah kamu
+11|52|3|lalu bertobatlah
+11|52|6|niscaya Dia menurunkan
+11|52|10|dan Dia akan
+11|52|14|dan janganlah kamu
+11|54|7|Hūd menjawab,
+11|56|6|Tidak ada suatu
+11|56|13|Sesungguhnya Tuhan-ku di
+11|57|8|Dan Tuhan-ku akan
+11|57|15|Sesungguhnya Tuhan-ku adalah
+11|58|3|Kami selamatkan Hūd
+11|58|10|dan Kami selamatkan
+11|59|7|dan mereka menuruti
+11|59|8|perintah semua penguasa
+11|60|7|Ingatlah, sesungguhnya kaum
+11|60|12|Ingatlah kebinasaanlah
+11|61|4|Ṣālīḥ berkata,
+11|61|13|Dia telah menciptakan
+11|61|19|karena itu mohonlah
+11|61|23|Sesungguhnya Tuhan-ku amat
+11|62|8|apakah kamu melarang
+11|62|14|dan sesungguhnya kami
+11|63|9|dan diberi-Nya aku
+11|63|12|maka siapakah yang
+11|63|18|Sebab itu kamu
+11|64|6|sebab itu biarkanlah
+11|64|11|dan janganlah kamu
+11|64|14|yang akan menyebabkan
+11|65|7|itu adalah janji
+11|66|13|Sesungguhnya Tuhan-mu Dia-lah
+11|68|4|Ingatlah, sesungguhnya kaum
+11|68|9|Ingatlah, kebinasaanlah
+11|69|7|Ibrāhīm menjawab,
+11|69|9|maka tidak lama
+11|70|10|Malaikat itu berkata,
+11|72|8|Sesungguhnya ini benar-benar
+11|73|5|(Itu adalah) rahmat
+11|73|11|Sesungguhnya Allah Maha
+11|76|4|sesungguhnya telah datang
+11|76|9|dan sesungguhnya mereka
+11|78|9|Lūṭ berkata,
+11|78|16|maka bertakwalah kepada
+11|78|22|Tidak adakah di
+11|81|8|sebab itu pergilah
+11|81|13|dan janganlah ada
+11|81|19|Sesungguhnya dia akan
+11|81|23|karena sesungguhnya saat
+11|81|26|bukankah subuh itu
+11|83|3|dan siksaan itu
+11|84|4|Ia berkata,
+11|84|13|Dan janganlah kamu
+11|84|17|sesungguhnya aku melihat
+11|85|5|dan janganlah kamu merugikan
+11|86|7|Dan aku bukanlah
+11|87|9|atau melarang kami
+11|87|16|Sesungguhnya kamu adalah
+11|88|13|Dan aku tidak
+11|88|21|Aku tidak bermaksud
+11|88|27|Dan tidak ada
+11|88|31|Hanya kepada Allah
+11|89|17|sedang kaum Lūṭ
+11|90|5|Sesungguhnya Tuhan-ku Maha
+11|91|7|dan sesungguhnya kami
+11|91|11|kalau tidaklah karena
+11|91|14|sedang kamu pun
+11|92|10|Sesungguhnya (pengetahuan) Tuhan-ku
+11|93|6|Kelak kamu akan
+11|93|15|Dan tunggulah azab
+11|94|10|dan orang-orang yang zalim
+11|94|14|lalu jadilah mereka
+11|95|4|Ingatlah, kebinasaanlah
+11|98|6|Neraka itu
+11|99|6|Laknat itu
+11|100|6|di antara negeri-negeri
+11|101|5|karena itu tiadalah
+11|101|14|-|other word order
+11|101|20|Dan sembahan-sembahan itu
+11|102|8|Sesungguhnya azab-Nya itu
+11|103|8|Hari kiamat itu
+11|105|7|maka di antara
+11|107|10|Sesungguhnya Tuhan-mu Maha
+11|108|15|sebagai karunia
+11|109|7|Mereka tidak menyembah
+11|109|15|Dan sesungguhnya Kami
+11|110|6|Dan seandainya tidak
+11|110|13|Dan sesungguhnya mereka
+11|111|6|Sesungguhnya Dia Maha
+11|112|8|Sesungguhnya Dia Maha
+11|113|7|dan sekali-kali kamu
+11|113|14|kemudian kamu tidak
+11|114|7|Sesungguhnya perbuatan-perbuatan yang
+11|114|11|Itulah peringatan
+11|116|18|dan orang-orang yang zalim
+11|118|7|tetapi mereka senantiasa
+11|119|4|Dan untuk itulah
+11|119|6|Kalimat Tuhan-mu
+11|120|10|dan dalam surah
+11|123|11|Dan sekali-kali Tuhan-mu
+12|1|1|Ini adalah ayat-ayat
+12|3|5|dengan mewahyukan
+12|3|10|dan sesungguhnya kamu
+12|5|10|Sesungguhnya setan itu
+12|6|7|dan disempurnakan-Nya nikmat-Nya
+12|6|10|dan kepada keluarga
+12|6|13|sebagaimana Dia telah
+12|6|15|kepada dua orang
+12|6|21|Sesungguhnya Tuhan-mu Maha
+12|15|9|dan (di waktu dia
+12|17|5|dan kami tinggalkan
+12|17|9|lalu dia dimakan
+12|17|11|dan kamu sekali-kali
+12|17|15|sekali pun kami
+12|18|5|Ya`qūb berkata,
+12|18|11|maka kesabaran yang
+12|18|13|Dan Allah sajalah
+12|19|6|dia berkata,
+12|19|10|Kemudian, mereka
+12|19|12|Dan Allah Maha
+12|21|14|Dan demikian pulalah
+12|21|23|Dan Allah berkuasa
+12|22|6|Demikianlah, Kami
+12|23|12|Yūsuf berkata,
+12|23|15|sungguh tuanku telah
+12|23|19|Sesungguhnya orang-orang yang
+12|24|3|dan Yūsuf pun
+12|24|10|Demikianlah agar Kami
+12|24|15|Sesungguhnya Yūsuf itu
+12|25|10|Wanita itu berkata,
+12|26|5|dan seorang saksi
+12|28|10|sesungguhnya tipu daya
+12|29|4|dan (kamu hai
+12|29|6|karena kamu sesungguhnya
+12|30|6|menggoda bujangnya
+12|30|10|sesungguhnya cintanya
+12|30|13|Sesungguhnya kami
+12|31|5|dan disediakannya bagi
+12|31|8|dan diberikannya kepada
+12|31|13|kemudian dia berkata
+12|31|14|"Keluarlah (tampakkanlah
+12|31|16|Maka tatkala wanita-wanita
+12|31|19|dan mereka melukai
+12|31|21|dan berkata, "Maha
+12|31|27|Sesungguhnya ini tidak
+12|32|5|dan sesungguhnya aku
+12|32|10|Dan sesungguhnya jika
+12|33|8|Dan jika tidak
+12|33|14|dan tentulah aku
+12|34|6|Sesungguhnya Dia-lah Yang
+12|36|4|Berkatalah salah seorang
+12|36|10|Dan yang lainnya
+12|36|21|Berikanlah kepada kami
+12|36|23|sesungguhnya kami memandang
+12|37|11|Yang demikian itu
+12|37|15|Sesungguhnya aku telah
+12|38|6|Tiadalah patut bagi
+12|38|14|Yang demikian itu
+12|40|6|yang kamu dan
+12|40|7|-|other word order
+12|40|9|Allah tidak menurunkan
+12|40|15|Keputusan itu
+12|40|19|Dia telah memerintahkan
+12|40|24|Itulah agama yang
+12|41|7|adapun yang seorang
+12|41|14|Telah diputuskan perkara
+12|42|9|Maka setan menjadikan
+12|42|13|Karena itu, tetaplah
+12|43|15|Hai orang-orang yang
+12|44|3|dan kami sekali-kali
+12|46|3|terangkanlah kepada kami
+12|46|4|tentang tujuh ekor
+12|46|11|dan tujuh bulir
+12|46|13|yang hijau
+12|46|14|dan (tujuh) lainnya
+12|46|16|agar aku kembali
+12|50|4|Maka tatkala utusan
+12|50|7|berkatalah Yūsuf
+12|50|11|dan tanyakanlah kepadanya
+12|50|15|yang telah melukai
+12|50|18|Sesungguhnya Tuhan-ku, Maha
+12|51|8|Mereka berkata,
+12|51|16|Berkata istri Al-‘Azīz
+12|53|3|karena sesungguhnya nafsu
+12|53|11|Sesungguhnya Tuhan-ku Maha
+12|54|6|Maka tatkala raja
+12|56|9|Kami melimpahkan rahmat
+12|56|13|dan Kami tidak
+12|59|9|tidakkah kamu melihat
+12|62|6|supaya mereka mengetahuinya
+12|62|8|apabila mereka telah
+12|62|12|mudah-mudahan mereka kembali
+12|63|9|sebab itu biarkanlah
+12|63|12|supaya kami mendapat
+12|63|13|dan sesungguhnya kami
+12|64|11|Maka Allah adalah
+12|64|14|dan Dia adalah
+12|65|7|Mereka berkata,
+12|65|11|Ini barang-barang kita
+12|65|15|dan kami akan dapat memberi
+12|65|22|Itu adalah sukatan
+12|66|15|Tatkala mereka memberikan
+12|67|11|namun demikian aku
+12|67|18|Keputusan menetapkan
+12|67|22|kepada-Nya-lah aku
+12|67|24|dan hendaklah kepada-Nya
+12|68|6|maka (cara yang
+12|68|14|akan tetapi itu
+12|68|20|Dan sesungguhnya dia
+12|69|7|Yūsuf berkata,
+12|70|3|Yūsuf memasukkan piala
+12|70|8|Kemudian, berteriaklah
+12|70|11|"Hai kafilah,
+12|75|8|Demikianlah kami memberi
+12|76|10|Demikianlah Kami atur
+12|76|13|Tiadalah patut Yūsuf
+12|76|24|Kami tinggikan derajat
+12|76|28|dan di atas
+12|77|9|Maka Yūsuf menyembunyikan
+12|77|16|Dia berkata (dalam
+12|77|20|dan Allah Maha
+12|78|8|lantaran itu ambillah
+12|78|11|sesungguhnya kami melihat
+12|80|5|Berkatalah yang tertua
+12|80|7|"Tidakkah kamu ketahui
+12|80|11|telah mengambil janji
+12|80|15|dengan nama Allah
+12|80|17|dan sebelum itu
+12|80|23|Sebab itu, aku
+12|80|30|atau Allah memberi
+12|80|34|Dan Dia adalah
+12|81|8|dan kami hanya
+12|81|13|dan sekali-kali kami
+12|82|9|dan sesungguhnya kami
+12|83|6|Maka kesabaran yang
+12|83|8|Mudah-mudahan Allah
+12|83|14|sesungguhnya Dia-lah Yang
+12|87|11|Sesungguhnya tiada berputus
+12|88|9|dan kami datang
+12|88|12|maka sempurnakanlah
+12|88|15|dan bersedekahlah
+12|88|17|sesungguhnya Allah memberi
+12|90|4|Yūsuf menjawab,
+12|90|9|Sesungguhnya Allah telah
+12|90|13|Sesungguhnya barang siapa
+12|92|5|mudah-mudahan Allah
+12|92|8|dan Dia adalah
+12|94|9|sekiranya kamu tidak
+12|96|9|Berkata Ya`qūb
+12|96|13|bahwa aku mengetahui
+12|98|5|Sesungguhnya Dia-lah Yang
+12|100|7|Dan berkata Yūsuf
+12|100|14|sesungguhnya Tuhan-ku telah menjadikannya
+12|100|18|Dan sesungguhnya Tuhan-ku
+12|100|25|dan ketika membawa
+12|100|27|dari dusun padang
+12|100|29|setelah setan merusakkan
+12|100|37|Sesungguhnya Tuhan-ku Maha
+12|100|42|Sesungguhnya Dia-lah Yang
+12|101|9|(Ya Tuhan) Pencipta
+12|101|17|wafatkanlah aku
+12|102|6|padahal kamu tidak
+12|104|5|itu tidak lain
+12|108|6|-|other word order
+12|109|11|Maka tidakkah mereka
+12|109|22|dan sesungguhnya kampung
+12|109|27|Maka tidakkah kamu
+12|110|8|datanglah kepada para
+12|110|10|lalu diselamatkan
+12|110|13|Dan tidak dapat
+12|111|7|Al-Qur`ān itu bukanlah
+12|111|11|akan tetapi membenarkan
+12|111|16|dan menjelaskan segala
+12|111|19|dan sebagai petunjuk
+12|111|21|bagi kaum yang
+13|1|1|Ini adalah ayat-ayat
+13|1|4|Dan Kitab yang
+13|2|7|kemudian Dia bersemayam
+13|2|11|dan menundukkan matahari
+13|2|14|Masing-masing beredar
+13|2|18|Allah mengatur
+13|3|8|Dan menjadikan padanya
+13|3|15|Allah menutupkan
+13|3|18|Sesungguhnya pada yang
+13|4|7|tanaman-tanaman dan
+13|4|8|dan pohon kurma
+13|4|9|yang bercabang,
+13|4|12|disirami dengan
+13|4|15|Kami melebihkan
+13|4|21|Sesungguhnya pada yang
+13|5|11|Orang-orang itulah yang
+13|5|15|dan orang-orang itulah
+13|5|19|mereka itulah penghuni
+13|5|22|mereka kekal di
+13|6|9|Sesungguhnya Tuhan-mu benar-benar
+13|6|16|dan sesungguhnya Tuhan-mu
+13|7|9|Sesungguhnya kamu hanyalah
+13|7|12|dan bagi tiap-tiap
+13|8|11|Dan segala sesuatu
+13|11|11|Sesungguhnya Allah tidak
+13|11|21|Dan apabila Allah
+13|11|29|dan sekali-kali tak
+13|13|6|dan Allah melepaskan
+13|13|12|dan mereka berbantah-bantahan
+13|14|3|Dan berhala-berhala yang
+13|14|7|tidak dapat memperkenankan
+13|14|11|melainkan seperti orang
+13|14|16|supaya sampai air
+13|14|21|Dan doa (ibadat)
+13|16|7|Katakanlah, "Maka
+13|16|18|Katakanlah, "Adakah
+13|16|28|apakah mereka menjadikan
+13|16|37|Katakanlah, "Allah
+13|17|7|maka arus itu
+13|17|11|Dan dari apa
+13|17|22|Demikianlah Allah membuat perumpamaan (bagi)
+13|17|27|Adapun buih itu
+13|17|38|Demikianlah Allah membuat perumpamaan-perumpamaan
+13|18|4|Dan orang-orang yang
+13|18|19|Orang-orang itu disediakan
+13|18|25|dan itulah seburuk-buruk
+13|19|11|Hanyalah orang-orang yang
+13|22|7|dan menafkahkan
+13|22|10|secara sembunyi
+13|22|12|serta menolak
+13|22|15|orang-orang itulah yang
+13|23|9|sedang malaikat-malaikat
+13|24|4|Maka alangkah baiknya
+13|25|7|dan memutuskan apa-apa
+13|25|14|dan mengadakan kerusakan
+13|25|17|orang-orang itulah yang
+13|25|20|dan bagi mereka
+13|26|6|Mereka bergembira
+13|27|9|Katakanlah,
+13|28|6|Ingatlah, hanya dengan
+13|30|9|supaya kamu membacakan
+13|30|11|(Al-Qur`ān) yang Kami
+13|30|14|padahal mereka kafir
+13|30|17|Katakanlah,
+13|31|14|Sebenarnya segala urusan
+13|31|18|Maka tidakkah orang-orang
+13|31|29|Dan orang-orang yang kafir
+13|31|46|Sesungguhnya Allah tidak
+13|32|10|Alangkah hebatnya
+13|33|8|Mereka menjadikan beberapa
+13|33|13|Atau apakah kamu
+13|33|24|Sebenarnya, orang-orang kafir
+13|33|32|Dan barang siapa
+13|34|5|dan sesungguhnya azab
+13|34|8|dan tak ada
+13|35|5|mengalir sungai-sungai
+13|35|9|buahnya tak henti-henti
+13|35|12|Itulah tempat kesudahan
+13|35|16|sedang tempat kesudahan
+13|36|7|dan di antara golongan-golongan
+13|36|12|Katakanlah,
+13|36|21|Hanya kepada-Nya aku
+13|37|4|Dan seandainya kamu
+13|38|9|Dan tidak ada
+13|38|18|Bagi tiap-tiap masa
+13|39|5|dan di sisi-Nya-lah
+13|41|8|Dan Allah menetapkan
+13|41|13|dan Dia-lah Yang
+13|42|8|Dia mengetahui apa
+13|42|13|dan orang-orang kafir akan
+13|43|5|Katakanlah,
+14|1|1|(Ini adalah) Kitab
+14|2|9|Dan celakalah
+14|3|12|Mereka itu berada
+14|4|9|Maka Allah menyesatkan
+14|4|16|Dan Dia-lah Tuhan
+14|5|14|Sesunguhnya pada yang
+14|6|8|ketika Dia menyelamatkan
+14|6|13|mereka menyiksa kamu
+14|6|16|mereka menyembelih
+14|6|18|membiarkan hidup
+14|6|19|anak-anak perempuanmu,
+14|6|20|dan pada yang
+14|7|6|dan jika kamu
+14|9|10|dan orang-orang sesudah
+14|9|17|Telah datang rasul-rasul
+14|9|24|dan berkata,
+14|9|25|"Sesungguhnya kami mengingkari
+14|9|27|apa yang kamu disuruh
+14|9|30|dan sesungguhnya kami
+14|10|8|Dia menyeru kamu
+14|10|13|dan menangguhkan
+14|10|17|Mereka berkata,
+14|10|23|Kamu menghendaki
+14|10|30|karena itu datangkanlah
+14|11|16|Dan tidak patut
+14|11|25|Dan hanya kepada
+14|12|9|dan kami sungguh-sungguh
+14|12|13|Dan hanya kepada
+14|13|11|Maka Tuhan mewahyukan
+14|14|4|Yang demikian itu
+14|17|4|dan datanglah (bahaya)
+14|17|9|tetapi dia tidak
+14|17|12|dan di hadapannya
+14|18|4|amalan-amalan mereka
+14|18|12|Mereka tidak dapat
+14|18|18|Yang demikian itu
+14|19|8|Jika Dia menghendaki,
+14|21|3|lalu berkatalah
+14|21|7|"Sesungguhnya kami dahulu
+14|21|11|maka dapatkah kamu
+14|21|13|menghindarkan daripada kami
+14|21|15|azab Allah (walaupun)
+14|21|20|Mereka menjawab,
+14|21|25|Sama saja bagi
+14|22|12|Sekali-kali tidak ada
+14|22|18|melainkan (sekadar) aku
+14|22|21|lalu kamu mematuhi
+14|22|23|oleh sebab itu,
+14|22|27|Aku sekali-kali tidak
+14|22|30|dan kamu pun
+14|22|33|Sesungguhnya aku tidak
+14|22|39|Sesungguhnya orang-orang yang
+14|23|10|mereka kekal di
+14|23|14|Ucapan penghormatan
+14|25|6|Allah membuat perumpamaan-perumpamaan
+14|27|11|dan Allah menyesatkan
+14|27|14|dan memperbuat
+14|29|2|dan itulah seburuk-buruk
+14|30|6|Katakanlah,
+14|31|6|menafkahkan sebagian
+14|31|11|sebelum datang
+14|32|9|kemudian Dia mengeluarkan
+14|32|15|dan Dia telah menundukkan bahtera
+14|32|22|dan Dia telah menundukkan (pula)
+14|33|5|dan telah menundukkan
+14|34|5|Dan jika kamu
+14|34|11|Sesungguhnya manusia itu
+14|36|6|maka barang siapa
+14|36|10|dan barang siapa
+14|37|12|ya Tuhan kami (yang
+14|37|15|maka jadikanlah hati
+14|37|21|dan beri rezekilah
+14|38|7|dan tidak ada
+14|39|9|Sesungguhnya Tuhan-ku, benar-benar
+14|40|6|ya Tuhan kami,
+14|42|7|Sesungguhnya Allah memberi
+14|43|7|dan hati mereka
+14|44|5|maka berkatalah orang-orang
+14|44|10|walaupun dalam waktu
+14|44|17|(Kepada mereka dikatakan),
+14|45|6|dan telah nyata
+14|45|11|dan telah Kami
+14|47|6|sesungguhnya Allah Maha
+14|48|6|dan mereka semuanya
+14|51|6|Sesungguhnya Allah Maha
+14|52|5|dan supaya mereka mengetahui
+14|52|10|dan agar orang-orang
+15|1|1|(surah) ini adalah
+15|3|5|maka kelak mereka
+15|22|3|dan Kami turunkan
+15|22|8|dan sekali-kali bukanlah
+15|25|4|Sesungguhnya Dia adalah
+15|85|8|Dan sesungguhnya saat
+15|85|11|maka maafkanlah
+15|96|6|maka mereka kelak
+16|1|5|Maha Suci Allah
+16|2|10|yaitu, "Peringatkanlah
+16|2|12|bahwasanya tidak ada
+16|3|4|Maha Tinggi Allah
+16|5|2|untuk kamu;
+16|7|10|Sesungguhnya Tuhan-mu
+16|8|5|Dan Allah menciptakan
+16|9|6|Dan jikalau Dia
+16|10|6|untuk kamu, sebagiannya
+16|11|10|Sesungguhnya pada yang
+16|12|6|Dan bintang-bintang itu
+16|12|9|Sesungguhnya pada yang
+16|13|7|Sesungguhnya pada yang
+16|14|8|dan kamu mengeluarkan
+16|14|12|dan kamu melihat
+16|14|16|dan supaya kamu mencari
+16|14|19|dan supaya kamu bersyukur
+16|16|1|Dan dengan bintang-bintang
+16|17|5|Maka mengapa kamu
+16|18|6|Sesungguhnya Allah benar-benar
+16|22|3|Maka orang-orang yang
+16|23|9|Sesungguhnya Allah tidak
+16|25|11|Ingatlah, amat buruklah
+16|26|5|maka Allah menghancurkan
+16|26|10|lalu atap (rumah
+16|26|15|dan datanglah azab
+16|27|11|Berkatalah orang-orang yang
+16|28|5|lalu mereka menyerah
+16|28|12|(Malaikat menjawab), "Ada,
+16|28|13|sesungguhnya Allah Maha
+16|29|5|Maka amat buruklah
+16|30|6|Mereka menjawab,
+16|30|8|Orang-orang yang berbuat
+16|30|14|Dan sesungguhnya kampung
+16|30|17|dan itulah sebaik-baik
+16|31|11|Demikianlah Allah memberi
+16|32|4|dengan mengatakan (kepada
+16|32|7|masuklah kamu
+16|33|10|Demikianlah yang telah
+16|33|15|Dan Allah tidak
+16|35|6|niscaya kami tidak
+16|35|12|-|its "not" is in the part before
+16|35|15|dan tidak pula
+16|35|17|sesuatu pun tanpa
+16|35|21|Demikianlah yang diperbuat
+16|35|26|maka tidak ada
+16|36|11|maka di antara
+16|36|15|dan ada pula
+16|36|20|Maka berjalanlah
+16|38|9|(Tidak demikian), bahkan
+16|41|12|Dan sesungguhnya pahala
+16|41|15|kalau mereka mengetahui
+16|43|8|maka bertanyalah
+16|44|2|Dan Kami turunkan
+16|47|4|Maka sesungguhnya Tuhan-mu
+16|51|10|maka hendaklah kepada-Ku
+16|52|8|Maka mengapa kamu
+16|53|6|dan bila kamu
+16|55|3|maka bersenang-senanglah
+16|56|7|Demi Allah,
+16|59|8|Apakah dia akan
+16|59|15|Ketahuilah, alangkah
+16|60|6|dan Allah mempunyai
+16|60|9|dan Dia-lah Yang
+16|61|10|tetapi Allah menangguhkan
+16|61|12|sampai kepada waktu
+16|61|15|Maka apabila telah
+16|61|21|dan tidak (pula)
+16|62|10|Tiadalah diragukan
+16|63|7|tetapi setan menjadikan
+16|63|11|maka setan menjadi
+16|65|10|Sesungguhnya pada yang
+16|66|5|Kami memberimu minum
+16|66|15|yang mudah ditelan
+16|67|9|Sesunggguhnya pada yang
+16|69|9|Dari perut lebah
+16|69|18|Sesungguhnya pada yang
+16|70|4|dan di antara kamu
+16|70|16|Sesungguhnya Allah Maha
+16|71|7|tetapi orang-orang yang
+16|71|19|Maka mengapa mereka
+16|72|6|dan menjadikan bagimu
+16|72|12|dan memberimu rezeki
+16|72|15|Maka mengapakah mereka
+16|74|4|Sesungguhnya Allah mengetahui
+16|75|9|dan seorang yang
+16|75|14|lalu dia menafkahkan
+16|75|19|adakah mereka itu
+16|75|21|Segala puji hanya
+16|75|23|tetapi kebanyakan mereka
+16|76|10|dan dia menjadi
+16|76|14|ke mana saja
+16|76|19|Samakah orang itu
+16|77|4|Tidak adalah kejadian
+16|77|13|Sesungguhnya Allah Maha
+16|78|8|dan Dia memberi
+16|78|13|agar kamu bersyukur
+16|79|12|Sesungguhnya pada yang
+16|80|6|dan Dia menjadikan
+16|80|12|yang kamu merasa
+16|80|13|pada waktu kamu
+16|80|17|dan (dijadikan-Nya pula)
+16|80|22|dan perhiasan (yang
+16|81|6|dan Dia jadikan bagimu tempat-tempat
+16|81|11|dan Dia jadikan bagimu pakaian
+16|81|19|Demikianlah Allah menyempurnakan
+16|86|5|mereka berkata,
+16|86|9|yang dahulu kami
+16|86|14|Lalu, sekutu-sekutu mereka
+16|86|17|"Sesungguhnya kamu
+16|87|5|dan hilanglah dari
+16|89|9|dan Kami datangkan
+16|89|14|Dan Kami turunkan
+16|90|13|Dia memberi pengajaran
+16|91|15|Sesungguhnya Allah mengetahui
+16|92|9|kamu menjadikan sumpah
+16|92|13|disebabkan adanya
+16|92|20|Sesungguhnya Allah hanya
+16|92|24|Dan sesungguhnya pada
+16|93|13|Dan sesungguhnya kamu
+16|94|5|yang menyebabkan
+16|94|9|dan kamu rasakan
+16|94|11|karena kamu menghalangi
+16|94|16|dan bagimu azab
+16|95|6|sesungguhnya apa yang
+16|96|7|Dan sesungguhnya Kami
+16|97|9|maka sesungguhnya akan
+16|97|12|dan sesungguhnya akan
+16|101|13|Bahkan, kebanyakan
+16|103|7|Padahal bahasa orang
+16|105|8|dan mereka itulah
+16|106|6|kecuali orang yang
+16|106|12|akan tetapi orang
+16|106|17|maka kemurkaan Allah
+16|106|21|dan baginya azab
+16|108|8|dan mereka itulah
+16|110|9|kemudian mereka berjihad
+16|110|12|sesungguhnya Tuhan-mu sesudah
+16|112|7|rezekinya datang kepadanya
+16|112|10|dari segenap tempat
+16|112|13|tetapi (penduduk)nya mengingkari
+16|112|14|nikmat-nikmat Allah;
+16|112|16|karena itu Allah,
+16|112|20|dan ketakutan disebabkan
+16|115|12|tetapi barang siapa
+16|116|14|Sesungguhnya orang-orang yang
+16|118|9|dan Kami tiada menganiaya
+16|119|7|kemudian mereka bertobat
+16|119|9|sesudah itu dan
+16|119|13|sesungguhnya Tuhan-mu sesudah
+16|121|2|Allah telah memilihnya
+16|122|4|Dan sesungguhnya dia
+16|123|8|dan bukanlah dia
+16|124|7|Dan sesungguhnya Tuhan-mu
+16|125|11|Sesungguhnya Tuhan-mu Dia-lah
+16|126|7|Akan tetapi jika
+16|127|5|dan janganlah kamu bersedih
+17|1|17|Sesungguhnya Dia adalah
+17|3|5|Sesungguhnya dia adalah
+17|5|14|dan itulah ketetapan
+17|7|4|dan jika kamu
+17|7|7|dan apabila datang
+17|7|13|dan mereka masuk
+17|7|19|dan untuk membinasakan
+17|8|4|dan sekiranya kamu
+17|8|7|dan Kami jadikan
+17|11|5|Dan adalah manusia
+17|12|4|lalu Kami hapuskan
+17|12|7|dan Kami jadikan tanda
+17|12|11|agar kamu mencari
+17|12|15|dan supaya kamu
+17|12|19|Dan segala sesuatu
+17|13|6|Dan Kami keluarkan
+17|15|5|dan barang siapa
+17|15|10|Dan seorang yang
+17|15|15|dan Kami tidak
+17|17|7|Dan cukuplah Tuhan-mu
+17|18|11|dan Kami tentukan
+17|18|16|dalam keadaan tercela
+17|20|7|Dan kemurahan Tuhan-mu
+17|21|6|Dan pasti kehidupan
+17|23|8|Jika salah seorang
+17|23|15|maka sekali-kali janganlah
+17|23|21|dan ucapkanlah kepada
+17|25|5|jika kamu orang-orang
+17|27|5|dan setan itu
+17|30|7|sesungguhnya Dia Maha
+17|31|5|Kamilah yang akan
+17|31|8|Sesungguhnya membunuh mereka
+17|32|3|sesungguhnya zina itu
+17|33|8|Dan barang siapa
+17|33|11|maka sesungguhnya Kami
+17|33|19|Sesungguhnya ia adalah
+17|34|11|dan penuhilah janji;
+17|34|13|sesungguhnya janji itu
+17|35|7|Itulah yang lebih
+17|36|7|Sesungguhnya pendengaran, penglihatan,
+17|37|5|karena sesungguhnya kamu
+17|39|7|Dan janganlah kamu
+17|40|7|Sesungguhnya kamu benar-benar
+17|44|7|Dan tak ada
+17|44|13|tetapi kamu sekalian
+17|44|17|Sesungguhnya Dia adalah
+17|46|9|Dan apabila kamu
+17|47|5|sewaktu mereka mendengarkan
+17|47|8|dan sewaktu mereka
+17|47|11|(yaitu) ketika orang-orang
+17|51|6|Maka mereka akan
+17|51|9|Katakanlah, "Yang telah
+17|51|14|Lalu, mereka akan
+17|51|20|Katakanlah, "Mudah-mudahan
+17|53|6|Sesungguhnya setan itu menimbulkan
+17|53|10|Sesungguhnya setan itu adalah
+17|54|10|Dan Kami tidaklah
+17|55|6|Dan sesungguhnya telah
+17|55|12|dan Kami berikan
+17|57|13|sesungguhnya azab Tuhan-mu
+17|58|13|Yang demikian itu
+17|59|10|Dan telah Kami
+17|59|16|Dan Kami tidak
+17|60|7|Dan Kami tidak
+17|60|19|Dan Kami menakut-nakuti
+17|62|6|Sesungguhnya jika Engkau
+17|62|11|niscaya benar-benar akan
+17|64|14|Dan tidak ada
+17|65|6|Dan cukuplah Tuhan-mu
+17|66|10|Sesungguhnya Dia adalah
+17|67|10|Maka tatkala Dia
+17|67|15|Dan manusia adalah
+17|69|7|lalu Dia meniupkan
+17|69|12|dan ditenggelamkan-Nya kamu
+17|69|15|Dan kamu tidak
+17|70|8|Kami beri mereka
+17|70|11|dan Kami lebihkan
+17|70|12|dengan kelebihan yang
+17|71|5|dan barang siapa
+17|77|7|dan tidak akan
+17|78|9|Sesungguhnya salat subuh
+17|81|5|Sesungguhnya yang batil
+17|85|3|Katakanlah, "Roh itu
+17|87|4|Sesungguhnya karunia-Nya atasmu
+17|88|11|niscaya mereka tidak
+17|88|14|sekali pun sebagian
+17|93|18|Katakanlah, "Maha Suci
+17|96|6|Sesungguhnya Dia adalah
+17|97|5|dan barang siapa
+17|97|13|Dan Kami akan
+17|97|16|(diseret) atas muka
+17|97|21|Tempat kediaman mereka
+17|97|23|Tiap-tiap kali nyala
+17|98|5|dan (karena mereka)
+17|98|6|"Apakah bila kami
+17|98|10|apakah kami benar-benar
+17|99|8|adalah kuasa (pula)
+17|99|13|dan telah menetapkan
+17|99|16|yang tidak ada
+17|99|19|Maka orang-orang zalim
+17|100|11|Dan adalah manusia
+17|101|6|maka tanyakanlah kepada
+17|101|11|lalu Firʻawn berkata
+17|101|14|"Sesungguhnya aku sangka
+17|102|11|dan sesungguhnya aku
+17|105|4|Dan Kami tidak
+17|107|6|Sesungguhnya orang-orang yang
+17|110|6|Dengan nama yang
+17|110|12|dan janganlah kamu
+17|111|7|dan tidak mempunyai
+17|111|13|dan Dia bukan
+18|2|6|dan memberi berita
+18|5|7|Alangkah jeleknya kata-kata
+18|5|12|mereka tidak mengatakan
+18|13|5|Sesungguhnya mereka adalah
+18|14|5|lalu mereka pun
+18|14|10|kami sekali-kali tidak
+18|14|15|sesungguhnya kami kalau
+18|15|6|Mengapa mereka tidak
+18|15|11|Siapakah yang lebih
+18|16|6|maka carilah tempat
+18|16|14|dan menyediakan sesuatu
+18|17|9|dan bila matahari
+18|17|18|Itu adalah sebagian
+18|17|22|Barang siapa yang
+18|17|27|dan barang siapa
+18|18|4|Dan kami balik-balikkan
+18|18|9|sedang anjing mereka
+18|18|13|Dan jika kamu
+18|19|4|Berkatalah salah seorang
+18|19|9|Mereka menjawab, "Kita
+18|19|15|Berkata (yang lain
+18|19|26|dan hendaklah dia
+18|19|27|manakah makanan yang
+18|19|30|maka hendaklah ia
+18|19|33|dan hendaklah ia
+18|19|34|dan janganlah sekali-kali
+18|21|3|agar manusia itu
+18|21|13|Ketika orang-orang itu
+18|21|17|orang-orang itu berkata,
+18|21|24|Orang-orang yang berkuasa
+18|22|4|dan (yang lain)
+18|22|10|dan (yang lain lagi)
+18|22|14|Katakanlah, "Tuhan-ku lebih
+18|22|22|Karena itu, janganlah
+18|24|4|Dan ingatlah kepada
+18|24|8|dan katakanlah, "Mudah-mudahan,
+18|26|5|kepunyaan-Nya-lah semua yang
+18|26|9|Alangkah terang penglihatan-Nya
+18|26|12|tidak ada seorang
+18|28|10|dan janganlah kedua
+18|28|14|(karena) mengharapkan perhiasan
+18|28|18|dan janganlah kamu
+18|29|4|maka barang siapa
+18|29|10|Sesungguhnya Kami telah
+18|29|17|Dan jika mereka
+18|29|24|Itulah minuman yang
+18|31|8|dalam surga itu,
+18|31|12|mas, dan mereka
+18|31|14|dan mereka memakai
+18|31|16|hijau dari sutra
+18|31|20|sedang mereka duduk
+18|31|22|di atas dipan-dipan
+18|31|24|Itulah pahala yang
+18|33|8|dan Kami alirkan
+18|37|5|"Apakah kamu kafir
+18|37|13|lalu Dia menjadikan
+18|39|12|Sekiranya kamu anggap
+18|40|7|dan mudah-mudahan Dia
+18|40|10|-|other word order
+18|40|12|hingga (kebun itu)
+18|42|9|sedang pohon anggur
+18|42|11|bersama para-paranya
+18|42|13|dan dia berkata,
+18|42|15|aku tidak mempersekutukan
+18|44|4|Dia adalah sebaik-baik
+18|45|9|maka menjadi subur
+18|45|13|kemudian tumbuh-tumbuhan itu
+18|45|15|yang diterbangkan oleh
+18|45|17|Dan adalah Allah,
+18|46|5|tetapi amalan-amalan yang
+18|48|10|bahkan kamu mengatakan
+18|49|7|dan mereka berkata,
+18|49|9|kitab apakah ini
+18|49|12|yang tidak meninggalkan
+18|49|17|melainkan ia mencatat
+18|49|19|dan mereka dapati
+18|49|23|Dan Tuhan-mu tidak
+18|50|15|Patutkah kamu mengambil
+18|50|23|Amat buruklah iblis
+18|54|9|Dan manusia adalah
+18|55|8|dan memohon ampun
+18|55|10|kecuali (keinginan menanti)
+18|55|15|atau datangnya azab
+18|56|6|tetapi orang-orang yang
+18|56|13|dan mereka menganggap
+18|57|12|Sesungguhnya Kami telah
+18|57|22|dan kendatipun kamu
+18|58|4|Jika Dia mengazab
+18|58|11|Tetapi bagi mereka,
+18|63|15|dan ikan itu
+18|64|5|Lalu, keduanya kembali
+18|71|7|Musa berkata, "Mengapa
+18|74|6|Musa berkata, "Mengapa
+18|74|10|bukan karena dia
+18|74|12|Sesungguhnya kamu telah
+18|76|8|sesungguhnya kamu sudah
+18|77|8|tetapi penduduk negeri
+18|77|11|kemudian keduanya mendapatkan
+18|77|18|Musa berkata, "Jikalau
+18|78|5|aku akan memberitahukan
+18|79|10|karena di hadapan
+18|79|13|yang merampas tiap-tiap
+18|82|7|Di bawahnya ada
+18|82|11|sedangkan ayahnya adalah
+18|82|14|maka Tuhan-mu menghendaki
+18|82|16|agar supaya mereka
+18|82|21|sebagai rahmat dari
+18|82|24|dan bukanlah aku
+18|82|28|Demikian itu adalah
+18|83|4|Katakanlah, "Aku akan
+18|86|13|Kami berkata, "Hai
+18|88|8|dan akan kami
+18|91|1|Dan sesungguhnya, ilmu
+18|94|9|maka dapatkah kami
+18|94|13|supaya kamu membuat
+18|96|3|Hingga apabila besi itu telah
+18|96|10|Hingga apabila besi itu sudah
+18|96|16|-|other word order
+18|98|5|maka apabila sudah
+18|98|11|dan janji Tuhan-ku
+18|99|6|kemudian ditiup lagi
+18|102|9|Sesungguhnya, Kami telah
+18|110|11|Barang siapa mengharap
+19|6|5|dan jadikanlah ia,
+19|10|5|Tuhan berfirman, "Tanda
+19|12|4|Dan kami berikan
+19|17|4|lalu, Kami mengutus
+19|17|7|maka ia menjelma
+19|21|7|dan agar dapat
+19|21|12|dan hal itu
+19|26|4|Jika kamu melihat
+19|26|9|maka katakanlah, "Sesungguhnya
+19|26|14|maka aku tidak
+19|27|4|Kaumnya berkata, "Hai
+19|29|2|Mereka berkata, "Bagaimana
+19|34|4|yang mengatakan perkataan
+19|35|7|Maha Suci Dia.
+19|35|8|Apabila Dia telah
+19|36|5|Ini adalah jalan
+19|37|4|Maka kecelakaanlah bagi
+19|38|5|Tetapi orang-orang yang
+19|41|4|Sesungguhnya ia adalah
+19|44|4|Sesungguhnya setan itu
+19|46|6|Jika kamu tidak
+19|47|6|Sesungguhnya Dia sangat
+19|49|11|Dan masing-masingnya, Kami
+19|51|4|Sesungguhnya ia adalah
+19|54|4|Sesungguhnya ia adalah
+19|56|4|Sesungguhnya ia adalah
+19|58|10|dan dari orang-orang yang Kami
+19|58|14|dan dari keturunan
+19|58|17|dan Isrā`īl, dan
+19|58|18|dan dari orang-orang yang telah
+19|58|21|Apabila dibacakan ayat-ayat
+19|59|8|maka mereka kelak
+19|61|7|Sesungguhnya, janji Allah
+19|62|6|Bagi mereka rezekinya
+19|64|5|Kepunyaan-Nya-lah apa-apa yang
+19|64|14|dan tidaklah Tuhan-mu
+19|65|8|Apakah kamu mengetahui
+19|71|4|Hal itu bagi
+19|73|5|niscaya orang-orang yang
+19|73|10|"Manakah di antara
+19|73|14|dan lebih indah
+19|75|9|sehingga apabila mereka
+19|76|5|Dan amal-amal saleh
+19|79|1|Kami akan menulis
+19|82|1|Kelak mereka (sembahan-sembahan)
+19|84|3|karena sesungguhnya Kami
+19|98|5|Adakah kamu melihat
+20|10|3|lalu berkatalah ia
+20|10|9|mudah-mudahan aku dapat
+20|10|13|atau aku akan
+20|21|4|Kami akan mengembalikannya
+20|39|15|Dan Aku telah
+20|40|9|Maka Kami mengembalikanmu
+20|40|12|agar senang hatinya
+20|40|17|Dan kamu pernah
+20|40|24|maka kamu tinggal
+20|47|5|maka lepaskanlah Bani
+20|47|11|Sesungguhnya kami telah
+20|47|16|Dan keselamatan itu
+20|52|6|Tuhan kami tidak
+20|53|9|dan menurunkan dari
+20|53|13|Maka Kami tumbuhkan
+20|53|14|dengan air hujan
+20|54|3|Sesungguhnya pada yang
+20|58|3|maka buatlah suatu
+20|58|9|-|other word order
+20|61|9|maka Dia membinasakan
+20|61|11|Dan sesungguhnya telah
+20|64|5|Dan sesungguhnya beruntunglah
+20|66|3|Maka tiba-tiba, tali-tali
+20|69|7|"Sesungguhnya apa yang
+20|69|11|Dan tidak akan
+20|71|7|Sesungguhnya ia adalah
+20|71|12|Maka sesungguhnya aku
+20|71|14|-|other word order
+20|71|17|dan sesungguhnya aku
+20|71|21|dan sesungguhnya kamu
+20|72|10|maka putuskanlah apa
+20|72|14|Sesungguhnya kamu hanya
+20|73|11|Dan Allah lebih
+20|76|8|Dan itu adalah
+20|80|6|dan Kami telah mengadakan
+20|80|10|dan Kami telah menurunkan
+20|81|11|Dan barang siapa
+20|86|6|Berkata Musa, "Hai
+20|86|13|Maka apakah terasa
+20|87|5|tetapi kami disuruh
+20|87|8|dari perhiasan kaum
+20|87|11|maka kami telah
+20|87|12|dan demikian pula
+20|90|10|dan sesungguhnya Tuhan-mu
+20|90|14|dan taatilah perintahku
+20|94|7|sesungguhnya aku khawatir
+20|96|12|dan demikianlah nafsuku
+20|97|10|Dan sesungguhnya bagimu
+20|97|15|dan lihatlah Tuhan-mu
+20|97|22|Sesungguhnya kami akan
+20|98|8|Pengetahuan-Nya meliputi segala
+20|99|8|dan sesungguhnya telah
+20|101|2|Dan amat buruklah
+20|102|4|dan Kami akan
+20|108|6|dan merendahlah semua
+20|111|4|Dan sesungguhnya telah
+20|113|4|dan Kami telah
+20|113|8|agar mereka bertakwa
+20|114|4|dan janganlah kamu
+20|114|13|dan katakanlah, "Ya
+20|121|11|dan durhakalah Adam
+20|123|4|sebagian kamu menjadi
+20|123|7|Maka jika datang
+20|123|11|lalu barang siapa
+20|126|5|dan begitu (pula)
+20|127|8|Dan sesungguhnya azab
+20|128|11|Sesungguhnya pada yang
+20|130|4|dan bertasbihlah dengan
+20|130|12|dan bertasbih pulalah
+20|130|16|dan pada waktu-waktu
+20|131|14|Dan karunia Tuhan
+20|132|5|Kami tidak meminta
+20|132|8|Kamilah yang memberi
+20|132|10|Dan akibat (yang
+20|133|6|Dan apakah belum
+20|134|6|tentulah mereka berkata,
+20|134|7|"Ya Tuhan kami,
+20|134|8|mengapa tidak Engkau
+20|135|4|Maka kamu kelak
+21|3|2|Dan mereka yang
+21|3|11|maka apakah kamu
+21|4|7|dan Dia-lah Yang
+21|5|9|maka hendaknya ia
+21|5|11|sebagaimana rasul-rasul yang
+21|6|6|maka apakah mereka
+21|7|7|maka tanyakanlah olehmu
+21|10|6|Maka apakah kamu
+21|17|5|tentulah Kami membuatnya
+21|17|8|Jika Kami menghendaki
+21|18|9|Dan kecelakaanlah bagimu
+21|19|5|Dan malaikat-malaikat yang
+21|22|7|Maka Maha Suci
+21|24|5|Katakanlah, "Unjukkanlah hujahmu!
+21|24|8|(Al-Qur`ān) ini adalah
+21|24|15|Sebenarnya, kebanyakan mereka
+21|26|4|Maha Suci Allah.
+21|26|5|Sebenarnya, (malaikat-malaikat itu)
+21|28|6|dan mereka tiada
+21|28|11|dan mereka itu
+21|29|10|demikian Kami memberikan
+21|30|9|kemudian Kami pisahkan
+21|30|10|Dan dari air,
+21|30|16|Maka mengapakah mereka
+21|32|4|sedang mereka berpaling
+21|33|7|Masing-masing dari keduanya
+21|34|6|maka jikalau kamu
+21|35|4|Kami akan menguji
+21|35|8|Dan hanya kepada
+21|37|4|Kelak akan Aku
+21|42|7|Sebenarnya, mereka adalah
+21|43|6|Tuhan-tuhan itu tidak
+21|44|8|Maka apakah mereka tidak
+21|44|16|Maka apakah mereka yang
+21|45|4|dan tiadalah orang-orang
+21|46|6|pastilah mereka berkata,
+21|46|8|bahwasanya kami adalah
+21|47|9|Dan jika (amalan
+21|47|17|Dan cukuplah Kami
+21|50|4|Maka mengapakah kamu
+21|67|7|Maka apakah kamu
+21|72|5|Dan masing-masing Kami
+21|73|4|dan telah Kami
+21|73|8|mendirikan salat, menunaikan
+21|73|10|menunaikan zakat, dan
+21|73|12|dan hanya kepada
+21|74|11|Sesungguhnya, mereka adalah
+21|75|3|karena sesungguhnya dia
+21|77|6|Sesungguhnya mereka adalah
+21|79|2|dan kepada masing-masing
+21|79|6|dan telah Kami tundukkan
+21|79|12|Dan kamilah yang
+21|80|7|Maka, hendaklah kamu
+21|81|10|Dan adalah Kami
+21|82|9|dan adalah Kami
+21|84|7|dan Kami kembalikan
+21|84|9|dan Kami lipat
+21|84|11|sebagai suatu rahmat
+21|84|14|dan untuk menjadi
+21|85|4|Semua mereka termasuk
+21|86|3|Sesungguhnya mereka termasuk
+21|87|10|maka ia menyeru
+21|87|11|dalam keadaan yang sangat
+21|87|13|"Bahwa tidak ada
+21|87|19|sesungguhnya aku adalah
+21|88|5|Dan demikianlah Kami
+21|90|8|Sesungguhnya mereka adalah
+21|90|16|Dan mereka adalah
+21|91|3|lalu Kami tiupkan
+21|91|7|dan Kami jadikan
+21|93|3|Kepada Kamilah, masing-masing
+21|97|3|maka tiba-tiba terbelalaklah
+21|97|9|(Mereka berkata), "Aduhai,
+21|99|6|Dan semuanya akan
+21|102|3|dan mereka kekal
+21|104|6|Sebagaimana Kami telah
+21|104|11|Itulah suatu janji
+21|104|13|sesungguhnya Kamilah yang
+21|108|8|maka hendaklah kamu
+21|109|6|dan aku tidak
+21|112|4|Dan Tuhan kami
+22|1|4|sesungguhnya kegoncangan hari
+22|2|7|dan gugurlah kandungan
+22|2|12|dan kamu lihat
+22|2|15|padahal sebenarnya mereka
+22|5|8|maka (ketahuilah) sesungguhnya
+22|5|10|dari tanah, kemudian
+22|5|12|kemudian dari setetes
+22|5|15|kemudian dari segumpal darah,
+22|5|18|kemudian dari segumpal daging
+22|5|24|agar Kami jelaskan
+22|5|26|dan Kami tetapkan
+22|5|34|kemudian Kami keluarkan
+22|5|37|kemudian (dengan berangsur-angsur)
+22|5|40|dan di antara
+22|5|55|Dan kamu lihat
+22|5|62|hiduplah bumi itu
+22|5|64|dan menumbuhkan berbagai
+22|9|6|Ia mendapat kehinaan
+22|11|7|maka jika ia
+22|11|12|dan jika ia
+22|11|18|Rugilah ia di
+22|11|21|Yang demikian itu
+22|12|10|Yang demikian itu
+22|13|6|Sesungguhnya yang diserunya
+22|14|12|Sesungguhnya Allah berbuat
+22|15|10|maka hendaklah ia
+22|15|12|ke langit, kemudian
+22|15|14|kemudian hendaklah ia melaluinya,
+22|15|17|apakah tipu dayanya
+22|17|16|Sesungguhnya, Allah menyaksikan
+22|18|14|bintang, gunung, pohon-pohonan,
+22|18|16|pohon-pohonan, binatang-binatang yang
+22|18|17|binatang-binatang yang melata,
+22|18|18|dan sebagian besar
+22|18|21|Dan banyak di
+22|18|25|Dan barang siapa
+22|18|32|Sesungguhnya, Allah berbuat
+22|19|5|Maka orang kafir
+22|23|12|Di surga itu
+22|23|14|dengan gelang-gelang dari
+22|23|19|dan pakaian mereka
+22|25|16|dan siapa yang
+22|26|10|dan sucikanlah rumah-Ku
+22|26|12|bagi orang-orang yang
+22|28|15|Maka makanlah sebagian
+22|30|1|Dan barang siapa
+22|30|10|Dan telah dihalalkan
+22|30|17|maka jauhilah olehmu
+22|31|5|Barang siapa mempersekutukan
+22|31|12|lalu disambar oleh
+22|31|14|atau diterbangkan angin
+22|32|1|Dan barang siapa
+22|34|13|maka Tuhan-mu ialah
+22|34|18|Dan berilah kabar
+22|36|9|maka sebutlah olehmu
+22|36|14|Kemudian apabila telah
+22|36|22|Demikianlah, Kami telah
+22|37|10|Demikianlah, Allah telah
+22|37|18|Dan berilah kabar
+22|38|6|Sesungguhnya Allah tidak
+22|39|5|Dan sesungguhnya Allah,
+22|40|11|Dan sekiranya Allah
+22|40|27|Sesungguhnya Allah pasti
+22|40|31|Sesungguhnya Allah benar-benar
+22|41|14|dan kepada Allah-lah
+22|44|2|dan telah didustakan
+22|44|4|lalu Aku tangguhkan
+22|44|8|maka (lihatlah) bagaimana
+22|45|6|maka (tembok-tembok) kota
+22|45|10|dan (berapa banyak
+22|46|13|Karena sesungguhnya bukanlah
+22|47|6|Sesungguhnya sehari di
+22|52|8|melainkan apabila ia
+22|52|11|setan pun memasukkan
+22|52|15|Allah menghilangkan apa
+22|52|20|dan Allah menguatkan
+22|52|24|Dan Allah Maha
+22|53|11|Dan sesungguhnya, orang-orang
+22|54|13|dan sesungguhnya Allah
+22|56|5|Maka orang-orang yang
+22|58|13|Dan sesungguhnya Allah
+22|59|3|Dan sesungguhnya Allah
+22|60|1|dan barang siapa
+22|60|12|Sesungguhnya Allah benar-benar
+22|63|11|Sesungguhnya Allah Maha
+22|64|7|Dan sesungguhnya Allah
+22|65|9|dan bahtera yang
+22|65|14|Dan Dia menahan
+22|65|22|Sesungguhnya Allah benar-benar
+22|66|7|sesungguhnya manusia itu
+22|67|6|maka janganlah sekali-kali
+22|67|10|dan serulah kepada
+22|67|13|Sesungguhnya, kamu benar-benar
+22|70|9|bahwasanya yang demikian
+22|70|13|Sesungguhnya yang demikian
+22|71|14|Dan bagi orang-orang
+22|72|11|Hampir-hampir mereka menyerang
+22|72|17|Katakanlah, "Apakah akan
+22|72|22|yaitu neraka?" Allah
+22|72|27|Dan neraka itu
+22|73|6|Sesungguhnya segala yang
+22|73|17|menciptakannya. Dan jika
+22|73|18|Dan jika lalat
+22|73|25|Amat lemahlah yang
+22|74|5|Sesungguhnya Allah benar-benar
+22|75|7|sesungguhnya Allah Maha
+22|76|6|Dan hanya kepada
+22|78|5|Dia telah memilih
+22|78|14|(Ikutilah) agama orang
+22|78|17|Dia (Allah) telah
+22|78|32|maka dirikanlah sembahyang,
+22|78|40|maka Dia-lah sebaik-baik
+23|14|7|dan segumpal daging
+23|14|10|lalu tulang belulang
+23|14|13|Kemudian, Kami jadikan
+23|14|17|Maka Maha sucilah
+23|18|8|dan sesungguhnya Kami
+23|19|7|di dalam kebun-kebun
+23|19|11|dan sebagian dari
+23|21|5|Kami memberi minum
+23|21|9|dan (juga) pada
+23|21|13|dan sebagian darinya
+23|23|14|Maka mengapa kamu
+23|24|11|yang bermaksud hendak
+23|24|15|Dan kalau Allah
+23|24|20|Belum pernah kami
+23|27|7|maka apabila perintah
+23|27|12|maka masukkanlah ke
+23|27|14|sepasang dari tiap-tiap
+23|27|19|kecuali orang yang
+23|27|25|Dan janganlah kamu
+23|27|30|karena sesungguhnya mereka
+23|32|12|Maka mengapa kamu
+23|33|9|dan yang telah
+23|33|10|dalam kehidupan di
+23|33|13|"(Orang) ini tidak
+23|33|16|manusia seperti kamu,
+23|33|18|dia makan dari
+23|33|22|dan meminum dari
+23|41|5|maka kebinasaanlah bagi
+23|44|4|Tiap-tiap seorang rasul
+23|44|10|maka Kami perikutkan
+23|44|15|maka kebinasaanlah bagi
+23|51|7|Sesungguhnya, Aku Maha
+23|53|4|Tiap-tiap golongan merasa
+23|56|4|Tidak, sebenarnya mereka
+23|62|5|dan pada sisi
+23|62|9|dan mereka tidak
+23|65|3|Sesungguhnya kamu tiada
+23|70|4|Sebenarnya, dia telah
+23|71|9|Sebenarnya, Kami telah
+23|72|6|dan Dia adalah
+23|78|7|Amat sedikitlah kamu
+23|80|8|Maka apakah kamu
+23|85|2|Katakanlah, "Maka apakah
+23|87|2|Katakanlah, "Maka apakah
+23|89|2|Katakanlah, "(Kalau demikian),
+23|91|10|kalau ada tuhan
+23|91|20|Maha Suci Allah
+23|96|5|Kami lebih mengetahui
+23|100|5|Sekali-kali tidak.
+23|100|6|Sesungguhnya itu adalah
+23|100|10|Dan di hadapan
+23|109|8|maka ampunilah kami
+23|109|11|dan Engkau adalah
+23|114|5|kalau kamu sesungguhnya
+23|116|4|tidak ada Tuhan
+23|117|14|Sesungguhnya orang-orang yang
+24|2|8|dan janganlah belas
+24|2|12|untuk (menjalankan) agama
+24|2|21|dan hendaklah (pelaksanaan)
+24|3|14|dan yang demikian
+24|4|8|maka deralah mereka
+24|4|11|dan janganlah kamu
+24|4|16|Dan mereka itulah
+24|6|3|padahal mereka tidak
+24|6|9|maka persaksian orang
+24|6|13|dengan nama Allah;
+24|6|14|sesungguhnya dia adalah
+24|11|6|Janganlah kamu kira
+24|11|10|bahkan ia adalah
+24|11|14|Tiap-tiap seseorang dari
+24|11|21|Dan siapa di
+24|13|5|Karena mereka tidak
+24|15|10|dan kamu menganggapnya
+24|15|12|Padahal dia pada
+24|18|4|Dan Allah Maha
+24|19|15|Dan Allah mengetahui,
+24|21|7|Barang siapa yang
+24|21|15|Sekiranya tidaklah karena
+24|21|31|Dan Allah Maha
+24|22|15|dan hendaklah mereka
+24|22|17|Apakah kamu tidak
+24|22|23|Dan Allah adalah
+24|26|4|dan wanita-wanita yang baik
+24|26|8|Mereka (yang dituduh)
+24|26|12|Bagi mereka ampunan
+24|27|13|Yang demikian itu
+24|28|10|Dan jika dikatakan
+24|28|15|Itu bersih bagimu
+24|28|18|dan Allah Maha
+24|29|11|dan Allah mengetahui
+24|30|7|yang demikian itu
+24|30|10|sesungguhnya Allah Maha
+24|31|7|dan janganlah mereka
+24|31|14|Dan hendaklah mereka
+24|31|18|dan janganlah menampakkan
+24|31|23|atau ayah mereka,
+24|31|25|atau ayah suami
+24|31|28|atau putra-putra mereka,
+24|31|30|atau putra-putra suami
+24|31|33|atau saudara-saudara laki-laki
+24|31|35|atau putra-putra saudara lelaki
+24|31|38|atau putra-putra saudara perempuan
+24|31|41|atau wanita-wanita Islam,
+24|31|43|atau budak-budak yang
+24|31|46|-|no Indonesian words of its own
+24|31|47|atau pelayan-pelayan laki-laki
+24|31|49|laki-laki yang tidak
+24|31|54|atau anak-anak yang
+24|31|56|yang belum mengerti
+24|31|62|Dan janganlah mereka
+24|31|70|Dan bertobatlah kamu
+24|32|7|Jika mereka miskin,
+24|32|14|Dan Allah Maha
+24|33|10|Dan budak-budak yang
+24|33|16|hendaklah kamu buat
+24|33|21|dan berikanlah kepada
+24|33|27|Dan janganlah kamu
+24|33|39|Dan barang siapa
+24|35|4|Perumpamaan cahaya Allah
+24|35|9|Pelita itu di
+24|35|12|(dan) kaca itu
+24|35|16|yang dinyalakan dengan
+24|35|21|yang tumbuh tidak
+24|35|25|yang minyaknya (saja)
+24|35|28|walaupun tidak disentuh
+24|35|32|Cahaya di atas
+24|35|35|Allah membimbing kepada
+24|35|40|dan Allah memperbuat
+24|35|44|dan Allah Maha
+24|37|9|dan (dari) mendirikan
+24|37|11|dan (dari) membayarkan
+24|37|13|Mereka takut kepada
+24|37|15|yang (pada hari
+24|38|8|Dan Allah memberi
+24|39|5|yang disangka air
+24|39|8|tetapi bila didatanginya
+24|39|14|Dan didapatinya (ketetapan)
+24|39|17|lalu Allah memberikan
+24|39|19|dan Allah adalah
+24|40|13|gelap gulita yang tindih-bertindih,
+24|40|23|(dan) barang siapa
+24|41|12|Masing-masing telah mengetahui
+24|41|17|dan Allah Maha
+24|42|4|dan kepada Allah-lah
+24|43|9|kemudian menjadikannya bertindih-tindih,
+24|43|12|maka kelihatanlah olehmu
+24|43|17|dan Allah (juga)
+24|43|25|maka ditimpakan-Nya (butiran-butiran)
+24|43|26|(butiran-butiran) es itu
+24|43|29|dan dipalingkan-Nya dari
+24|43|33|Kilauan kilat awan
+24|44|4|Sesungguhnya pada yang
+24|45|6|maka sebagian dari
+24|45|11|dan sebagian berjalan
+24|45|21|Allah menciptakan apa
+24|45|25|sesungguhnya Allah Maha
+24|46|4|Dan Allah memimpin
+24|47|12|sekali-kali mereka itu
+24|50|12|Sebenarnya, mereka itulah
+24|51|15|Dan mereka itulah
+24|53|7|Katakanlah, "Janganlah kamu
+24|53|10|(ketaatan kalian adalah)
+24|53|12|Sesungguhnya Allah Maha
+24|54|5|dan jika kamu
+24|54|14|Dan jika kamu
+24|54|17|Dan tidak lain
+24|55|7|bahwa Dia sungguh-sungguh
+24|55|15|dan sungguh Dia
+24|55|18|yang telah diridai-Nya
+24|55|21|dan Dia benar-benar
+24|55|26|Mereka tetap menyembahku-Ku
+24|55|31|Dan barang siapa
+24|57|7|sedang tempat tinggal
+24|57|9|Dan sungguh amat
+24|58|7|-|other word order
+24|58|14|yaitu sebelum salat
+24|58|23|dan sesudah salat
+24|58|27|(Itulah) tiga aurat
+24|58|30|Tidak ada dosa
+24|58|36|Mereka melayani kamu;
+24|58|41|Demikianlah, Allah menjelaskan
+24|58|46|Dan Allah Maha
+24|59|11|Demikianlah, Allah
+24|59|16|Dan Allah Maha
+24|60|7|tiadalah atas mereka
+24|60|13|dengan tidak (bermaksud)
+24|60|16|dan berlaku sopan
+24|60|19|bagi mereka. Dan
+24|60|20|Dan Allah Maha
+24|61|12|dan tidak (pula)
+24|61|15|makan (bersama-sama
+24|61|17|di rumah kamu
+24|61|19|atau di rumah bapak-bapakmu,
+24|61|22|di rumah ibu-ibumu,
+24|61|25|di rumah saudara-saudaramu
+24|61|28|di rumah saudaramu
+24|61|31|di rumah saudara bapakmu yang laki-laki,
+24|61|34|di rumah saudara bapakmu yang perempuan,
+24|61|37|di rumah saudara ibumu yang laki-laki,
+24|61|40|di rumah saudara ibumu yang perempuan,
+24|61|43|di rumah yang
+24|61|49|Tidak ada halangan bagi kamu
+24|61|57|Maka apabila kamu
+24|61|69|Demikianlah, Allah
+24|62|16|Sesungguhnya orang-orang yang
+24|62|24|maka apabila mereka
+24|62|35|Sesungguhnya Allah Maha
+24|63|8|Sesungguhnya Allah telah
+24|63|15|maka hendaklah
+24|64|7|Sesungguhnya Dia mengetahui
+24|64|18|Dan Allah Maha
+25|2|5|dan Dia tidak
+25|2|8|dan tidak ada
+25|3|9|dan tidak kuasa untuk
+25|3|13|dan tidak (pula untuk
+25|3|15|dan (juga) tidak
+25|4|12|maka sesungguhnya mereka
+25|6|8|Sesungguhnya Dia adalah
+25|8|10|Dan orang-orang yang
+25|11|3|Dan kami menyediakan
+25|15|9|Dia menjadi balasan
+25|16|5|(Hal itu) adalah
+25|18|12|akan tetapi Engkau
+25|18|14|-|other word order
+25|19|9|dan barang siapa
+25|20|12|Dan kami jadikan
+25|20|17|Dan adalah Tuhan-mu
+25|21|12|Sesungguhnya, mereka
+25|26|4|Dan adalah (hari
+25|29|7|Dan adalah setan
+25|31|7|Dan cukuplah
+25|32|9|demikianlah supaya
+25|32|13|dan Kami membacanya
+25|37|6|dan kami jadikan
+25|37|9|Dan Kami telah
+25|39|4|dan masing-masing mereka
+25|40|8|Maka, apakah
+25|40|11|bahkan adalah
+25|42|9|dan mereka kelak
+25|44|7|Mereka itu tidak
+25|44|11|bahkan mereka lebih
+25|48|8|dan Kami turunkan
+25|54|9|dan adalah Tuhan-mu
+25|55|9|Adalah orang-orang
+25|58|8|Dan cukuplah
+25|59|13|(Dia-lah) Yang Maha
+25|65|7|sesungguhnya azabnya
+25|68|17|barang siapa
+25|70|12|Dan adalah Allah
+25|76|2|Surga itu
+25|77|7|(Tetapi bagaimana
+26|8|4|Dan kebanyakan
+26|11|2|Mengapa mereka
+26|15|2|maka pergilah
+26|15|4|sesungguhnya Kami
+26|24|6|jika kamu sekalian
+26|28|6|(Itulah Tuhan-mu) jika
+26|49|7|Sesungguhnya dia
+26|49|12|maka kamu nanti
+26|49|14|sesungguhnya aku akan
+26|50|3|sesungguhnya kami akan
+26|62|2|sesungguhnya Tuhan-ku
+26|67|4|dan tetapi adalah
+26|86|2|karena sesungguhnya
+26|103|4|tetapi kebanyakan
+26|109|5|upahku tidak lain
+26|113|5|kalau kamu
+26|121|4|tetapi kebanyakan
+26|127|5|upahku tidak lain
+26|139|2|Sesungguhnya pada
+26|139|6|tetapi kebanyakan
+26|145|5|upahku tidak lain
+26|158|2|Sesungguhnya pada
+26|158|6|Dan adalah kebanyakan
+26|164|5|upahku tidak lain
+26|166|7|bahkan kamu
+26|173|3|maka amat
+26|174|4|Dan adalah kebanyakan
+26|180|5|upahku tidak lain
+26|189|5|Sesungguhnya azab itu
+26|190|4|tetapi kebanyakan
+26|227|13|Dan orang-orang yang zalim
+27|1|1|(surah) ini
+27|7|4|"Sesungguhnya aku
+27|7|7|Aku kelak
+27|7|10|atau aku
+27|7|13|-|other word order
+27|10|2|Maka tatkala
+27|10|11|"Hai Musa,
+27|12|15|Sesungguhnya mereka
+27|14|6|Maka perhatikanlah
+27|15|5|dan keduanya
+27|16|3|dan dia berkata
+27|16|13|Sesungguhnya (semua)
+27|18|6|berkatalah seekor
+27|18|12|agar kamu tidak
+27|18|16|sedangkan mereka
+27|19|4|Dan dia berdoa
+27|19|10|yang telah Engkau
+27|19|15|dan untuk mengerjakan
+27|19|18|yang Engkau ridai
+27|19|19|dan masukkanlah aku
+27|19|21|ke dalam golongan
+27|21|3|atau benar-benar
+27|21|5|kecuali jika
+27|24|7|dan setan telah
+27|24|11|lalu menghalangi
+27|24|14|sehingga mereka tidak
+27|34|11|dan demikian pulalah
+27|36|6|maka apa yang
+27|36|12|tetapi kamu merasa
+27|37|8|dan pasti kami
+27|37|11|dan mereka menjadi
+27|39|12|sesungguhnya aku
+27|40|14|Maka tatkala
+27|40|27|Dan barang siapa
+27|40|32|dan barang siapa
+27|42|5|Dia menjawab,
+27|42|8|kami telah diberi
+27|43|7|karena sesungguhnya
+27|44|4|Maka tatkala
+27|44|11|Berkatalah Sulaymān,
+27|44|17|Berkatalah Balqis,
+27|46|7|Hendaklah, kamu
+27|47|5|Ṣālīḥ berkata,
+27|47|9|tetapi kamu kaum
+27|49|5|kemudian kita katakan
+27|49|8|(bahwa) kita
+27|49|12|dan sesungguhnya kita
+27|52|5|Sesungguhnya pada
+27|55|7|Sebenarnya, kamu
+27|56|12|karena sesungguhnya
+27|58|3|maka amat
+27|59|8|Apakah Allah
+27|60|4|dan yang menurunkan
+27|60|9|lalu Kami
+27|60|11|kebun-kebun yang
+27|60|14|yang kamu sekali-kali
+27|60|20|Apakah di samping
+27|60|23|Bahkan (sebenarnya),
+27|61|14|Apakah di samping
+27|61|17|Bahkan (sebenarnya),
+27|62|10|Apakah di samping
+27|62|13|Amat sedikitlah
+27|63|13|Apakah di samping
+27|63|16|Maha Tinggi
+27|64|10|Apakah di samping
+27|64|13|Katakanlah, "Unjukkanlah
+27|65|10|dan mereka tidak
+27|66|5|malahan mereka
+27|66|10|lebih-lebih lagi
+27|78|5|dan Dia Maha
+27|79|3|sesungguhnya kamu
+27|81|6|Kamu tidak dapat
+27|82|4|Kami keluarkan
+27|82|10|bahwa sesungguhnya
+27|84|3|Allah berfirman,
+27|84|10|atau apakah yang
+27|86|9|Sesungguhnya pada
+27|87|15|Dan semua
+27|88|8|(Begitulah) perbuatan
+27|88|14|sesungguhnya Allah
+27|89|6|sedang mereka
+27|90|7|Tiadalah kamu
+27|91|12|dan aku diperintahkan
+27|92|3|Maka barang siapa
+27|92|8|dan barang siapa
+27|93|6|Dan Tuhan-mu
+28|4|8|dengan menindas
+28|4|11|menyembelih anak
+28|4|13|dan membiarkan
+28|4|15|Sesungguhnya Firʻawn termasuk
+28|7|6|dan apabila
+28|7|12|Dan janganlah kamu
+28|7|16|karena sesungguhnya
+28|8|7|Sesungguhnya Firʻawn
+28|9|7|Janganlah kamu
+28|9|9|mudah-mudahan ia
+28|9|15|sedang mereka
+28|10|5|Sesungguhnya hampir
+28|10|14|supaya ia termasuk
+28|11|3|Maka kelihatanlah
+28|12|5|maka berkatalah
+28|12|13|dan mereka dapat
+28|13|6|dan tidak berduka
+28|13|8|dan supaya ia
+28|13|13|tetapi kebanyakan
+28|14|7|Dan demikianlah
+28|15|7|maka didapatinya
+28|15|11|yang seorang dari
+28|15|17|Maka orang yang
+28|15|25|lalu Musa
+28|15|29|Musa berkata,
+28|15|34|sesungguhnya setan
+28|16|9|sesungguhnya Allah
+28|18|10|Musa berkata
+28|19|9|musuhnya berkata,
+28|19|11|apakah kamu
+28|19|14|sebagaimana kamu
+28|19|18|Kamu tidak bermaksud,
+28|20|6|seraya berkata,
+28|20|11|tentang kamu untuk
+28|20|13|sebab itu
+28|20|14|sesungguhnya aku
+28|23|10|dan ia menjumpai
+28|23|15|Musa berkata,
+28|23|18|Kedua wanita
+28|23|24|sedang bapak
+28|25|5|ia berkata,
+28|25|9|agar ia
+28|25|14|Maka tatkala
+28|26|4|karena sesungguhnya
+28|27|13|dan jika kamu
+28|27|18|maka aku tidak
+28|27|23|Dan kamu Insya
+28|28|4|Mana saja
+28|28|10|Dan Allah adalah
+28|29|11|ia berkata kepada
+28|29|14|sesungguhnya aku
+28|29|17|mudah-mudahan aku
+28|29|21|atau (membawa)
+28|30|12|yaitu "Ya
+28|30|14|sesungguhnya aku
+28|31|3|Maka tatkala
+28|31|12|(Kemudian, Musa diseru),
+28|31|16|Sesungguhnya kamu
+28|32|14|maka yang demikian
+28|32|18|(yang akan kamu
+28|32|21|Sesungguhnya mereka
+28|34|6|maka utuslah
+28|34|10|sesungguhnya aku
+28|35|10|(berangkatlah kamu
+28|36|5|mereka berkata,
+28|36|11|dan kami belum
+28|37|14|Sesungguhnya tidaklah
+28|38|10|Maka, bakarlah
+28|38|15|kemudian buatkanlah
+28|38|18|supaya aku
+28|38|23|dan sesungguhnya
+28|40|5|Maka lihatlah
+28|41|5|dan pada hari
+28|42|5|dan pada hari
+28|43|10|untuk menjadi
+28|43|12|dan petunjuk
+28|45|6|dan tiadalah kamu
+28|46|6|tetapi (Kami
+28|46|10|supaya kamu
+28|46|12|yang sekali-kali
+28|46|16|sebelum kamu
+28|47|7|-|other word order
+28|47|8|"Ya Tuhan
+28|47|9|mengapa Engkau
+28|47|13|lalu kami
+28|48|12|Dan bukankah
+28|48|19|Mereka dahulu
+28|50|8|Dan siapakah
+28|50|17|Sesungguhnya Allah
+28|53|6|sesungguhnya Al-Qur`ān
+28|53|10|sesungguhnya kami
+28|54|6|dan mereka menolak
+28|54|9|dan sebagian
+28|56|10|dan Allah lebih
+28|57|8|Dan apakah
+28|57|18|untuk menjadi
+28|57|21|Tetapi, kebanyakan
+28|58|6|maka itulah
+28|58|14|Dan Kami adalah
+28|59|13|dan tidak pernah
+28|60|8|sedang apa
+28|60|13|Maka apakah
+28|61|6|sama dengan
+28|61|11|kemudian dia
+28|63|12|kami menyatakan
+28|63|14|mereka sekali-kali
+28|64|9|(Mereka ketika
+28|68|5|Sekali-kali, tidak
+28|68|9|Maha Suci
+28|70|6|bagi-Nya-lah segala puji
+28|70|11|dan bagi-Nya-lah
+28|71|17|Maka apakah
+28|72|11|siapakah Tuhan
+28|72|19|Maka apakah
+28|75|5|lalu Kami
+28|75|8|maka tahulah mereka
+28|75|9|bahwasanya yang
+28|76|4|kaum Musa,
+28|76|8|dan Kami telah
+28|76|11|yang kunci-kuncinya
+28|76|18|(Ingatlah) ketika
+28|76|24|sesungguhnya Allah
+28|77|6|dan janganlah kamu melupakan
+28|77|11|dan berbuat baiklah
+28|77|16|dan janganlah kamu berbuat
+28|77|21|Sesungguhnya Allah
+28|78|6|Dan apakah
+28|78|23|Dan tidaklah
+28|79|5|Berkatalah orang-orang
+28|79|16|sesungguhnya ia
+28|80|12|dan tidak diperoleh
+28|81|4|Maka tidak ada
+28|81|13|Dan tiadalah
+28|82|5|berkata, "Aduhai,
+28|82|15|kalau Allah
+28|82|22|Aduhai benarlah,
+28|83|12|Dan kesudahan
+28|84|6|dan barang siapa
+28|85|8|Katakanlah, "Tuhan-ku
+28|86|11|sebab itu
+28|87|9|dan serulah
+28|87|12|dan janganlah sekali-sekali
+28|88|6|Tidak ada
+28|88|10|Tiap-tiap sesuatu
+28|88|15|Bagi-Nya-lah segala
+29|3|5|maka sesungguhnya
+29|4|7|Amatlah buruk
+29|5|9|Dan Dia-lah
+29|6|5|Sesungguhnya Allah
+29|7|4|benar-benar akan Kami hapuskan
+29|7|7|dan benar-benar
+29|8|4|Dan jika
+29|8|15|Hanya kepada-Ku-lah
+29|10|6|maka apabila
+29|10|10|ia menganggap
+29|10|15|Dan sungguh
+29|10|24|Bukankah Allah
+29|12|16|Sesungguhnya mereka
+29|13|5|dan sesungguhnya mereka
+29|16|7|Yang demikian
+29|17|8|Sesungguhnya yang kamu
+29|17|18|maka mintalah
+29|17|25|Hanya kepada-Nya-lah
+29|18|7|Dan kewajiban
+29|19|8|Sesungguhnya yang
+29|20|8|kemudian Allah
+29|20|13|Sesungguhnya Allah
+29|21|6|dan hanya
+29|22|8|dan sekali-kali
+29|23|5|mereka putus
+29|23|9|dan mereka itu
+29|24|14|Sesungguhnya pada
+29|25|12|kemudian di hari
+29|26|3|Dan berkatalah
+29|26|8|sesungguhnya Dia-lah
+29|27|4|dan Kami jadikan
+29|27|9|dan Kami berikan
+29|27|13|dan sesungguhnya dia
+29|29|9|Maka jawaban
+29|31|11|sesungguhnya penduduknya
+29|32|4|Para malaikat berkata,
+29|32|9|Kami sungguh-sungguh
+29|33|10|dan mereka berkata,
+29|33|13|dan jangan (pula)
+29|33|15|Sesungguhnya kami
+29|38|7|Dan setan
+29|38|11|lalu ia
+29|39|3|Dan sesungguhnya
+29|40|3|maka di antara
+29|40|12|dan di antara mereka ada yang Kami benamkan
+29|40|17|dan di antara mereka ada yang Kami tenggelamkan,
+29|40|20|dan Allah
+29|41|7|adalah seperti
+29|41|9|yang membuat
+29|41|11|Dan sesungguhnya
+29|41|16|kalau mereka
+29|42|9|Dan Dia
+29|43|4|dan tiada
+29|44|5|Sesungguhnya pada
+29|45|8|Sesungguhnya, salat
+29|45|14|Dan sesungguhnya
+29|45|17|Dan Allah
+29|46|12|dan katakanlah,
+29|46|14|kepada (kitab-kitab)
+29|46|19|Tuhan kami
+29|46|22|dan kami hanya
+29|47|4|Maka orang-orang
+29|47|9|dan di antara
+29|47|14|Dan tidak
+29|48|10|andaikata (kamu
+29|49|9|Dan tidak
+29|50|7|Katakanlah, "Sesungguhnya
+29|50|12|Dan sesungguhnya
+29|51|8|Sesungguhnya dalam
+29|52|6|Dia mengetahui
+29|52|11|Dan orang-orang
+29|53|2|Kalau tidaklah
+29|53|7|dan azab itu
+29|57|4|Kemudian, hanyalah
+29|58|4|sesungguhnya akan
+29|58|8|yang mengalir
+29|58|14|Itulah sebaik-baik
+29|60|9|dan Dia Maha
+29|61|11|maka betapakah
+29|62|9|Sesungguhnya Allah
+29|63|7|lalu menghidupkan
+29|63|13|Tentu mereka
+29|63|15|Katakanlah, "Segala
+29|63|18|tetapi kebanyakan
+29|64|7|Dan sesungguhnya
+29|64|12|kalau mereka
+29|66|4|Kelak mereka
+29|67|10|Maka mengapa
+29|68|12|Bukankah dalam
+29|69|5|Dan sesungguhnya
+30|4|3|Bagi Allah-lah
+30|4|9|Dan pada hari
+30|5|2|Dia menolong
+30|5|5|Dan Dialah
+30|6|2|Allah tidak akan
+30|8|4|Allah tidak
+30|8|15|Dan sesungguhnya,
+30|9|11|Orang-orang itu
+30|9|15|dan telah mengolah
+30|9|17|serta memakmurkannya
+30|9|21|Dan telah datang
+30|9|24|Maka Allah
+30|9|28|akan tetapi
+30|19|12|Dan seperti
+30|21|14|Sesungguhnya pada
+30|22|8|Sesungguhnya pada
+30|23|8|Sesungguhnya pada
+30|24|15|Sesungguhnya pada
+30|25|7|Kemudian apabila
+30|26|5|Semuanya hanya
+30|27|9|Dan bagi-Nya-lah
+30|27|15|dan Dia-lah
+30|28|5|Apakah ada
+30|28|16|maka kamu sama
+30|28|19|kamu takut kepada mereka
+30|28|22|Demikianlah, Kami
+30|29|7|maka siapakah
+30|29|12|Dan tiadalah
+30|30|4|(tetaplah atas)
+30|30|10|Tidak ada
+30|30|14|(Itulah) agama
+30|32|6|Tiap-tiap golongan
+30|33|4|mereka menyeru
+30|33|8|kemudian apabila
+30|33|16|mempersekutukan Tuhan-nya,
+30|34|3|Maka bersenang-senanglah
+30|36|6|Dan apabila mereka
+30|37|9|Sesungguhnya pada
+30|38|7|Itulah yang
+30|38|13|dan mereka itulah
+30|39|12|Dan apa yang
+30|40|9|Adakah di antara
+30|40|18|Maha Sucilah
+30|42|11|Kebanyakan dari
+30|43|14|pada hari itu
+30|44|4|dan barang siapa
+30|45|7|Sesungguhnya Dia
+30|46|6|dan untuk
+30|46|9|dan supaya
+30|46|12|dan (juga)
+30|47|9|lalu Kami
+30|47|13|Dan Kami
+30|48|6|dan Allah membentangkannya
+30|48|11|dan menjadikannya
+30|48|13|lalu kamu
+30|48|18|maka apabila
+30|50|10|Sesungguhnya (Tuhan
+30|50|14|Dan Dia
+30|53|6|Dan kamu tidak
+30|54|5|kemudian Dia menjadikan (kamu) sesudah keadaan
+30|54|11|kemudian Dia menjadikan (kamu) sesudah kuat
+30|54|18|Dia menciptakan
+30|54|21|dan Dia-lah
+30|55|9|Seperti demikianlah,
+30|56|13|maka inilah
+30|56|16|akan tetapi
+30|58|9|Dan Sesungguhnya jika
+30|60|5|dan sekali-kali
+31|5|5|dan mereka itulah
+31|6|14|Mereka itu
+31|7|13|maka beri
+31|9|2|sebagai janji
+31|9|5|Dan Dia-lah
+31|10|5|dan Dia meletakkan
+31|10|12|dan memperkembangbiakkan
+31|10|17|Dan Kami turunkan
+31|11|3|maka perlihatkanlah
+31|11|9|Sebenarnya, orang-orang
+31|12|7|Dan barang siapa
+31|12|12|dan barang siapa
+31|13|10|sesungguhnya mempersekutukan
+31|14|8|dan menyapihnya
+31|14|11|Bersyukurlah kepada-Ku
+31|14|15|hanya kepada-Kulah
+31|15|11|maka janganlah
+31|15|13|dan pergaulilah
+31|15|17|dan ikutilah
+31|15|22|kemudian hanya
+31|15|25|maka Kuberitakan
+31|16|8|dan berada
+31|16|11|atau di langit
+31|16|20|Sesungguhnya Allah
+31|17|12|Sesungguhnya yang
+31|18|9|Sesungguhnya Allah
+31|19|6|Sesungguhnya seburuk-buruk
+31|20|17|Dan di antara
+31|21|14|Dan apakah
+31|22|11|Dan hanya
+31|23|5|Hanya kepada
+31|23|10|Sesungguhnya Allah
+31|25|8|Katakanlah, "Segala
+31|25|11|tetapi kebanyakan
+31|26|5|Sesungguhnya Allah
+31|27|17|Sesungguhnya Allah
+31|28|7|Sesungguhnya Allah
+31|29|12|dan Dia tundukkan
+31|29|15|masing-masing berjalan
+31|29|20|dan sesungguhnya Allah
+31|31|12|Sesungguhnya pada
+31|32|15|Dan tidak
+31|33|4|dan takutilah
+31|33|11|dan seorang anak
+31|33|18|Sesungguhnya janji
+31|33|22|maka janganlah
+31|34|11|Dan tiada seorang pun yang dapat mengetahui (dengan
+31|34|17|Dan tiada seorang pun yang dapat mengetahui di
+31|34|23|Sesungguhnya Allah Maha
+32|3|3|Sebenarnya, Al-Qur`ān
+32|3|8|agar kamu
+32|3|16|mudah-mudahan mereka
+32|4|14|Tidak ada
+32|4|22|Maka apakah
+32|5|6|kemudian (urusan)
+32|5|15|menurut perhitunganmu.
+32|7|5|dan Yang memulai
+32|9|6|dan Dia menjadikan
+32|9|11|(tetapi) kamu
+32|10|9|Bahkan (sebenarnya),
+32|12|4|menundukkan kepalanya
+32|12|11|maka kembalikanlah
+32|13|6|akan tetapi
+32|13|10|"Sesungguhnya akan
+32|14|8|dan rasakanlah
+32|14|11|disebabkan apa
+32|15|7|mereka menyungkur
+32|15|12|sedang mereka
+32|16|4|sedang mereka
+32|16|8|dan mereka menafkahkan
+32|18|6|Mereka tidak
+32|19|5|maka bagi
+32|19|8|sebagai pahala
+32|20|5|Setiap kali
+32|20|10|mereka dikembalikan
+32|20|12|dan dikatakan
+32|20|15|siksa neraka
+32|22|9|Sesungguhnya Kami
+32|23|10|dan Kami jadikan
+32|23|12|bagi Bani
+32|24|7|Dan adalah
+32|26|12|Sesungguhnya pada
+32|26|16|Maka apakah
+32|27|15|Maka apakah
+33|1|8|Sesungguhnya Allah
+33|2|6|Sesungguhnya Allah
+33|3|3|Dan cukuplah
+33|4|8|dan Dia tidak menjadikan istri-istrimu
+33|4|15|dan Dia tidak menjadikan anak-anak
+33|4|19|Yang demikian
+33|4|22|Dan Allah
+33|5|6|dan jika kamu
+33|5|14|Dan tidak ada
+33|5|24|Dan adalah
+33|6|5|dan istri-istrinya
+33|6|7|Dan orang-orang yang mempunyai
+33|6|15|daripada orang-orang
+33|6|18|kecuali kalau
+33|6|21|-|other word order
+33|6|24|Adalah yang
+33|7|13|dan Kami telah
+33|8|4|dan Dia menyediakan
+33|9|10|lalu Kami
+33|9|13|dan tentara yang
+33|9|16|Dan adalah
+33|10|7|dan ketika
+33|13|10|Dan sebagian
+33|13|21|mereka tidak lain
+33|15|9|Dan adalah
+33|17|15|Dan orang-orang munafik
+33|18|9|Dan mereka
+33|19|2|apabila datang
+33|19|15|dan apabila
+33|19|19|dengan lidah
+33|19|24|Mereka itu tidak
+33|19|30|Dan yang demikian
+33|20|4|dan jika
+33|20|16|Dan sekiranya
+33|22|13|Dan yang demikian
+33|23|8|maka di antara
+33|23|15|dan mereka tidak
+33|24|11|Sesungguhnya Allah
+33|25|8|Dan Allah menghindarkan
+33|25|12|Dan adalah
+33|26|8|dan Dia memasukkan
+33|26|12|Sebagian mereka
+33|27|7|Dan adalah
+33|28|4|"Jika kamu
+33|28|10|maka marilah
+33|28|11|supaya kuberikan
+33|30|11|Dan adalah
+33|31|7|niscaya Kami
+33|31|10|dan Kami sediakan
+33|32|6|jika kamu bertakwa.
+33|32|8|Maka janganlah
+33|32|16|dan ucapkanlah
+33|33|8|dan dirikanlah
+33|33|15|Sesungguhnya Allah
+33|34|9|Sesungguhnya Allah
+33|35|9|laki-laki dan perempuan yang sabar,
+33|35|11|laki-laki dan perempuan yang khusyuk,
+33|35|12|-|other word order
+33|35|13|laki-laki dan perempuan yang bersedekah,
+33|35|15|laki-laki dan perempuan yang berpuasa,
+33|35|17|laki-laki dan perempuan yang memelihara
+33|35|19|-|other word order
+33|35|20|laki-laki dan perempuan yang banyak
+33|35|21|-|other word order
+33|35|24|Allah telah menyediakan
+33|36|16|Dan barang siapa
+33|37|8|"Tahanlah terus
+33|37|11|dan bertakwalah
+33|37|13|sedang kamu menyembunyikan
+33|37|19|dan kamu takut
+33|37|21|sedang Allah-lah
+33|37|25|Maka tatkala
+33|37|30|Kami kawinkan
+33|37|37|untuk (mengawini)
+33|37|44|Dan adalah
+33|38|10|(Allah telah
+33|38|17|Dan adalah
+33|39|10|Dan cukuplah
+33|40|12|Dan adalah
+33|43|10|Dan adalah
+33|44|4|dan Dia menyediakan
+33|48|9|Dan cukuplah
+33|49|3|apabila kamu
+33|49|6|kemudian kamu
+33|49|12|maka sekali-sekali
+33|49|17|yang kamu minta
+33|49|18|Maka berilah
+33|50|9|dan hamba sahaya yang kamu
+33|50|12|yang termasuk
+33|50|16|dan (demikian
+33|50|18|anak-anak perempuan dari saudara perempuan bapakmu,
+33|50|22|dan anak-anak perempuan dari saudara perempuan ibumu
+33|50|24|yang turut
+33|50|27|dan perempuan mukmin
+33|50|29|yang menyerahkan
+33|50|32|kepada nabi
+33|50|33|kalau nabi
+33|50|38|sebagai pengkhususan
+33|50|43|Sesungguhnya Kami telah mengetahui
+33|50|57|Dan adalah
+33|51|8|Dan siapa-siapa
+33|51|15|Yang demikian
+33|51|26|Dan Allah mengetahui
+33|51|31|Dan adalah
+33|52|19|Dan adalah
+33|53|7|kecuali bila
+33|53|11|untuk makan
+33|53|16|tetapi jika
+33|53|20|dan bila
+33|53|23|tanpa asyik
+33|53|26|Sesungguhnya yang
+33|53|33|dan Allah tidak
+33|53|38|Apabila kamu
+33|53|45|Cara yang
+33|53|49|Dan tidak boleh
+33|53|63|Sesungguhnya perbuatan
+33|55|5|-|its "not" is in the part before
+33|55|7|-|its "not" is in the part before
+33|55|9|-|its "not" is in the part before
+33|55|12|-|its "not" is in the part before
+33|55|15|-|its "not" is in the part before
+33|55|17|-|its "not" is in the part before
+33|55|21|dan bertakwalah
+33|55|23|Sesungguhnya Allah
+33|56|6|Hai orang-orang
+33|59|11|Yang demikian
+33|59|17|Dan Allah
+33|60|8|-|other word order
+33|60|11|niscaya Kami
+33|60|13|kemudian mereka
+33|61|1|Di mana
+33|62|7|dan kamu
+33|63|4|Katakanlah, "Sesungguhnya
+33|63|9|Dan tahukah
+33|65|3|mereka tidak
+33|69|12|Dan adalah
+33|71|6|Dan barang siapa
+33|72|7|maka semuanya
+33|72|10|dan mereka khawatir
+33|72|14|Sesungguhnya manusia
+33|73|11|Dan adalah
+34|1|14|Dan Dia-lah
+34|2|15|Dan Dia-lah
+34|3|6|Katakanlah, "Pasti
+34|3|12|Tidak ada tersembunyi
+34|3|17|yang ada di langit
+34|3|22|dan tidak ada
+34|3|28|melainkan tersebut
+34|4|5|Mereka itu
+34|8|7|(Tidak), tetapi
+34|9|11|Jika Kami
+34|9|22|Sesungguhnya pada
+34|10|5|(Kami berfirman),
+34|10|9|dan Kami telah
+34|11|6|dan kerjakanlah
+34|11|8|Sesungguhnya Aku
+34|12|6|dan Kami alirkan
+34|12|10|Dan sebagian
+34|12|18|Dan siapa
+34|13|11|Bekerjalah hai
+34|13|15|Dan sedikit
+34|14|13|Maka tatkala ia
+34|15|6|yaitu dua
+34|15|10|(kepada mereka
+34|15|16|(Negerimu) adalah
+34|16|5|dan Kami ganti
+34|16|8|yang ditumbuhi
+34|16|12|dan sedikit
+34|17|4|Dan Kami tidak
+34|18|12|Berjalanlah kamu
+34|19|12|Sesungguhnya pada
+34|21|16|Dan Tuhan-mu
+34|22|7|mereka tidak memiliki
+34|22|16|dan mereka tidak
+34|22|21|dan sekali-kali
+34|23|8|sehingga apabila
+34|23|17|Mereka menjawab,
+34|23|19|dan Dia-lah
+34|24|6|Katakanlah, "Allah"
+34|24|8|dan sesungguhnya kami
+34|27|6|sekali-kali tidak mungkin!
+34|27|7|Sebenarnya, Dia-lah
+34|30|8|dan tidak (pula)
+34|31|11|Dan (alangkah hebatnya)
+34|31|18|sebagian dari mereka
+34|31|23|orang-orang yang dianggap
+34|31|26|kepada orang-orang yang menyombongkan
+34|32|12|(Tidak), sebenarnya
+34|33|5|"(Tidak), sebenarnya
+34|33|9|ketika kamu menyeru
+34|33|14|dan menjadikan sekutu-sekutu
+34|33|17|Kedua belah pihak
+34|33|28|Mereka tidak dibalas,
+34|36|8|akan tetapi kebanyakan
+34|37|8|tetapi orang-orang yang
+34|37|11|dan mengerjakan amal-amal
+34|37|13|mereka itulah
+34|37|14|yang memperoleh balasan
+34|39|11|Dan barang apa
+34|39|17|dan Dia-lah Pemberi
+34|41|6|bahkan mereka telah
+34|41|10|kebanyakan mereka beriman
+34|42|8|Dan Kami katakan
+34|42|14|yang dahulunya kamu
+34|43|5|mereka berkata, "Orang
+34|43|10|yang ingin menghalangi
+34|43|13|dari apa yang
+34|43|17|dan mereka berkata,
+34|43|18|"(Al-Qur`ān) ini
+34|43|23|Dan orang-orang kafir
+34|44|5|dan sekali-kali tidak
+34|45|11|Maka alangkah hebatnya
+34|46|4|yaitu supaya kamu
+34|46|11|tidak ada penyakit
+34|46|15|Dia tidak lain
+34|47|7|Upahku hanyalah dari
+34|47|12|dan Dia Maha
+34|48|5|Dia Maha Mengetahui
+34|49|3|dan yang batil
+34|50|7|dan jika aku
+34|50|13|Sesungguhnya Dia Maha
+34|53|5|dan mereka menduga-duga
+34|54|10|Sesungguhnya, mereka dahulu
+35|1|13|Allah menambahkan pada
+35|1|18|Sesungguhnya Allah Maha
+35|2|9|dan apa saja
+35|2|16|Dan Dia-lah Yang
+35|3|6|Adakah pencipta selain
+35|3|15|Tidak ada Tuhan
+35|3|19|maka mengapakah kamu
+35|4|7|Dan hanya kepada
+35|5|6|maka sekali-kali janganlah
+35|5|10|dan sekali-kali janganlah
+35|6|6|karena sesungguhnya setan-setan
+35|7|5|Dan orang-orang yang
+35|8|7|Maka sesungguhnya Allah
+35|8|15|maka janganlah dirimu
+35|8|20|Sesungguhnya Allah Maha
+35|9|6|maka Kami halau
+35|9|10|lalu Kami hidupkan
+35|9|15|Demikianlah, kebangkitan itu.
+35|10|7|Kepada-Nya-lah naik
+35|10|14|Dan orang-orang yang
+35|10|20|Dan rencana jahat
+35|11|10|Dan tidak ada
+35|11|18|Dan sekali-kali tidak
+35|11|29|Sesungguhnya yang demikian
+35|12|3|yang ini tawar,
+35|12|11|Dan dari masing-masing
+35|12|19|dan pada masing-masingnya
+35|13|15|Yang (berbuat) demikian
+35|13|20|Dan orang-orang yang
+35|14|10|Dan pada hari
+35|14|14|dan tidak ada
+35|15|6|dan Allah Dia-lah
+35|18|5|Dan jika seseorang
+35|18|18|Sesungguhnya yang dapat
+35|18|26|Dan barang siapa
+35|18|31|Dan kepada Allahlah
+35|22|5|Sesungguhnya Allah memberi
+35|22|10|dan kamu sekali-kali
+35|24|5|Dan tidak ada
+35|25|7|kepada mereka telah
+35|25|10|zabur, dan kitab
+35|26|4|maka (lihatlah) bagaimana
+35|27|8|lalu Kami hasilkan
+35|27|10|buah-buahan yang
+35|27|13|Dan di antara
+35|28|7|Sesungguhnya yang takut
+35|28|13|Sesungguhnya Allah Maha
+35|29|7|dan menafkahkan sebagian
+35|29|10|dengan diam-diam
+35|29|12|mereka itu mengharapkan
+35|30|5|Sesungguhnya Allah Maha
+35|31|11|Sesungguhnya Allah benar-benar
+35|32|7|lalu di antara
+35|32|17|Yang demikian itu
+35|33|10|dan pakaian mereka
+35|34|7|Sesungguhnya Tuhan kami
+35|35|6|di dalamnya kami
+35|35|10|dan tiada pula
+35|36|14|Demikianlah, Kami membalas
+35|37|11|Dan apakah Kami
+35|37|20|Maka rasakanlah (azab
+35|38|6|Sesungguhnya Dia Maha
+35|39|6|Barang siapa yang
+35|39|10|Dan kekafiran orang-orang
+35|39|18|dan kekafiran orang-orang
+35|40|8|Perlihatkanlah kepada-Ku (bagian),
+35|40|13|ataukah mereka mempunyai
+35|40|18|atau adakah Kami
+35|40|21|sehingga mereka mendapat
+35|40|25|Sebenarnya, orang-orang yang
+35|41|7|dan sungguh jika
+35|41|15|Sesungguhnya Dia adalah
+35|42|12|Tatkala datang kepada
+35|43|5|Rencana yang jahat
+35|43|11|Tiadalah yang mereka
+35|43|16|Maka sekali-kali, kamu
+35|43|21|dan sekali-kali tidak
+35|44|15|Dan tiada sesuatu
+35|44|26|Sesungguhnya Allah Maha
+35|45|12|akan tetapi Allah
+35|45|14|sampai waktu yang
+35|45|17|maka apabila datang
+36|11|8|Maka berilah mereka
+36|12|8|Dan segala sesuatu
+36|18|4|sesungguhnya jika kamu
+36|19|3|Apakah jika kamu
+36|19|5|Sebenarnya, kamu adalah
+36|23|4|jika (Allah) Yang
+36|26|3|Ia berkata, "Alangkah
+36|30|3|tiada datang seorang
+36|35|6|Maka, mengapakah mereka
+36|38|4|Demikianlah, ketetapan Yang
+36|40|11|Dan masing-masing beredar
+36|47|7|maka orang-orang yang kafir
+36|47|12|"Apakah kami akan
+36|47|18|tiadalah kamu, melainkan
+36|52|6|Inilah yang dijanjikan
+36|60|9|Sesungguhnya setan itu
+36|61|2|Inilah jalan yang
+36|62|5|maka apakah kamu
+36|68|5|Maka apakah mereka
+36|69|6|Al-Qur`ān itu tidak
+36|73|4|Maka mengapakah mereka
+36|76|3|Sesungguhnya Kami mengetahui
+36|78|5|ia berkata, "Siapakah
+36|79|6|Dan Dia Maha
+36|81|10|Benar, Dia berkuasa.
+36|81|11|Dan Dia-lah Maha
+37|9|1|dan bagi mereka
+37|11|7|Sesungguhnya Kami telah
+37|24|1|karena sesungguhnya mereka
+37|30|6|bahkan kamulah kaum
+37|31|4|sesungguhnya kita akan
+37|102|15|Ia menjawab, "Hai
+37|102|20|insya Allah kamu
+37|105|3|sesungguhnya demikianlah Kami
+37|113|4|Dan di antara
+37|138|1|Maka apakah kamu
+37|151|2|dengan kebohongannya benar-benar
+37|152|2|Dan sesungguhnya, mereka
+37|158|5|Dan sesungguhnya jin
+37|170|2|maka kelak mereka
+38|1|1|demi Al-Qur`ān yang
+38|4|5|dan orang-orang kafir
+38|5|4|Sesungguhnya ini benar-benar
+38|6|8|sesungguhnya ini benar-benar
+38|8|5|Sebenarnya, mereka ragu-ragu
+38|8|11|dan sebenarnya mereka
+38|10|7|(Jika ada), maka
+38|13|5|Mereka itulah golongan-golongan
+38|17|9|sesungguhnya dia amat
+38|19|2|Masing-masingnya amat taat
+38|22|6|Mereka berkata, "Janganlah
+38|22|9|(kami) adalah dua
+38|22|14|maka berilah keputusan
+38|22|19|dan tunjukilah kami
+38|23|7|dan aku mempunyai
+38|23|10|Maka dia berkata,
+38|24|7|Dan sesungguhnya kebanyakan
+38|24|20|dan amat sedikitlah
+38|24|23|Dan Dāwūd mengetahui
+38|25|3|Dan sesungguhnya dia
+38|26|10|dan janganlah kamu
+38|26|13|karena ia akan
+38|26|17|Sesungguhnya orang-orang yang
+38|27|7|Yang demikian itu
+38|27|11|maka celakalah orang-orang
+38|30|3|dia adalah sebaik-baik
+38|30|5|Sesungguhnya dia amat
+38|33|2|Lalu, ia potong
+38|35|12|sesungguhnya Engkaulah Yang
+38|42|2|inilah air yang
+38|44|7|Sesungguhnya Kami dapati
+38|44|10|Dialah sebaik-baik hamba.
+38|44|12|Sesungguhnya dia amat
+38|48|5|Semuanya termasuk orang-orang
+38|49|2|Dan sesungguhnya bagi
+38|55|1|Dan sesungguhnya bagi
+38|59|4|(Berkata pemimpin-pemimpin mereka
+38|59|7|karena sesungguhnya mereka
+38|60|6|karena kamulah yang
+38|60|9|maka amat buruklah
+38|65|4|dan sekali-kali tidak
+38|75|9|Apakah kamu menyombongkan
+39|3|4|Dan orang-orang yang
+39|3|16|Sesungguhnya Allah akan
+39|3|20|tentang apa yang
+39|3|25|Sesungguhnya Allah tidak
+39|4|11|Maha Suci Allah.
+39|4|12|Dia-lah Allah Yang
+39|5|4|Dia menutupkan malam
+39|5|12|dan menundukkan matahari
+39|5|15|masing-masing berjalan
+39|5|19|Ingatlah Dia-lah Yang
+39|6|14|Dia menjadikan kamu
+39|6|25|Yang (berbuat) demikian
+39|6|30|Tidak ada Tuhan
+39|6|34|maka bagaimana kamu
+39|7|6|dan Dia tidak
+39|7|10|dan jika kamu
+39|7|14|dan seorang yang
+39|7|19|Kemudian, kepada Tuhan-mulah
+39|7|27|Sesungguhnya Dia Maha
+39|8|8|kemudian apabila Tuhan
+39|8|18|sebelum itu
+39|8|20|dan dia mengada-adakan
+39|8|26|Katakanlah, "Bersenang-senanglah
+39|8|30|sesungguhnya kamu termasuk
+39|9|12|Katakanlah, "Adakah
+39|9|20|Sesungguhnya orang yang
+39|10|6|Orang-orang yang berbuat
+39|10|12|Dan bumi Allah
+39|10|15|Sesungguhnya hanya orang-orang
+39|15|5|Katakanlah, "Sesungguhnya
+39|15|14|Ingatlah yang demikian
+39|16|9|Demikianlah, Allah mempertakuti
+39|16|14|Maka bertakwalah kepada-Ku,
+39|17|10|sebab itu sampaikanlah
+39|18|5|Mereka itulah orang-orang
+39|18|9|dan mereka itulah
+39|20|4|mereka mendapat tempat-tempat
+39|20|10|yang di bawahnya
+39|20|14|Allah telah berjanji
+39|20|16|Allah tidak akan
+39|21|12|kemudian ditumbuhkan-Nya
+39|21|16|yang bermacam-macam
+39|21|18|lalu ia menjadi
+39|21|25|Sesungguhnya pada yang
+39|22|10|Maka kecelakaan yang
+39|22|16|Mereka itu dalam
+39|23|6|lagi berulang-ulang;
+39|23|7|gemetar karenanya kulit
+39|23|13|kemudian menjadi tenang
+39|23|16|-|other word order
+39|23|20|Itulah petunjuk Allah
+39|23|27|Dan barang siapa
+39|24|7|Dan dikatakan kepada
+39|26|6|Dan sesungguhnya azab
+39|26|9|kalau mereka mengetahui.
+39|29|10|Adakah kedua budak
+39|29|13|Segala puji bagi
+39|29|15|tetapi kebanyakan mereka
+39|32|10|Bukankah di neraka
+39|34|5|Demikianlah balasan orang-orang
+39|36|4|Dan mereka mempertakuti
+39|36|8|Dan siapa yang
+39|37|7|Bukankah Allah Maha
+39|38|8|Katakanlah, "Maka
+39|38|15|jika Allah hendak mendatangkan
+39|38|23|atau jika Allah
+39|38|30|Katakanlah, "Cukuplah
+39|38|33|Kepada-Nya-lah bertawakal
+39|39|7|maka kelak kamu
+39|41|6|siapa yang mendapat
+39|41|9|dan siapa yang
+39|41|14|dan kamu sekali-kali
+39|42|10|maka Dia tahanlah
+39|42|15|dan Dia melepaskan
+39|42|20|Sesungguhnya pada yang
+39|43|6|Katakanlah, "Dan apakah
+39|44|4|Kepunyaan-Nya kerajaan langit
+39|44|8|Kemudian, kepada-Nya-lah
+39|45|10|dan apabila nama
+39|46|8|Engkaulah Yang memutuskan
+39|46|12|tentang apa yang
+39|47|17|Dan jelaslah bagi
+39|49|15|Sebenarnya itu adalah
+39|51|4|Dan orang-orang yang
+39|52|9|Sesungguhnya pada yang
+39|53|11|Sesungguhnya Allah mengampuni
+39|53|16|Sesungguhnya Dia-lah Yang
+39|60|9|Bukankah dalam neraka
+39|62|4|dan Dia memelihara
+39|63|4|Dan orang-orang yang
+39|67|13|Maha Suci Tuhan
+39|68|14|Kemudian, ditiup sangkakala
+39|69|6|dan didatangkanlah para
+39|69|11|dengan adil, sedang
+39|70|5|dan Dia lebih
+39|71|6|Sehingga apabila mereka
+39|71|9|dibukakanlah pintu-pintunya
+39|71|11|dan berkatalah kepada
+39|71|14|"Apakah belum pernah
+39|71|16|rasul-rasul di antaramu
+39|71|18|yang membacakan kepadamu
+39|71|22|dan memperingatkan kepadamu
+39|71|26|Mereka menjawab, "Benar
+39|72|6|Maka neraka Jahanam
+39|73|7|Sehingga apabila mereka
+39|73|12|dan berkatalah kepada
+39|73|16|atasmu.
+39|73|17|Berbahagialah kamu! Maka
+39|74|13|maka surga itulah
+39|75|9|dan diberi putusan
+39|75|12|dan diucapkan, "Segala
+40|3|8|Tiada Tuhan (yang
+40|3|12|Hanya kepada-Nya-lah
+40|5|7|dan tiap-tiap umat
+40|5|12|dan mereka membantah
+40|5|14|untuk melenyapkan kebenaran
+40|5|18|Maka betapa (pedihnya)
+40|7|10|serta memintakan ampun
+40|7|13|(seraya mengucapkan), "Ya
+40|7|19|maka berilah ampunan
+40|8|12|Sesungguhnya Engkaulah Yang
+40|9|2|Dan orang-orang yang
+40|9|8|dan itulah kemenangan
+40|12|7|Dan kamu percaya
+40|12|11|Maka putusan (sekarang
+40|13|9|Dan tiadalah mendapat
+40|16|3|tiada suatu pun
+40|16|9|(Lalu, Allah berfirman),
+40|16|12|Kepunyaan Allah Yang
+40|17|6|Tidak ada yang
+40|17|9|Sesungguhnya Allah amat
+40|18|8|Orang-orang yang zalim
+40|20|3|Dan sembahan-sembahan yang
+40|20|10|Sesungguhnya Allah Dia-lah
+40|21|12|Mereka itu adalah
+40|21|20|maka Allah mengazab
+40|21|23|Dan mereka tidak
+40|22|9|Sesungguhnya Dia Maha
+40|25|5|mereka berkata, "Bunuhlah
+40|25|7|anak-anak orang-orang yang
+40|25|13|Dan tipu daya
+40|26|7|karena sesungguhnya aku
+40|28|8|"Apakah kamu akan
+40|28|10|karena dia menyatakan,
+40|28|14|padahal dia telah
+40|28|19|Dan jika ia
+40|28|24|dan jika ia
+40|28|31|Sesungguhnya Allah tidak
+40|29|14|Firʻawn berkata, "Aku
+40|31|9|Dan Allah tidak
+40|33|9|dan siapa yang
+40|34|6|tetapi kamu senantiasa
+40|34|12|-|no Indonesian words of its own
+40|34|13|hingga ketika dia
+40|34|23|Demikianlah, Allah menyesatkan
+40|35|8|Amat besar kemurkaan
+40|35|15|Demikianlah Allah mengunci
+40|37|9|Demikianlah dijadikan Firʻawn
+40|37|17|dan tipu daya
+40|40|7|Dan barang siapa
+40|40|16|maka mereka akan
+40|40|19|mereka diberi rezeki
+40|43|5|tidak dapat memperkenankan
+40|43|13|Dan sesungguhnya, kita
+40|43|15|kepada Allah
+40|43|17|dan sesungguhnya orang-orang
+40|44|4|Dan aku menyerahkan
+40|44|8|Sesungguhnya Allah Maha
+40|45|5|dan Firʻawn beserta
+40|46|5|dan pada hari
+40|47|4|maka orang-orang yang
+40|47|8|"Sesungguhnya kami adalah
+40|47|12|maka dapatkah kamu
+40|50|6|Mereka menjawab, "Benar,
+40|50|8|Penjaga-penjaga Jahanam berkata,
+40|50|10|Dan doa orang-orang
+40|52|5|dan bagi merekalah laknat
+40|56|17|maka mintalah perlindungan
+40|56|19|Sesungguhnya Dia Maha
+40|58|10|Sedikit sekali kamu
+40|60|5|Sesungguhnya orang-orang yang
+40|61|9|Sesungguhnya Allah benar-benar
+40|62|10|maka bagaimanakah kamu
+40|64|8|dan membentuk kamu,
+40|64|9|lalu membaguskan rupamu
+40|64|14|Yang demikian itu
+40|64|17|Maha Agung Allah,
+40|65|10|Segala puji bagi
+40|67|11|kemudian dilahirkannya kamu
+40|67|14|kemudian (kamu dibiarkan
+40|67|20|di antara kamu
+40|67|25|(Kami perbuat demikian)
+40|68|4|maka apabila Dia
+40|69|8|Bagaimanakah mereka dapat
+40|70|7|Kelak mereka akan
+40|74|3|Mereka menjawab, "Mereka
+40|74|13|Seperti demikianlah Allah
+40|76|5|Maka itulah seburuk-buruk
+40|77|5|maka meskipun Kami
+40|78|14|Tidak dapat bagi
+40|78|23|maka apabila telah
+40|82|11|Adalah orang-orang yang
+40|85|7|Itulah sunah Allah
+41|4|2|tetapi kebanyakan mereka
+41|5|7|dan di telinga
+41|5|10|dan antara kami
+41|5|14|maka bekerjalah kamu;
+41|5|15|sesungguhnya kami bekerja
+41|6|5|diwahyukan kepadaku bahwasanya
+41|6|11|maka tetaplah pada
+41|6|14|Dan kecelakaan yang
+41|9|11|(Yang bersifat) demikian
+41|10|7|dan Dia menentukan
+41|10|13|(Penjelasan itu sebagai
+41|11|6|lalu Dia berkata
+41|11|13|Keduanya menjawab, "Kami
+41|12|10|Dan Kami hiasi
+41|12|15|Demikianlah ketentuan Yang
+41|14|12|Mereka menjawab, "Kalau
+41|15|12|Dan apakah mereka
+41|15|22|Dan adalah mereka
+41|16|13|Dan Sesungguhnya, siksaan
+41|16|16|sedang mereka tidak
+41|21|5|Kulit mereka menjawab,
+41|21|12|dan Dia-lah yang
+41|21|14|pada kali pertama
+41|21|16|dan hanya kepada-Nya-lah
+41|22|11|bahkan
+41|22|12|kamu mengira
+41|22|13|bahwa Allah tidak
+41|24|5|dan jika mereka
+41|25|10|dan tetaplah atas
+41|25|13|pada umat-umat
+41|25|15|yang terdahulu sebelum
+41|25|22|sesungguhnya mereka adalah
+41|28|5|mereka mendapat tempat
+41|28|9|sebagai pembalasan atas
+41|30|7|maka malaikat akan
+41|30|10|(dengan mengatakan), "Janganlah
+41|30|12|dan janganlah kamu
+41|30|14|dan bergembiralah kamu
+41|31|7|di dalamnya kamu
+41|34|5|Tolaklah (kejahatan itu)
+41|35|5|dan tidak dianugerahkan,
+41|36|7|Sesungguhnya Dia-lah yang
+41|37|6|Janganlah bersujud kepada
+41|39|12|Sesungguhnya Tuhan Yang
+41|39|17|Sesungguhnya Dia Maha
+41|40|8|Maka apakah orang-orang
+41|40|19|Perbuatlah apa yang
+41|40|22|Sesungguhnya Dia Maha
+41|41|6|dan sesungguhnya Al-Qur`ān
+41|42|9|yang diturunkan dari
+41|43|10|Sesungguhnya Tuhan kamu
+41|44|8|Apakah (patut Al-Qur`ān)
+41|44|10|Katakanlah, "Al-Qur`ān
+41|44|16|Dan orang-orang yang
+41|44|25|Mereka itu adalah
+41|45|6|Kalau tidak ada
+41|45|13|Dan Sesungguhnya, mereka
+41|46|4|dan barang siapa
+41|46|7|dan sekali-kali tidaklah
+41|47|4|Dan tidak ada
+41|47|18|Pada hari Tuhan
+41|48|7|dan mereka yakin
+41|49|6|dan jika mereka
+41|50|8|pastilah dia berkata,
+41|50|11|dan aku tidak
+41|50|23|Maka Kami benar-benar
+41|51|7|tetapi apabila ia
+41|53|11|Dan apakah Tuhan-mu
+41|54|7|Ingatlah bahwa sesungguhnya Dia
+42|4|7|Dan Dialah yang
+42|5|5|dan malaikat-malaikat bertasbih
+42|5|13|Ingatlah bahwa sesungguhnya
+42|7|5|supaya kamu memberi
+42|7|10|serta memberi peringatan
+42|7|16|Segolongan masuk surga
+42|8|12|Dan orang-orang yang
+42|9|5|Maka Allah, Dia-lah
+42|9|8|dan Dia menghidupkan
+42|9|11|dan Dia adalah
+42|10|8|(Yang mempunyai sifat-sifat
+42|11|3|Dia menjadikan bagi
+42|11|11|dijadikan-Nya kamu berkembang
+42|11|13|Tidak ada sesuatu
+42|11|16|dan Dia-lah yang
+42|12|4|Dia melapangkan rezeki
+42|12|9|Sesungguhnya Dia Maha
+42|13|8|dan apa yang telah Kami wahyukan
+42|13|11|dan apa yang telah Kami wasiatkan
+42|13|17|yaitu, Tegakkanlah agama
+42|13|23|Amat berat bagi
+42|13|29|Allah menarik kepada
+42|14|10|Kalau tidaklah karena
+42|14|20|Dan sesungguhnya, orang-orang
+42|15|2|dan tetaplah sebagaimana
+42|15|5|dan janganlah mengikuti
+42|15|8|dan katakanlah, "Aku
+42|15|15|dan aku diperintahkan
+42|15|18|Allah-lah Tuhan kami
+42|15|21|Bagi kami, amal-amal
+42|15|25|Tidak ada pertengkaran
+42|15|29|Allah mengumpulkan antara
+42|15|32|dan kepada-Nyalah kembali
+42|16|9|maka bantahan mereka
+42|16|13|Mereka mendapat kemurkaan
+42|16|15|dan bagi mereka
+42|17|6|Dan tahukah kamu,
+42|18|6|dan orang-orang yang
+42|18|13|Ketahuilah bahwa sesungguhnya
+42|19|6|dan Dia-lah Yang
+42|20|9|dan barang siapa
+42|21|12|Sekiranya tak ada
+42|21|17|Dan sesungguhnya, orang-orang
+42|22|8|Dan orang-orang yang
+42|22|15|mereka memperoleh apa
+42|22|20|Yang demikian itu
+42|23|9|Katakanlah, "Aku tidak
+42|23|18|Dan siapa yang
+42|23|25|Sesungguhnya Allah Maha
+42|24|6|Maka jika Allah
+42|24|12|dan Allah menghapuskan
+42|24|18|Sesungguhnya Dia Maha
+42|26|8|Dan orang-orang yang
+42|27|13|Sesungguhnya Dia Maha
+42|28|10|Dan Dia-lah Yang Maha
+42|29|10|Dan Dia Maha
+42|31|5|dan kamu tidak
+42|33|8|Sesungguhnya pada yang
+42|36|7|dan yang ada
+42|40|4|maka barang siapa
+42|40|10|Sesungguhnya Dia tidak
+42|42|11|Mereka itu mendapat
+42|44|9|Dan kamu akan
+42|45|10|Dan orang-orang yang
+42|45|21|Ingatlah, sesungguhnya orang-orang
+42|46|9|Dan siapa yang
+42|47|12|Kamu tidak memperoleh
+42|48|6|Kewajibanmu tidak lain
+42|48|10|Sesungguhnya apabila Kami
+42|48|18|Dan jika mereka
+42|49|4|Dia menciptakan apa
+42|49|7|Dia memberikan anak-anak
+42|50|8|Sesungguhnya Dia Maha
+42|51|12|atau dengan mengutus
+42|51|15|lalu diwahyukan kepadanya
+42|51|19|Sesungguhnya Dia Maha
+42|52|6|Sebelumnya, kamu tidaklah
+42|52|22|Dan sesungguhnya, kamu
+42|53|10|Ingatlah bahwa kepada
+43|11|10|seperti itulah kamu
+43|13|10|dan supaya kamu
+43|13|11|"Maha Suci Tuhan
+43|13|16|padahal kami sebelumnya
+43|15|5|Sesungguhnya manusia itu
+43|19|7|Apakah mereka menyaksikan
+43|19|9|Kelak akan dituliskan
+43|20|6|Mereka tidak mempunyai
+43|20|11|mereka tidak lain
+43|23|9|melainkan
+43|23|10|orang-orang yang hidup
+43|23|12|"Sesungguhnya kami mendapati
+43|23|17|dan sesungguhnya kami
+43|24|8|Mereka menjawab, "Sesungguhnya
+43|25|2|maka perhatikanlah bagaimana
+43|32|4|Kami telah menentukan
+43|32|11|dan kami telah
+43|32|20|Dan rahmat Tuhan-mu
+43|33|6|tentulah kami buatkan
+43|33|7|bagi orang-orang yang
+43|33|11|-|other word order
+43|33|14|dan (juga) tangga-tangga
+43|35|1|Dan semuanya itu,
+43|35|8|dan kehidupan akhirat
+43|38|9|maka setan itu
+43|43|4|Sesungguhnya kamu berada
+43|44|4|dan kelak kamu
+43|48|9|Dan Kami timpakan
+43|51|15|maka apakah kamu
+43|54|3|Karena sesungguhnya, mereka
+43|58|5|Mereka tidak memberikan
+43|58|10|sebenarnya mereka adalah
+43|61|7|Inilah jalan yang
+43|62|3|sesungguhnya setan itu
+43|63|4|dia berkata, "Sesungguhnya
+43|63|8|dan untuk menjelaskan
+43|63|14|maka bertakwalah kepada
+43|64|6|ini adalah jalan
+43|65|4|lalu kecelakaan yang
+43|71|6|dan di dalam
+43|71|12|dan kamu kekal
+43|77|5|Dia menjawab, "Kamu
+43|80|7|Sebenarnya (Kami mendengar)
+43|84|8|dan Dia-lah Yang
+43|87|6|maka bagaimanakah mereka
+43|89|4|Kelak, mereka akan
+44|3|5|dan sesungguhnya Kami-lah
+44|5|3|Sesungguhnya Kami adalah
+44|6|3|Sesungguhnya Dia-lah Yang
+44|7|5|jika kamu adalah
+44|8|6|(Dia-lah) Tuhan-mu dan
+44|11|2|Inilah azab yang
+44|15|4|sesungguhnya kamu akan
+44|18|5|Sesungguhnya aku adalah
+44|19|5|Sesungguhnya aku datang
+44|24|3|Sesungguhnya mereka adalah
+44|28|1|Dan Kami wariskan
+44|31|2|Sesungguhnya dia adalah
+44|37|8|Kami telah membinasakan
+44|37|9|karena sesungguhnya mereka
+44|42|4|Sesungguhnya Dia-lah Yang
+44|56|7|Dan Allah memelihara
+44|57|3|Yang demikian itu
+45|5|10|lalu dihidupkanNya dengan
+45|5|15|dan pada perkisaran
+45|6|6|maka dengan perkataan
+45|8|11|Maka beri kabar
+45|9|7|Merekalah yang memperoleh
+45|10|3|dan tidak akan
+45|10|16|Dan bagi mereka
+45|11|2|Dan orang-orang yang
+45|13|10|Sesungguhnya pada yang
+45|15|4|dan barang siapa
+45|15|7|kemudian kepada Tuhan-mulah
+45|16|7|dan Kami berikan
+45|16|8|rezeki-rezeki yang baik,
+45|16|10|dan Kami lebihkan
+45|17|4|maka mereka tidak
+45|17|14|Sesungguhnya Tuhan-mu akan
+45|19|7|Dan Sesungguhnya orang-orang
+45|19|12|dan Allah adalah
+45|21|14|Amat buruklah apa
+45|23|9|dan Allah telah mengunci
+45|23|12|-|other word order
+45|23|13|dan meletakkan tutupan
+45|23|17|Maka siapakah yang
+45|23|22|Maka mengapa kamu
+45|24|12|dan mereka sekali-kali
+45|24|17|mereka tidak lain
+45|25|5|tidak ada bantahan
+45|25|11|"Datangkanlah nenek moyang
+45|26|5|setelah itu, mengumpulkan
+45|26|13|akan tetapi kebanyakan
+45|27|4|Dan pada hari
+45|28|4|Tiap-tiap umat dipanggil
+45|28|9|Pada hari itu,
+45|29|5|Sesungguhnya Kami telah
+45|30|9|Itulah keberuntungan yang
+45|32|10|niscaya kamu menjawab,
+45|32|15|kami sekali-kali tidak lain
+45|32|19|dan kami sekali-kali
+45|35|9|Maka pada hari
+45|37|5|Dia-lah Yang Maha
+46|3|10|Dan orang-orang yang
+46|4|12|atau adakah mereka
+46|4|17|Bawalah kepada-Ku Kitab
+46|4|22|atau peninggalan dari
+46|4|26|jika kamu adalah
+46|8|3|Katakanlah, "Jika aku
+46|8|12|Dia lebih mengetahui
+46|8|17|Cukuplah Dia menjadi
+46|8|22|dan Dia-lah Yang
+46|9|13|Aku tidak lain
+46|10|9|dan seorang saksi
+46|10|11|-|other word order
+46|10|16|lalu dia beriman,
+46|10|18|Sesungguhnya Allah tiada
+46|11|11|Dan karena mereka
+46|12|6|Dan ini (Al-Qur`ān)
+46|15|4|ibunya mengandungnya dengan
+46|15|9|Mengandungnya sampai menyapihnya
+46|15|13|sehingga apabila dia
+46|15|20|ia berdo`a, "Ya
+46|15|23|untuk mensyukuri nikmat
+46|15|26|yang telah Engkau
+46|15|31|dan supaya aku
+46|15|35|berilah kebaikan kepadaku
+46|15|39|Sesungguhnya aku bertobat
+46|16|7|dan Kami ampuni
+46|16|13|sebagai janji yang
+46|17|8|padahal sungguh telah
+46|17|13|Lalu kedua ibu
+46|17|16|seraya mengatakan, "Celaka
+46|17|18|Sesungguhnya janji Allah
+46|17|22|Lalu dia berkata,
+46|18|14|Sesungguhnya mereka adalah
+46|19|4|dan agar Allah
+46|20|13|maka pada hari
+46|20|17|karena kamu telah menyombongkan
+46|21|15|(dengan mengatakan), "Janganlah
+46|21|19|sesungguhnya aku khawatir
+46|24|9|(Bukan!) bahkan itulah
+46|24|14|(yaitu) angin yang
+46|25|10|Demikianlah Kami memberi
+46|26|6|dan Kami telah memberikan
+46|26|9|penglihatan, dan hati;
+46|26|11|tetapi pendengaran, penglihatan,
+46|26|15|-|other word order
+46|26|17|-|other word order
+46|26|21|karena mereka selalu
+46|26|23|mengingkari ayat-ayat Allah
+46|26|26|dan mereka telah
+46|28|9|Bahkan tuhan-tuhan itu
+46|28|12|Itulah akibat kebohongan
+46|29|8|maka tatkala mereka
+46|29|12|Ketika pembacaan telah
+46|30|9|yang membenarkan
+46|30|10|kitab-kitab yang sebelumnya
+46|30|13|lagi memimpin kepada
+46|30|16|dan kepada jalan
+46|32|14|Mereka itu dalam
+46|33|16|Ya, (bahkan)
+46|33|17|sesungguhnya Dia Maha
+46|34|9|Mereka menjawab, "Ya
+46|34|12|Allah berfirman, "Maka
+46|35|10|Pada hari mereka
+46|35|21|(Inilah) suatu pelajaran
+46|35|22|maka tidak dibinasakan
+47|2|13|Allah menghapuskan kesalahan-kesalahan
+47|2|16|dan memperbaiki keadaan
+47|3|13|Demikianlah Allah membuat
+47|4|6|Sehingga apabila kamu
+47|4|9|maka tawanlah mereka
+47|4|11|dan sesudah itu
+47|4|13|-|other word order
+47|4|16|sampai perang berhenti.
+47|4|20|Demikianlah,
+47|4|21|apabila Allah menghendaki,
+47|4|30|Dan orang-orang yang
+47|10|11|Allah telah menimpakan
+47|10|14|dan orang-orang kafir
+47|12|12|Dan orang-orang yang
+47|15|5|yang di dalamnya
+47|15|11|sungai-sungai dari air susu
+47|15|17|sungai-sungai dari khamar
+47|15|20|yang lezat rasanya
+47|15|22|dan sungai-sungai dari
+47|15|26|dan mereka memperoleh
+47|15|34|sama dengan orang
+47|15|39|dan diberi minuman
+47|16|16|Mereka itulah orang-orang
+47|18|7|karena sesungguhnya telah
+47|18|10|Maka apakah faedahnya
+47|19|6|dan mohonlah ampunan
+47|19|10|Dan Allah mengetahui
+47|20|6|Maka apabila diturunkan
+47|20|13|kamu lihat orang-orang
+47|20|18|memandang kepadamu
+47|20|20|seperti pandangan orang
+47|20|25|dan kecelakaanlah bagi
+47|21|3|Apabila telah tetap
+47|24|3|ataukah hati mereka
+47|26|12|sedang Allah mengetahui
+47|30|5|Dan kamu benar-benar
+47|30|9|dan Allah mengetahui
+47|32|7|serta memusuhi rasul
+47|32|9|setelah petunjuk itu
+47|32|15|mereka tidak dapat
+47|32|19|Dan Allah akan
+47|36|5|Dan jika kamu
+47|38|7|Maka di antara
+47|38|10|dan siapa yang
+47|38|16|Dan Allah-lah yang
+47|38|20|dan jika kamu
+48|4|11|Dan kepunyaan Allah-lah
+48|4|15|dan adalah Allah
+48|5|13|Dan yang demikian
+48|6|9|Mereka akan mendapat
+48|6|12|dan Allah memurkai
+48|6|19|Dan (neraka Jahanam)
+48|7|4|Dan adalah Allah
+48|9|5|dan bertasbih kepada-Nya
+48|10|6|Tangan Allah di
+48|10|10|maka barang siapa
+48|10|16|dan barang siapa
+48|11|10|mereka mengucapkan dengan
+48|11|16|Katakanlah, "Maka siapakah
+48|11|31|Sebenarnya Allah Maha
+48|12|10|dan setan telah
+48|12|14|dan kamu telah
+48|14|4|Dia memberikan ampun
+48|14|10|Dan Allah Maha
+48|15|9|mereka hendak merubah
+48|15|14|Katakanlah, "Kamu
+48|15|17|demikian Allah telah
+48|15|22|mereka akan mengatakan,
+48|15|25|Bahkan mereka tidak
+48|16|13|Maka jika kamu
+48|16|19|dan jika kamu
+48|17|12|Dan barang siapa
+48|17|22|dan barang siapa yang berpaling,
+48|18|9|maka Allah mengetahui
+48|18|13|lalu menurunkan ketenangan
+48|18|16|dan memberi balasan
+48|19|3|Dan adalah Allah
+48|20|5|maka disegerakan-Nya harta
+48|20|8|dan Dia menahan
+48|20|12|dan agar hal
+48|20|14|bagi orang-orang mukmin,
+48|20|15|dan agar Dia
+48|21|8|Dan adalah Allah
+48|23|7|kamu sekali-kali tiada
+48|24|14|dan adalah Allah
+48|25|12|Dan kalau tidaklah
+48|25|26|Supaya Allah memasukkan
+48|25|32|Sekiranya mereka tidak
+48|26|9|lalu Allah menurunkan
+48|26|14|dan kepada orang-orang
+48|26|16|dan Allah mewajibkan
+48|26|19|dan adalah mereka
+48|26|23|Dan adalah Allah
+48|27|6|(yaitu) bahwa sesungguhnya
+48|27|13|dengan mencukur rambut
+48|27|18|Maka Allah mengetahui
+48|27|22|dan Dia memberikan
+48|28|11|Dan cukuplah Allah
+48|29|3|dan orang-orang yang bersama
+48|29|10|Kamu lihat mereka
+48|29|13|mencari karunia Allah
+48|29|18|tanda-tanda mereka tampak
+48|29|24|Demikianlah sifat-sifat mereka
+48|29|28|dan sifat-sifat mereka
+48|29|36|dan tegak lurus
+48|29|39|tanaman itu menyenangkan
+48|29|44|Allah menjanjikan kepada
+49|1|9|dan bertakwalah kepada
+49|1|11|Sesungguhnya Allah Maha
+49|2|9|dan janganlah kamu
+49|2|13|sebagaimana kerasnya suara
+49|3|13|Bagi mereka ampunan
+49|5|9|dan Allah Maha
+49|6|7|maka periksalah dengan
+49|6|8|agar kamu tidak
+49|6|12|yang menyebabkan kamu
+49|7|5|Kalau ia menuruti
+49|7|12|tetapi Allah menjadikan
+49|7|17|dan menjadikan iman
+49|7|20|serta menjadikan kamu
+49|7|25|Mereka itulah orang-orang
+49|8|4|Dan Allah Maha
+49|9|7|Jika salah satu
+49|9|20|jika golongan itu
+49|9|26|Sesungguhnya Allah menyukai
+49|10|6|dan bertakwalah kepada
+49|11|3|janganlah suatu kaum
+49|11|8|(karena) boleh jadi mereka
+49|11|13|dan jangan pula
+49|11|15|wanita-wanita lain
+49|11|17|(karena) boleh jadi wanita-wanita
+49|11|22|dan janganlah kamu mencela
+49|11|25|dan janganlah kamu panggil
+49|11|28|Seburuk-buruk panggilan ialah
+49|11|33|dan barang siapa
+49|12|10|adalah dosa
+49|12|11|dan janganlah kamu
+49|12|13|dan janganlah sebagian
+49|12|17|Sukakah salah seorang
+49|12|25|Dan bertakwalah kepada
+49|12|27|Sesungguhnya Allah Maha
+49|13|7|dan menjadikan kamu
+49|13|9|dan bersuku-suku supaya
+49|13|11|Sesungguhnya orang yang
+49|13|16|Sesungguhnya Allah Maha
+49|14|3|Katakanlah (kepada mereka),
+49|14|6|tetapi katakanlah, `Kami
+49|14|14|dan jika kamu
+49|14|23|sesungguhnya Allah Maha
+49|15|6|kemudian mereka tidak
+49|15|9|dan mereka berjihad
+49|15|15|Mereka itulah orang-orang
+49|16|12|dan Allah Maha
+49|17|4|Katakanlah, "Janganlah
+49|17|9|sebenarnya Allah Dia-lah
+49|18|6|Dan Allah Maha
+50|1|1|Demi Al-Qur`ān yang
+50|3|4|Itu adalah suatu
+50|4|6|dan pada sisi
+50|11|2|dan Kami hidupkan
+50|11|6|Seperti itulah terjadinya
+50|14|4|semuanya telah mendustakan
+50|15|3|Sebenarnya mereka dalam
+50|16|8|dan Kami lebih
+50|19|4|Itulah yang kamu
+50|20|3|Itulah hari terlaksananya
+50|34|2|itulah hari kekekalan.
+50|35|4|dan pada sisi
+50|36|12|Adakah (mereka) mendapat
+50|42|4|itulah hari ke
+50|44|5|Yang demikian itu
+50|45|4|dan kamu sekali-kali
+50|45|8|Maka beri peringatanlah
+51|14|2|Inilah azab yang
+51|16|4|Sesungguhnya mereka sebelum
+51|21|2|Maka apakah kamu
+51|25|5|Ibrāhīm menjawab, "Salāmun
+51|25|7|(kamu) adalah orang-orang
+51|28|3|Mereka berkata, "Janganlah
+51|28|6|dan mereka memberi
+51|30|4|Sesungguhnya Dia-lah yang
+51|46|4|Sesungguhnya mereka adalah
+51|50|3|Sesungguhnya aku seorang
+51|51|6|Sesungguhnya aku seorang
+51|53|2|Sebenarnya mereka adalah
+52|16|7|kamu diberi balasan
+52|20|4|dan Kami kawinkan
+52|21|5|Kami hubungkan anak
+52|21|8|dan Kami tiada
+52|21|10|sedikit pun dari
+52|21|14|Tiap-tiap manusia terikat
+52|28|5|Sesungguhnya Dia-lah yang
+52|32|4|ataukah mereka kaum
+52|33|3|Sebenarnya mereka tidak
+52|36|4|Sebenarnya mereka tidak
+52|37|4|atau merekakah yang
+52|38|5|Maka hendaklah orang
+52|42|3|Maka orang-orang yang
+52|43|5|Maha Suci Allah
+52|48|5|dan bertasbihlah dengan
+53|23|4|yang kamu dan
+53|23|7|Allah tidak menurunkan
+53|23|13|Mereka tidak lain
+53|23|20|dan sesungguhnya telah
+53|26|5|syafaat mereka sedikit
+53|26|9|kecuali sesudah Allah
+53|28|5|Mereka tidak lain
+53|28|9|sedang sesungguhnya persangkaan
+53|30|4|Sesungguhnya Tuhan-mu, Dia-lah
+53|31|7|supaya Dia memberi
+53|32|7|Sesungguhnya Tuhan-mu maha
+53|32|11|Dan Dia lebih
+53|32|24|maka janganlah kamu
+53|32|27|Dia-lah yang paling
+53|52|4|Sesungguhnya mereka adalah
+54|3|3|sedang tiap-tiap urusan
+54|5|2|maka peringatan-peringatan itu
+54|6|2|(Ingatlah) hari (ketika)
+54|8|3|Orang-orang kafir berkata,
+54|15|3|maka adakah orang
+54|17|4|maka adakah orang
+54|22|4|maka adakah orang
+54|28|5|tiap-tiap giliran minum
+54|32|4|maka adakah orang
+54|34|7|Mereka Kami selamatkan
+54|35|3|Demikianlah Kami memberi
+54|40|4|maka adakah orang
+54|43|4|atau apakah kamu
+54|51|3|Maka adakah orang
+55|29|5|Setiap waktu Dia
+55|33|12|kamu tidak dapat
+55|54|6|Dan buah-buahan di
+56|57|2|maka mengapa kamu
+56|62|4|maka mengapakah kamu
+56|70|4|maka mengapakah kamu
+57|1|6|Dan Dia-lah Yang
+57|2|4|Dia menghidupkan dan
+57|2|6|dan Dia Maha
+57|3|5|dan Dia Maha
+57|4|12|Dia mengetahui apa
+57|4|27|Dan Dia bersama
+57|4|32|Dan Allah Maha
+57|5|4|Dan kepada Allah-lah
+57|6|8|Dan Dia Maha
+57|7|8|Maka orang-orang yang
+57|8|5|padahal rasul menyeru
+57|8|9|Dan sesungguhnya Dia
+57|9|12|Dan sesungguhnya Allah
+57|10|11|Tidak sama di
+57|10|20|Mereka lebih tinggi
+57|10|29|Allah menjanjikan kepada
+57|10|33|Dan Allah mengetahui
+57|12|9|(dikatakan kepada mereka),
+57|12|10|-|other word order
+57|12|12|yang mengalir di
+57|12|18|Itulah keberuntungan yang
+57|13|10|Dikatakan (kepada mereka),
+57|13|12|ke belakang dan
+57|13|15|Lalu diadakan di
+57|13|20|Di sebelah dalamnya
+57|14|4|Mereka menjawab, "Benar,
+57|14|6|tetapi kamu mencelakakan
+57|14|9|dan menunggu (kehancuran
+57|14|10|dan kamu ragu-ragu
+57|14|17|dan kamu telah
+57|15|9|Tempat kamu ialah
+57|15|11|Dialah tempat berlindungmu.
+57|15|13|Dan dia adalah
+57|16|13|dan janganlah mereka
+57|16|15|seperti orang-orang yang
+57|16|18|-|other word order
+57|16|20|kemudian berlalulah masa
+57|16|25|Dan kebanyakan di
+57|17|7|Sesungguhnya Kami telah
+57|18|7|niscaya akan dilipatgandakan
+57|18|9|dan bagi mereka
+57|19|7|dan orang-orang yang menjadi
+57|19|13|Dan orang-orang yang kafir
+57|20|7|dan bermegah-megah antara
+57|20|8|antara kamu
+57|20|9|serta berbangga-banggaan tentang
+57|20|13|seperti hujan yang
+57|20|18|kemudian tanaman itu
+57|20|25|Dan di akhirat
+57|20|33|Dan kehidupan dunia
+57|21|5|dan surga yang
+57|21|6|yang luasnya seluas
+57|21|15|Itulah karunia Allah,
+57|21|21|Dan Allah mempunyai
+57|22|9|melainkan telah tertulis
+57|22|12|sebelum Kami menciptakannya.
+57|22|16|Sesungguhnya yang demikian
+57|23|9|Dan Allah tidak
+57|24|5|Dan barang siapa
+57|25|11|Dan Kami ciptakan
+57|25|16|dan berbagai manfaat
+57|25|18|dan supaya Allah
+57|25|24|Sesungguhnya Allah Maha
+57|26|9|maka di antara
+57|26|11|dan banyak di
+57|27|5|dan Kami iringkan
+57|27|9|dan Kami berikan
+57|27|11|dan Kami jadikan
+57|27|18|Dan mereka mengada-adakan
+57|27|20|padahal kami tidak
+57|27|23|tetapi (mereka sendirilah
+57|27|27|lalu mereka tidak
+57|27|31|Maka Kami berikan
+57|27|36|dan banyak di
+57|28|5|dan berimanlah kepada
+57|28|7|niscaya Allah memberikan
+57|28|11|dan menjadikan untukmu
+57|28|16|dan Dia mengampuni
+57|28|18|Dan Allah Maha
+57|29|11|dan bahwasanya karunia
+57|29|15|Dia berikan karunia
+57|29|18|Dan Allah mempunyai
+58|1|8|dan mengadukan (halnya)
+58|1|11|Dan Allah mendengar
+58|1|14|Sesungguhnya Allah Maha
+58|2|8|Ibu-ibu mereka tidak
+58|2|13|Dan sesungguhnya mereka
+58|2|19|Dan sesungguhnya Allah
+58|3|4|kemudian mereka hendak
+58|3|8|maka (wajib atasnya)
+58|3|14|Demikianlah yang diajarkan
+58|3|17|dan Allah Maha
+58|4|10|Maka siapa yang
+58|4|16|Demikianlah supaya kamu
+58|4|20|Dan itulah hukum-hukum
+58|4|23|dan bagi orang-orang
+58|5|11|Sesungguhnya Kami telah
+58|5|15|Dan bagi orang-orang
+58|6|7|Allah mengumpulkan (mencatat)
+58|6|10|Dan Allah Maha
+58|7|11|Tiada pembicaraan rahasia
+58|7|19|Dan tiada (pembicaraan
+58|7|24|Dan tiada (pula)
+58|7|28|-|its "not" is in the part before
+58|7|30|melainkan Dia berada
+58|7|33|di mana pun
+58|7|36|Kemudian Dia akan
+58|7|42|Sesungguhnya Allah Maha
+58|8|12|dan mereka mengadakan
+58|8|15|dan durhaka kepada
+58|8|17|Dan apabila mereka
+58|8|25|Dan mereka mengatakan
+58|8|28|"Mengapa Allah tidak
+58|8|33|Cukuplah bagi mereka
+58|8|35|yang akan mereka
+58|8|36|Dan neraka itu
+58|9|5|janganlah kamu membicarakan
+58|9|11|Dan bicarakanlah tentang
+58|9|14|Dan bertakwalah kepada
+58|10|13|dan kepada Allah-lah
+58|11|13|Dan apabila dikatakan,
+58|11|26|Dan Allah Maha
+58|12|11|Yang demikian itu
+58|12|15|jika kamu tiada
+58|13|7|Maka jika kamu
+58|13|20|dan Allah Maha
+58|15|5|sesungguhnya amat buruklah
+58|17|9|Mereka itulah penghuni
+58|17|12|mereka kekal di
+58|18|9|dan mereka menyangka
+58|18|13|Ketahuilah bahwa sesungguhnya
+58|19|6|mereka itulah golongan
+58|19|9|Ketahuilah bahwa sesungguhnya
+58|21|5|Sesungguhnya Allah Maha
+58|22|12|sekalipun orang-orang itu
+58|22|14|bapak-bapak,
+58|22|15|atau anak-anak,
+58|22|17|atau saudara-saudara,
+58|22|21|Mereka itulah orang-orang
+58|22|26|dan menguatkan mereka
+58|22|29|Dan dimasukan-Nya mereka
+58|22|37|Allah rida terhadap
+58|22|42|Mereka itulah golongan
+58|22|45|Ketahuilah bahwa sesungguhnya
+59|1|8|dan Dia-lah Yang
+59|2|12|Kamu tiada menyangka
+59|2|16|dan mereka pun
+59|2|22|maka Allah mendatangkan
+59|2|28|Dan Allah mencampakkan
+59|2|32|mereka memusnahkan rumah-rumah
+59|2|37|Maka ambillah (kejadian
+59|3|9|Dan bagi mereka
+59|4|5|Barang siapa menentang
+59|6|6|maka untuk mendapatkan
+59|6|8|-|other word order
+59|6|13|tetapi Allah yang
+59|6|20|Dan Allah Maha
+59|7|8|maka adalah untuk
+59|7|10|kerabat rasul,
+59|7|12|anak-anak yatim,
+59|7|14|dan orang-orang yang
+59|7|16|supaya harta itu
+59|7|20|di antara orang-orang
+59|7|23|Apa yang diberikan
+59|7|31|dan bertakwalah kepada
+59|7|33|Sesungguhnya Allah sangat
+59|8|7|(karena) mencari karunia
+59|8|12|dan mereka menolong
+59|8|15|Mereka itulah orang-orang
+59|9|10|Dan mereka tiada
+59|9|15|terhadap apa-apa yang
+59|9|17|dan mereka mengutamakan
+59|9|24|Dan siapa yang
+59|10|12|dan janganlah Engkau
+59|10|17|terhadap orang-orang yang
+59|10|19|Ya Tuhan kami, sesungguhnya
+59|11|12|"Sesungguhnya jika kamu
+59|11|16|dan kami selama-lamanya
+59|11|21|dan jika kamu
+59|11|24|Dan Allah menyaksikan
+59|13|7|Yang demikian itu
+59|14|11|Permusuhan antara sesama
+59|14|14|Kamu kira mereka
+59|14|18|Yang demikian itu
+59|15|5|telah merasai akibat
+59|16|6|maka tatkala manusia
+59|16|8|ia berkata, "Sesungguhnya
+59|16|12|karena sesungguhnya aku
+59|17|7|Demikianlah balasan orang-orang
+59|18|10|dan bertakwalah kepada
+59|18|12|sesungguhnya Allah Maha
+59|19|7|Mereka itulah orang-orang
+59|20|6|penghuni-penghuni surga itulah
+59|21|12|Dan perumpamaan-perumpamaan itu
+59|22|7|Yang Mengetahui yang
+59|22|10|Dia-lah Yang Maha
+59|23|15|Maha Suci Allah
+59|24|5|Yang Mempunyai nama-nama
+59|24|8|Bertasbih kepada-Nya apa
+59|24|14|Dan Dia-lah Yang
+60|1|8|yang kamu sampaikan
+60|1|11|padahal sesungguhnya mereka
+60|1|17|mereka mengusir rasul
+60|1|20|karena kamu beriman
+60|1|24|Jika kamu benar-benar
+60|1|28|di jalan-Ku dan
+60|1|32|Kamu memberitahukan secara
+60|1|41|Dan barang siapa
+60|2|5|dan melepaskan tangan
+60|2|8|-|other word order
+60|2|10|dan mereka ingin
+60|3|5|pada hari Kiamat.
+60|3|7|Dia akan memisahkan
+60|3|9|Dan Allah Maha
+60|4|9|ketika mereka berkata
+60|4|11|kepada kaum mereka,
+60|4|15|dari dari apa
+60|4|20|kami ingkari (kekafiran)mu
+60|4|22|dan telah nyata
+60|4|26|dan kebencian buat
+60|4|28|sampai kamu beriman
+60|4|30|kepada Allah saja".
+60|4|32|Kecuali perkataan Ibrāhīm
+60|4|36|"Sesungguhnya aku akan
+60|4|37|bagi kamu dan
+60|4|38|dan aku tiada
+60|4|45|(Ibrāhīm berkata), "Ya
+60|5|9|Sesungguhnya Engkau-lah Yang
+60|6|12|Dan barang siapa
+60|7|10|Dan Allah adalah
+60|7|12|Dan Allah Maha
+60|8|17|Sesungguhnya Allah menyukai
+60|9|16|Dan barang siapa
+60|10|8|Allah lebih mengetahui
+60|10|11|maka jika kamu
+60|10|18|Mereka tiada halal
+60|10|26|Dan berikanlah kepada
+60|10|29|Dan tiada dosa
+60|10|37|Dan janganlah kamu
+60|10|41|dan hendaklah kamu
+60|10|47|Demikianlah hukum Allah
+60|10|50|yang ditetapkan-Nya di
+60|10|52|Dan Allah Maha
+60|11|15|Dan bertakwalah kepada
+60|12|5|untuk mengadakan janji
+60|12|12|tidak akan mencuri,
+60|12|14|tidak akan berzina,
+60|12|16|tidak akan membunuh
+60|12|19|tidak akan berbuat
+60|12|22|yang mereka ada-adakan
+60|12|23|antara tangan dan
+60|12|26|dan tidak akan
+60|12|30|maka terimalah janji
+60|12|31|dan mohonkanlah ampunan
+60|12|34|Sesungguhnya Allah maha
+61|1|8|dan Dia-lah Yang
+61|5|13|Maka tatkala mereka
+61|5|18|dan Allah tiada
+61|6|11|membenarkan kitab (yang
+61|6|12|kitab (yang turun)
+61|6|17|dan memberi kabar
+61|6|18|dengan (datangnya) seorang
+61|6|19|yang akan datang
+61|6|24|Maka tatkala rasul
+61|7|11|Dan Allah tiada
+61|11|9|Itulah yang lebih
+61|11|12|jika kamu mengetahui,
+61|12|14|Itulah keberuntungan yang
+61|13|2|(yaitu) pertolongan dari
+61|13|7|Dan sampaikanlah berita
+61|14|16|Pengikut-pengikut yang setia
+61|14|21|lalu segolongan dari
+61|14|28|maka Kami berikan
+62|2|7|yang membacakan ayat-ayat-Nya
+62|2|10|menyucikan mereka dan
+62|2|11|dan mengajarkan kepada
+62|2|14|Dan sesungguhnya mereka
+62|3|5|Dan Dia-lah Yang
+62|4|6|dan Allah mempunyai
+62|5|11|Amatlah buruknya perumpamaan
+62|5|18|Dan Allah tiada
+62|6|4|jika kamu mendakwakan
+62|6|14|jika kamu adalah
+62|7|6|Dan Allah Maha
+62|8|8|kemudian kamu akan
+62|9|15|Yang demikian itu
+62|9|18|jika kamu mengetahui.
+62|10|10|dan ingatlah Allah
+62|10|13|supaya kamu beruntung.
+62|11|9|Katakanlah, "Apa
+62|11|18|dan Allah sebaik-baik
+63|1|8|Dan Allah mengetahui
+63|1|12|dan Allah mengetahui
+63|1|13|mengetahui bahwa sesungguhnya orang-orang
+63|2|7|Sesungguhnya amat buruklah
+63|4|4|Dan jika mereka
+63|4|8|Mereka adalah seakan-akan
+63|4|11|Mereka mengira bahwa
+63|4|15|Mereka itulah musuh
+63|4|18|semoga Allah membinasakan
+63|4|20|Bagaimanakah mereka sampai
+63|6|12|Sesungguhnya Allah tidak
+63|7|12|Padahal kepunyaan Allah-lah
+63|8|9|Padahal kekuatan itu
+63|9|11|Barang siapa yang
+63|10|10|lalu ia berkata,
+63|10|14|sampai waktu yang
+63|10|17|yang menyebabkan aku
+63|10|18|dan aku termasuk
+63|11|7|Dan Allah Maha
+64|1|8|hanya Allah-lah yang
+64|1|12|dan Dia Maha
+64|2|7|Dan Allah Maha
+64|3|7|dan hanya kepada-Nya-lah
+64|4|10|Dan Allah Maha
+64|6|11|dan Allah tidak
+64|6|13|Dan Allah Maha
+64|7|6|Katakanlah, "tidak
+64|7|14|Yang demikian itu
+64|8|6|Dan Allah Maha
+64|9|4|itulah hari (waktu
+64|9|7|Dan barang siapa
+64|9|12|niscaya Allah akan
+64|9|15|dan memasukkannya ke
+64|9|17|yang mengalir di
+64|9|21|mereka kekal di
+64|9|24|Itulah keberuntungan yang
+64|10|9|Dan itulah seburuk-buruk
+64|11|7|dan barang siapa
+64|11|12|Dan Allah Maha
+64|12|4|jika kamu berpaling,
+64|13|5|Dan hendaklah orang-orang
+64|14|10|dan jika kamu
+64|15|4|di sisi Allah-lah
+64|16|9|Dan barang siapa
+64|17|9|Dan Allah Maha
+65|1|9|serta bertakwalah kepada
+65|1|12|Janganlah kamu keluarkan
+65|1|23|Itulah hukum-hukum Allah
+65|1|26|dan barang siapa
+65|1|33|Kamu tidak mengetahui
+65|2|8|dan persaksikanlah dengan
+65|2|9|dengan dua orang
+65|2|12|dan hendaklah kamu
+65|2|15|Demikianlah diberi pengajaran
+65|2|24|Barang siapa bertakwa
+65|3|5|Dan barang siapa
+65|3|11|Sesungguhnya Allah melaksanakan
+65|3|15|Sesungguhnya Allah telah
+65|4|14|Dan perempuan-perempuan yang hamil,
+65|4|20|Dan barang siapa
+65|5|5|dan barang siapa
+65|6|6|dan janganlah kamu
+65|6|10|Dan jika mereka
+65|6|19|kemudian jika mereka
+65|6|24|dan musyawarahkanlah di
+65|6|27|dan jika kamu
+65|7|5|Dan orang yang
+65|7|13|Allah tidak memikulkan
+65|7|20|Allah kelak akan
+65|8|8|maka Kami hisab
+65|8|11|dan Kami azab
+65|9|3|dan adalah akibat
+65|10|5|maka bertakwalah kepada
+65|10|11|Sesungguhnya Allah telah
+65|11|15|Dan barang siapa
+65|11|20|niscaya Allah akan
+65|11|22|yang mengalir di
+65|11|29|Sesungguhnya Allah memberikan
+65|12|8|Perintah Allah berlaku
+65|12|11|agar kamu mengetahui
+65|12|18|dan sesungguhnya Allah,
+66|1|11|Dan Allah Maha
+66|2|6|dan Allah adalah
+66|2|8|dan Dia Maha
+66|3|7|Maka tatkala (ῌafṣah)
+66|3|18|Maka tatkala (Muhammad)
+66|3|25|Nabi menjawab, "Telah
+66|4|7|dan jika kamu
+66|4|14|dan (begitu pula)
+66|4|17|dan selain dari
+66|5|9|yang patuh,
+66|5|10|yang beriman,
+66|5|11|yang taat,
+66|5|13|yang mengerjakan ibadah,
+66|6|7|yang bahan bakarnya
+66|6|10|penjaganya malaikat-malaikat
+66|6|12|yang kasar,
+66|6|13|yang keras, dan
+66|6|19|dan selalu mengerjakan
+66|7|6|Sesungguhnya kamu hanya
+66|8|3|bertobatlah kepada Allah
+66|8|8|mudah-mudahan Tuhan kamu
+66|8|14|dan memasukkanmu ke
+66|8|15|ke dalam surga
+66|8|16|yang mengalir di
+66|8|20|pada hari ketika
+66|8|25|dan orang-orang yang
+66|8|28|sedang cahaya mereka
+66|8|33|sambil mereka mengatakan,
+66|8|35|sempurnakanlah bagi kami
+66|8|40|Sesungguhnya Engkau Maha
+66|9|7|Tempat mereka adalah
+66|9|9|dan itu adalah
+66|10|9|Keduanya berada di
+66|10|15|lalu kedua istri
+66|10|16|maka kedua suaminya
+66|10|22|dan dikatakan (kepada
+66|11|7|ketika ia berkata,
+66|11|8|ia berkata, "Ya
+66|11|16|dan selamatkanlah aku dari Firʻawn
+66|11|20|dan selamatkanlah aku dari kaum
+66|12|10|dan dia membenarkan
+66|12|14|dan adalah dia
+67|1|4|dan Dia Maha
+67|2|8|Dan Dia Maha
+67|3|5|Kamu sekali-kali tidak
+67|3|12|Maka lihatlah berulang-ulang,
+67|5|8|dan Kami sediakan
+67|6|5|Dan itulah seburuk-buruk
+67|8|4|Setiap kali dilemparkan
+67|9|12|kamu tidak lain
+67|11|2|Maka kebinasaanlah bagi
+67|13|5|sesungguhnya Dia Maha
+67|14|4|dan Dia Maha
+67|15|12|Dan hanya kepada-Nya-lah
+67|17|9|Maka kelak kamu
+67|18|5|Maka alangkah hebatnya
+67|19|7|Tidak ada yang
+67|19|11|Sesungguhnya Dia Maha
+67|20|10|Orang-orang kafir itu
+67|21|7|Sebenarnya mereka terus
+67|23|9|(Tetapi) amat sedikit
+67|29|7|Kelak kamu akan
+68|1|1|demi pena dan
+68|32|6|sesungguhnya kita mengharapkan
+68|33|2|Dan sesungguhnya azab
+68|33|5|jika mereka mengetahui.
+68|36|2|bagaimanakah kamu mengambil
+68|39|8|sesungguhnya kamu benar-benar
+68|41|3|Maka hendaklah mereka
+68|43|4|Dan sesungguhnya mereka
+68|44|5|Nanti Kami akan
+68|45|2|Sesungguhnya rencana-Ku amat
+69|7|7|maka kamu lihat
+69|17|3|Dan pada hari
+69|41|4|Sedikit sekali kamu
+69|42|3|Sedikit sekali kamu
+70|11|1|Orang kafir ingin
+70|15|1|Sesungguhnya neraka itu
+70|39|1|Sesungguhnya Kami ciptakan
+70|44|4|Itulah hari yang
+71|4|8|Sesungguhnya ketetapan Allah
+71|4|15|kalau kamu mengetahui".
+71|7|5|mereka memasukkan anak
+71|7|9|dan menutupkan bajunya
+71|7|11|dan mereka tetap
+71|24|3|dan janganlah Engkau
+71|28|10|Dan janganlah Engkau
+72|2|5|Dan kami sekali-kali
+72|9|6|Tetapi sekarang barang
+72|11|6|Adalah kami menempuh
+72|13|6|Barang siapa beriman
+72|14|5|Barang siapa yang
+72|17|2|Dan barang siapa
+72|23|5|Dan barang siapa
+73|4|3|Dan bacalah Al-Qur`ān
+73|18|2|pada hari itu
+73|18|3|Adalah janji-Nya itu
+73|19|3|Maka barang siapa
+73|20|15|Dan Allah menetapkan
+73|20|19|Allah mengetahui bahwa
+73|20|25|karena itu bacalah
+73|20|30|Dia mengetahui bahwa
+73|20|43|dan orang-orang yang lain
+73|20|48|maka bacalah apa
+73|20|52|dan dirikanlah sembahyang,
+73|20|60|Dan kebaikan apa
+73|20|72|Dan mohonlah ampunan
+73|20|74|sesungguhnya Allah Maha
+74|16|1|karena sesungguhnya dia
+74|31|6|dan tidaklah Kami
+74|31|13|supaya orang-orang yang diberi Alkitab menjadi
+74|31|17|dan supaya orang yang
+74|31|21|dan supaya orang-orang yang diberi
+74|31|26|-|other word order
+74|31|27|dan supaya orang-orang yang di dalam
+74|31|32|-|other word order
+74|31|38|Demikianlah Allah menyesatkan
+74|31|46|Dan tidak ada
+74|31|52|Dan Saqar itu
+74|53|1|Sebenarnya mereka tidak
+74|54|1|Sesungguhnya Al-Qur`ān itu
+74|56|6|Dia (Allah) adalah
+75|11|1|Tidak ada tempat
+75|27|2|yang dapat menyembuhkan?"
+76|13|4|mereka tidak merasakan
+76|21|5|dan dipakaikan kepada
+76|21|9|dan Tuhan memberikan
+76|28|4|apabila Kami menghendaki,
+76|29|3|maka barang siapa
+76|30|6|Sesungguhnya Allah adalah
+76|31|5|Dan bagi orang-orang
+77|38|3|(pada hari ini)
+78|37|6|Mereka tidak dapat
+78|38|5|mereka tidak berkata-kata,
+78|38|7|kecuali siapa yang
+78|39|3|Maka barang siapa
+78|40|4|pada hari manusia
+78|40|10|dan orang kafir
+79|27|5|Allah telah membangunnya,
+80|11|1|Sesungguhnya ajaran-ajaran Tuhan
+82|19|6|Dan segala urusan
+83|14|2|apa yang selalu
+83|26|2|dan untuk yang
+84|15|1|sesungguhnya Tuhan-nya selalu
+85|9|5|dan Allah Maha
+85|10|8|maka bagi mereka
+85|10|11|dan bagi mereka
+85|11|11|itulah keberuntungan yang
+87|7|4|Sesungguhnya Dia mengetahui
+89|17|1|sebenarnya kamu tidak
+89|21|1|Apabila bumi digoncangkan
+89|23|3|dan pada hari
+96|15|1|sungguh jika dia
+96|19|1|janganlah kamu patuh
+98|5|5|dengan memurnikan ketaatan
+98|5|8|dalam (menjalankan) agama
+98|5|13|dan yang demikian
+98|6|12|Mereka itu adalah
+98|8|3|ialah surga ʻAdn
+98|8|4|ʻAdn yang mengalir
+98|8|9|mereka kekal di
+98|8|12|Allah rida terhadap
+98|8|17|Yang demikian itu
+104|4|1|Sesungguhnya dia benar-benar
+110|3|4|Sesungguhnya Dia adalah

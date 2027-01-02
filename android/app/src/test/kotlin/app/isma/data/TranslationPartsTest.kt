@@ -31,7 +31,7 @@ class TranslationPartsTest {
 
     private val lists = listOf(
         PartsList("en", "english", notDoneYet = emptySet()),
-        PartsList("id", "indonesian", notDoneYet = (1..114).toSet()),
+        PartsList("id", "indonesian", notDoneYet = emptySet()),
     )
 
     private val inOrder = compareBy(Place::surah, Place::verse, Place::word)
