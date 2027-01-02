@@ -47,7 +47,7 @@ Everything is in `app/src/main/kotlin/app/isma`:
 
 `AppContainer` connects them, `AppLanguage` switches between Arabic, English and Indonesian, and `AppTheme` between light, dark and black.
 
-`QuranText` reads the texts and the words of every phrase from the assets. `TranslationFile` reads a translation with its footnotes. Many of them only refer to another verse, like "See footnote to 2:19.", so the app shows that verse too, with the footnote that is meant. Every language says this in its own words, so a new one needs its own small subclass. `english-parts.txt` and `indonesian-parts.txt` say where the translation can be split, so that only the meaning of the recited part is shown. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
+`QuranText` reads the texts and the words of every phrase from [app_data/assets](../app_data/README.md), which are built into the app. `TranslationFile` reads a translation with its footnotes. Many of them only refer to another verse, like "See footnote to 2:19.", so the app shows that verse too, with the footnote that is meant. Every language says this in its own words, so a new one needs its own small subclass. `english-parts.txt` and `indonesian-parts.txt` say where the translation can be split, so that only the meaning of the recited part is shown. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
 
 Every surah is one Opus file with his whole recitation, and `phrases.txt` tells where each phrase is in it. The player plays every phrase as a clip of that file. In the listening mode a clip ends exactly where the next one starts, so his recitation is not interrupted. To practise, a clip is twice as long as he recites, so "Listen" and "Repeat" are the two halves of it. The recording goes on in the second half, so `TurnRenderer` silences that in the sound itself, exactly to the sample. `SoundTest` records what reaches the speaker and checks both.
 
@@ -64,12 +64,12 @@ The project is called Isma, and the package `app.isma`. The package can never ch
 
 ## Adding a reciter
 
-When [recitation/](../recitation/README.md) has published his sound:
+When [recitation/](../app_data/recitation/README.md) has published his sound:
 
 1. Copy `download_bytes_RECITER.xml` into `app/src/main/res/values`.
 2. Add his name to all three `strings.xml` files.
-3. Add him to the list in `data/Reciter.kt`. A test checks that the words of all his phrases are in `app/src/main/assets/words`.
-4. Run the tests. `TranslationPartsTest` lists the places where only he stops. [Match them](#matching-a-translation) in every language.
+3. Add him to the list in `data/Reciter.kt`. A test checks that the words of all his phrases are in `app_data/assets/words`.
+4. Run the tests. `TranslationPartsTest` lists the places where only he stops. [Match them](../app_data/translations/README.md) in every language.
 
 With more than one reciter, his name at the top of the list becomes a button to choose another. The app remembers the choice. There is one place in the whole Quran, so another reciter goes on with the same verse.
 
@@ -77,27 +77,15 @@ With more than one reciter, his name at the top of the list becomes a button to 
 
 Choose one that scholars trust, whose owner allows its use in an app, and don't change its words. Those of [QuranEnc](https://quranenc.com) fit both. Ask someone who knows the language to check the result.
 
-1. Put it in `app/src/main/assets/quran/LANGUAGE.txt`, like `english.txt`: first lines with `#` that name its source and version, then lines with the surah, the verse and the text. The first line of a verse is its text, and the others are its footnotes.
+1. Put it in `app_data/assets/quran/LANGUAGE.txt`, like `english.txt`: first lines with `#` that name its source and version, then lines with the surah, the verse and the text. The first line of a verse is its text, and the others are its footnotes.
 2. Make `LANGUAGE-parts.txt` beside it with only its first lines, like those of `indonesian-parts.txt`, and with the same version.
 3. In the code, add the language to `AppLanguage.kt`, to `localeFilters` in `app/build.gradle.kts`, and to `translationName` and `readTranslation` in `QuranText.kt`. Its footnotes need a small class in `Translation.kt`. Translate `strings.xml` and `surahs.xml`.
 4. In the tests, search for `"id"` and add the new language there too. In `TranslationPartsTest`, no surah is done yet. Run the tests. The app works now, and shows the meaning of whole verses.
-5. [Match it](#matching-a-translation), so that the app shows only the meaning of what is recited. This can also come in a later version.
-
-## Matching a translation
-
-`LANGUAGE-parts.txt` says where the translation of a verse can be split. `english-parts.txt` explains its lines and the rules. A new translation has about 6,800 places to match, and a new reciter only adds a few to each. Run everything from this folder; `LANGUAGE` is a name like `indonesian`:
-
-1. `python3 tools/translation_parts.py sheets LANGUAGE` writes worksheets with the places that are missing into `build/matching/LANGUAGE`. Every one is there twice, like `1a` and `1b`.
-2. Two people or AI agents match each worksheet, without seeing each other's answers. All they need is in the folder, and `task.md` explains it. For an agent, this is enough: "Your folder is FOLDER. Read task.md there and do what it says, working only in that folder." A worksheet takes an agent a few minutes.
-3. Read their reports. They name the doubtful places, and sometimes a mistake in the text.
-4. `python3 tools/translation_parts.py compare LANGUAGE` shows where the two differ. Decide by the rules, and correct the wrong answer in its folder, until nothing differs. Two agents can make the same mistake, so this doesn't replace step 7.
-5. `python3 tools/translation_parts.py merge LANGUAGE` puts the answers into the list.
-6. `python3 tools/translation_parts.py negations LANGUAGE` shows parts that may have lost their "not", like "or backbite each other". Where that is true, write `-` and the reason in the list instead of the first words. Some will be fine. Write the words for "not" of a new language in the script first.
-7. Take the surahs out of `notDoneYet` in `TranslationPartsTest`, and run the tests. Then listen to some surahs in the app, with someone who knows the language.
+5. [Match it](../app_data/translations/README.md), so that the app shows only the meaning of what is recited. This can also come in a later version.
 
 ## Trying new sound before it is published
 
-Start a server on your computer, from the folder `recitation`. Only the debug version accepts it, because it isn't encrypted.
+Start a server on your computer, from the folder `app_data/recitation`. Only the debug version accepts it, because it isn't encrypted.
 
 ```sh
 python3 -m http.server 8000 --directory build/releases

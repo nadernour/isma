@@ -126,6 +126,7 @@ class ScreenshotsTest {
             steps.scrollToTop()
             takePicture("$name-11-continue")
             steps.openDownloads()
+            steps.waitForText(testReciter.name)
             takePicture("$name-12-downloads")
             Espresso.pressBack()
             steps.openAbout()

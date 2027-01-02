@@ -8,7 +8,7 @@ import org.junit.Test
 /** The page about the app has its verse in the texts of the app, and not from the Quran's file. */
 class AboutTextTest {
     private fun verse(language: String, place: String) =
-        File("src/main/assets/quran/$language.txt").useLines { lines ->
+        File("../../app_data/assets/quran/$language.txt").useLines { lines ->
             lines.first { it.startsWith("$place|") }.removePrefix("$place|")
         }
 

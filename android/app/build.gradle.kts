@@ -30,6 +30,9 @@ android {
         buildConfigField("String", "SOUND_URL", "\"$soundUrl\"")
     }
 
+    // The texts and the words of every phrase are in one place, with the tools that make them
+    sourceSets.named("main") { assets.directories.add("../../app_data/assets") }
+
     signingConfigs {
         if (signingKey != null) {
             create("release") {

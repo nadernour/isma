@@ -1,14 +1,14 @@
-"""Helps to match a translation to what the reciters recite, for its list in assets/quran.
+"""Helps to match a translation to what the reciters recite, for its list in app_data/assets/quran.
 
-    python3 tools/translation_parts.py sheets LANGUAGE      worksheets for the places that the list doesn't have yet
-    python3 tools/translation_parts.py check FOLDER         what is missing or wrong in the answers in one folder
-    python3 tools/translation_parts.py compare LANGUAGE     where the two answers to a worksheet differ
-    python3 tools/translation_parts.py merge LANGUAGE       puts the answers into the list, if none of them differ
-    python3 tools/translation_parts.py negations LANGUAGE   parts of the list that may have lost their "not"
+    python3 translation_parts.py sheets LANGUAGE      worksheets for the places that the list doesn't have yet
+    python3 translation_parts.py check FOLDER         what is missing or wrong in the answers in one folder
+    python3 translation_parts.py compare LANGUAGE     where the two answers to a worksheet differ
+    python3 translation_parts.py merge LANGUAGE       puts the answers into the list, if none of them differ
+    python3 translation_parts.py negations LANGUAGE   parts of the list that may have lost their "not"
 
 LANGUAGE is how the files of the translation are called, such as "indonesian". The worksheets are in
 build/matching/LANGUAGE, twice each, so that two people or agents can match them separately: 1a and 1b, 2a and 2b.
-The README says how to use all of this, under "Adding a translation". Needs Python 3.10 or newer.
+The README beside it says how to use all of this. Needs Python 3.10 or newer.
 """
 
 import argparse
@@ -17,10 +17,10 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-ANDROID = Path(__file__).resolve().parents[1]
-ASSETS = ANDROID / "app/src/main/assets"
-TASK = Path(__file__).with_name("matching_task.md")
-SHEETS = ANDROID / "build/matching"
+FOLDER = Path(__file__).resolve().parent
+ASSETS = FOLDER.parent / "assets"
+TASK = FOLDER / "matching_task.md"
+SHEETS = FOLDER / "build/matching"
 PLACES_IN_SHEET = 750
 WORDS_IN_BASMALA = 4
 NO_SPLIT = "-"

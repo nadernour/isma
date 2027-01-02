@@ -74,10 +74,13 @@ class ReturnTest {
     /** Stops the service like Android does. It ends when the screen has closed its connection too. */
     private fun leaveUntilThePlayerIsGone() {
         compose.activityRule.scenario.moveToState(Lifecycle.State.CREATED)
-        testApp.stopService(Intent(testApp, PlaybackService::class.java))
         // Only this way of waiting moves the clock of the screen, which closes the connection
         // It takes up to 21 seconds, most of them until the connection closes
-        compose.waitUntil(60_000) { !isServiceRunning() }
+        compose.waitUntil(60_000) {
+            // Again and again, because a late change of its notification starts the service once more
+            testApp.stopService(Intent(testApp, PlaybackService::class.java))
+            !isServiceRunning()
+        }
     }
 
     private fun comeBack() {

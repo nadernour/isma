@@ -5,7 +5,7 @@ what it hears is compared with the text. After a stop, reciters can go back a fe
 meaning. Then those words are in both phrases.
 
 Usage: python map_words.py RECITER [SURAH ...]
-Writes a file for the reciter to the assets of the app, with a line for every phrase: the surah, then the verse
+Writes a file for the reciter to app_data/assets/words, with a line for every phrase: the surah, then the verse
 and the number of its first word, and those of its last word. Other surahs in the file stay as they are.
 Some reciters end with "sadaqa Allahu al-Azim", which isn't part of the Quran. That phrase gets no line. Take
 it out of the stops and cut the sound again. What was heard is kept in the build folder. Phrases that fit
@@ -27,7 +27,7 @@ from rapidfuzz.distance import Levenshtein
 from check_stops import BASMALA, LETTER_NAMES, key, listen, load_model, read_words, simplify
 from recitation import FOLDER, LEAD_MS, SAMPLES_PER_MS, SURAHS, TAIL_MS, Phrase, Reciter, decode, fetch
 
-ASSETS = FOLDER.parent / "android/app/src/main/assets"
+ASSETS = FOLDER.parent / "assets"
 RELEASE_URL = "https://github.com/nadernour/isma/releases/download/{release}/{surah:03d}.zip"
 CLOSING = "صدقاللهالعظيم"  # what some reciters say after a surah
 PAUSE_MS = 500  # between the phrases, so that the model hears one at a time

@@ -79,7 +79,8 @@ class FootnotesTest {
         val number = numbers[0].fetchSemanticsNode().boundsInRoot
         val text = verse.fetchSemanticsNode().boundsInRoot
 
-        verse.performTouchInput { click(number.bottomCenter - text.topLeft + Offset(0f, 12.dp.toPx())) }
+        // On the tablet, the number is in the last line, and only 8 dp below it belong to the meaning
+        verse.performTouchInput { click(number.bottomCenter - text.topLeft + Offset(0f, 6.dp.toPx())) }
         firstNote.assertIsDisplayed()
         Espresso.pressBack()
         compose.waitForIdle()

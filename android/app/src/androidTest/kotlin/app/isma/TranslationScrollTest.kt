@@ -15,6 +15,7 @@ import androidx.compose.ui.test.swipeDown
 import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.unit.dp
 import app.isma.data.Phrase
+import app.isma.data.QuranText
 import app.isma.data.SurahText
 import app.isma.playback.PlayerState
 import app.isma.ui.IsmaTheme
@@ -30,7 +31,7 @@ import org.junit.Rule
 
 private const val RECITED_MS = 10_000L
 
-/** The translation of a long verse that isn't split into parts follows the recitation, and never jumps back. */
+/** The meaning of a long verse follows the recitation, and never jumps back, if it isn't split into parts. */
 class TranslationScrollTest {
     @get:Rule
     val compose = createComposeRule()
@@ -41,7 +42,9 @@ class TranslationScrollTest {
 
     @BeforeTest
     fun showLongestVerse() {
-        text = runBlocking { testApp.container.quranText.surah(testReciter.id, 4) }
+        // Without its list of parts, like a new translation
+        val unsplit = QuranText({ { "" } }) { if (it.endsWith("-parts.txt")) "".byteInputStream() else testApp.assets.open(it) }
+        text = runBlocking { unsplit.surah(testReciter.id, 4) }
         val lines = testApp.assets.open("words/${testReciter.id}.txt").bufferedReader().readLines()
             .filter { it.startsWith("4|") }.map { it.substringAfter("|") }
         parts = lines.withIndex().filter { it.value.startsWith("12 ") }

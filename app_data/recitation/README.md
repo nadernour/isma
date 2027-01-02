@@ -37,7 +37,7 @@ Add numbers to the first three to work on some surahs only, for example `find_st
 1. **Find.** A stop is a moment that is much quieter than his voice. Surahs that already have a file are left alone, unless you name them.
 2. **Check.** A speech recognition model writes down what it hears in every phrase, and that is compared with the text of the Quran. Phrases that don't end with a word are listed in `build/RECITER/odd_phrases.txt`, and so are words that nobody recites, because some downloads end too early or miss verses. This is the only step that wants an NVIDIA graphics card: an RTX 3060 needs a few hours for the whole Quran. The first time, the model is downloaded (1.6 GB). For al-Minshawi it lists 15 phrases, and all of them are spelling mistakes of the model.
 3. **Sound.** Every surah becomes one Opus file from his first word to his last, with his own pauses, and a list of where each phrase starts and how long he recites it. When there is a sound in a pause that is in no phrase, it says so: listen to it, because the app would play it too.
-4. **Words.** The app shows the words that he recites. The same model listens to the sound of step 3 to find them, and they go to the assets of the app. It lists the phrases that fit badly or repeat words of the one before them in `build/RECITER/odd_words.txt`.
+4. **Words.** The app shows the words that he recites. The same model listens to the sound of step 3 to find them, and they go to `../assets/words`. It lists the phrases that fit badly or repeat words of the one before them in `build/RECITER/odd_words.txt`.
 5. **Keep every letter.** The sheikh holds some letters for a moment. Then the end of "al-Haqq" or "khusr", or the "wa" of "wattaqu", stands alone, and the first step can take it for a click or a breath. This finds such sounds by their pitch, and moves the stops. It needs the words from step 4, so the sound is made again after it.
 6. **Publish.** It first checks that the files fit the stops.
 
@@ -73,4 +73,4 @@ Add numbers to the first three to work on some surahs only, for example `find_st
 
 2. Start with a few surahs, such as 1, 55 and 78: find the stops, check them, make the sound and listen to it. Change the settings until the stops are right. Compare the sound with the recording too.
 3. Do the whole Quran, look at every odd phrase, and publish.
-4. [Add him to the app.](../android/README.md#adding-a-reciter)
+4. [Add him to the app.](../../android/README.md#adding-a-reciter)

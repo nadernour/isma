@@ -29,9 +29,9 @@ Without Google Play, download the APK from the [latest release](https://github.c
 ## What's in the repository
 
 - [android/](android/README.md): the app, its tests, and one script to build, run and test it
-- [recitation/](recitation/README.md): where the sheikh stops, and the tools that find the stops, check them, cut the sound and publish it
+- [app_data/](app_data/README.md): the texts, where every sheikh stops and the words he recites, and the tools that make them and publish his sound
 
-The two are separate. The app only needs the words of every phrase, which it contains, and the finished sound files, which it downloads from the [releases](https://github.com/nadernour/isma/releases) of this repository.
+The app contains the texts and the words of every phrase, and downloads the finished sound files from the [releases](https://github.com/nadernour/isma/releases) of this repository.
 
 ---
 

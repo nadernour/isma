@@ -5,7 +5,7 @@ import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
-private val assets = File("src/main/assets")
+private val assets = File("../../app_data/assets")
 
 /** Checks the lists of the parts of the translations, and says which lines to add or correct. */
 class TranslationPartsTest {

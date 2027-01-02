@@ -1,6 +1,6 @@
 """Make the recitation of plain tones that the app's tests download instead of a real surah.
 
-Usage: python make_test_recitation.py ../../android/app/src/androidTest/assets/recitation.zip
+Usage: python make_test_recitation.py ../../../android/app/src/androidTest/assets/recitation.zip
 """
 
 import argparse

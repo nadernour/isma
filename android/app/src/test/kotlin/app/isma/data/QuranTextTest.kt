@@ -7,8 +7,8 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-private val assets = File("src/main/assets")
-private val recitations = File("../../recitation")
+private val assets = File("../../app_data/assets")
+private val recitations = File("../../app_data/recitation")
 
 val testQuranText = QuranText({ { surah -> "S$surah" } }) { path -> assets.resolve(path).inputStream() }
 
