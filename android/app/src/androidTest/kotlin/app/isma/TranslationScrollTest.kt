@@ -18,7 +18,7 @@ import app.isma.data.Phrase
 import app.isma.data.SurahText
 import app.isma.playback.PlayerState
 import app.isma.ui.IsmaTheme
-import app.isma.ui.QURAN_TEXT_TAG
+import app.isma.ui.MEANING_TEXT_TAG
 import app.isma.ui.QuranTextView
 import java.io.File
 import kotlin.test.BeforeTest
@@ -30,7 +30,7 @@ import org.junit.Rule
 
 private const val RECITED_MS = 10_000L
 
-/** The translation of the longest verse follows the recitation, and never jumps back. */
+/** The translation of a long verse that isn't split into parts follows the recitation, and never jumps back. */
 class TranslationScrollTest {
     @get:Rule
     val compose = createComposeRule()
@@ -41,11 +41,11 @@ class TranslationScrollTest {
 
     @BeforeTest
     fun showLongestVerse() {
-        text = runBlocking { testApp.container.quranText.surah(testReciter.id, 2) }
+        text = runBlocking { testApp.container.quranText.surah(testReciter.id, 4) }
         val lines = testApp.assets.open("words/${testReciter.id}.txt").bufferedReader().readLines()
-            .filter { it.startsWith("2|") }.map { it.substringAfter("|") }
-        parts = lines.withIndex().filter { it.value.startsWith("282 ") }
-            .map { Phrase(testReciter.id, 2, it.index, 282..282, 1, 2, 0, RECITED_MS, RECITED_MS, File("")) }
+            .filter { it.startsWith("4|") }.map { it.substringAfter("|") }
+        parts = lines.withIndex().filter { it.value.startsWith("12 ") }
+            .map { Phrase(testReciter.id, 4, it.index, 12..12, 1, 2, 0, RECITED_MS, RECITED_MS, File("")) }
         player = PlayerState(parts.first())
         compose.setContent {
             DeviceConfigurationOverride(DeviceConfigurationOverride.Locales(LocaleList("en"))) {
@@ -60,10 +60,10 @@ class TranslationScrollTest {
     @Test
     fun translationAppearsAfterItWasRead() {
         val withTranslation = text
-        text = runBlocking { testApp.container.quranText.surah(testReciter.id, 2, "ar") }
-        compose.onNode(hasTestTag(QURAN_TEXT_TAG)).assertDoesNotExist()
+        text = runBlocking { testApp.container.quranText.surah(testReciter.id, 4, "ar") }
+        compose.onNode(hasTestTag(MEANING_TEXT_TAG)).assertDoesNotExist()
         text = withTranslation
-        compose.onNode(hasTestTag(QURAN_TEXT_TAG)).assertExists()
+        compose.onNode(hasTestTag(MEANING_TEXT_TAG)).assertExists()
     }
 
     @Test
@@ -87,7 +87,7 @@ class TranslationScrollTest {
     @Test
     fun textStaysWhereTheUserMovesItForAMoment() {
         val followed = place(parts[parts.size / 2], 0)
-        compose.onNode(hasTestTag(QURAN_TEXT_TAG)).performTouchInput { swipeDown() }
+        compose.onNode(hasTestTag(MEANING_TEXT_TAG)).performTouchInput { swipeDown() }
         compose.waitForIdle()
         val moved = axis().value()
         assertTrue(moved < followed)
@@ -105,6 +105,6 @@ class TranslationScrollTest {
         return axis().value()
     }
 
-    private fun axis() = compose.onNode(hasTestTag(QURAN_TEXT_TAG)).fetchSemanticsNode()
+    private fun axis() = compose.onNode(hasTestTag(MEANING_TEXT_TAG)).fetchSemanticsNode()
         .config[SemanticsProperties.VerticalScrollAxisRange]
 }

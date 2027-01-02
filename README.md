@@ -20,7 +20,7 @@ Without Google Play, download the APK from the [latest release](https://github.c
 
 - **His own stops.** A phrase ends only where he stops in his recording, so its last word always sounds the way it should at a stop.
 - **Repeat as often as you need.** Choose the verses, and how often each verse or each part of it is repeated. A verse, or all of them together, can also repeat without end.
-- **Read along.** In Arabic the app shows exactly the words that he recites now. In English and Indonesian it shows the meaning of the verse, which moves along with him, and a tap on a number opens the footnote.
+- **Read along.** The app shows exactly the words that he recites now. In English and Indonesian the meaning of the verse is below them and moves along with him, and a tap on a number opens the footnote.
 - **Memorize, or listen only.** One switch turns the silence off, for when you only want to listen. You hear his recitation as it was recorded, with his own pauses. Listening goes on with the same verse, and then with the next surah if you have downloaded it, or it repeats the surah. When you switch back, you go on from there. The app keeps one place in the whole Quran, where you were last.
 - **Small, and offline after the download.** The app has about 3 MB. The sound of each surah is downloaded once, and plays without internet from then on.
 - **Arabic, English and Indonesian**, with a light, a dark and a black theme.

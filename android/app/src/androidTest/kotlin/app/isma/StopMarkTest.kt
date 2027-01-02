@@ -17,6 +17,7 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.sp
 import app.isma.data.reciters
 import app.isma.ui.ArabicStyle
+import app.isma.ui.arabicAsDrawn
 import app.isma.ui.withStopMarksBesideTheirWords
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -49,6 +50,21 @@ class StopMarkTest {
         val wrong = words.mapNotNull { word -> problem(word)?.let { "$word: $it" } }
 
         assertTrue(wrong.isEmpty(), "${wrong.size} of ${words.size}: ${wrong.take(20)}")
+    }
+
+    /** The signs of the madd above Alif Lam Mim need room, and no other word of the Quran changes. */
+    @Test
+    fun onlyAlifLamMimGetsALineBetweenItsLetters() {
+        val changed = runBlocking {
+            (1..114).filter { surah ->
+                testApp.container.quranText.surah(reciters.first().id, surah).verses.any { verse ->
+                    val text = verse.joinToString(" ")
+                    arabicAsDrawn(text).text != withStopMarksBesideTheirWords(text).text
+                }
+            }
+        }
+        assertEquals(listOf(2, 3, 29, 30, 31, 32), changed)
+        assertEquals("\u0627\u0644\u0653\u0640\u0645\u0653 \u06DD\u0661", arabicAsDrawn("\u0627\u0644\u0653\u0645\u0653 \u06DD\u0661").text)
     }
 
     /** One word for each end of a word and each mark, because only the end is near the mark. */

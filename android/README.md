@@ -47,7 +47,7 @@ Everything is in `app/src/main/kotlin/app/isma`:
 
 `AppContainer` connects them, `AppLanguage` switches between Arabic, English and Indonesian, and `AppTheme` between light, dark and black.
 
-`QuranText` reads the texts and the words of every phrase from the assets. `TranslationFile` reads a translation with its footnotes. Many of them only refer to another verse, like "See footnote to 2:19.", so the app shows that verse too, with the footnote that is meant. Every language says this in its own words, so a new one needs its own small subclass. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
+`QuranText` reads the texts and the words of every phrase from the assets. `TranslationFile` reads a translation with its footnotes. Many of them only refer to another verse, like "See footnote to 2:19.", so the app shows that verse too, with the footnote that is meant. Every language says this in its own words, so a new one needs its own small subclass. `english-parts.txt` and `indonesian-parts.txt` say where the translation can be split, so that only the meaning of the recited part is shown. `TextFitTest` lays out every phrase of every reciter on a small phone, so no text is cut off and no button disappears.
 
 Every surah is one Opus file with his whole recitation, and `phrases.txt` tells where each phrase is in it. The player plays every phrase as a clip of that file. In the listening mode a clip ends exactly where the next one starts, so his recitation is not interrupted. To practise, a clip is twice as long as he recites, so "Listen" and "Repeat" are the two halves of it. The recording goes on in the second half, so `TurnRenderer` silences that in the sound itself, exactly to the sample. `SoundTest` records what reaches the speaker and checks both.
 
@@ -69,6 +69,7 @@ When [recitation/](../recitation/README.md) has published his sound:
 1. Copy `download_bytes_RECITER.xml` into `app/src/main/res/values`.
 2. Add his name to all three `strings.xml` files.
 3. Add him to the list in `data/Reciter.kt`. A test checks that the words of all his phrases are in `app/src/main/assets/words`.
+4. Run the tests. `TranslationPartsTest` lists the places where only he stops. Add them to `english-parts.txt` and `indonesian-parts.txt` in `app/src/main/assets/quran`. The English one says how.
 
 With more than one reciter, his name at the top of the list becomes a button to choose another. The app remembers the choice. There is one place in the whole Quran, so another reciter goes on with the same verse.
 

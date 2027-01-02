@@ -6,6 +6,9 @@ import kotlinx.coroutines.withContext
 
 private const val WORDS_IN_BASMALA = 4
 
+/** Is in the list of parts instead of the first words, where a translation can't be split. */
+const val NO_SPLIT = "-"
+
 /** Marks such as the one for a possible stop have a space before them, but belong to that word. */
 private val SpaceBeforeMark = Regex(" (?=[\u06D6-\u06ED])")
 
@@ -14,6 +17,9 @@ data class WordPlace(val verse: Int, val word: Int)
 
 data class WordSpan(val first: WordPlace, val last: WordPlace)
 
+/** Where the translation of a verse can be split: before an Arabic word, and at a place in its text. */
+data class Split(val word: Int, val place: Int)
+
 /** The text of a surah, and which words every phrase of a reciter has. */
 class SurahText(
     /** The words of every verse. The first one is the basmala before the surah, as verse 0. */
@@ -21,6 +27,8 @@ class SurahText(
     /** Is null in Arabic, which shows none. */
     private val translations: List<Translation>?,
     private val phrases: List<WordSpan>,
+    /** By the number of the verse. The others are never split. */
+    private val splits: Map<Int, List<Split>> = emptyMap(),
 ) {
     val hasTranslation get() = translations != null
 
@@ -57,14 +65,36 @@ class SurahText(
             )
         }
 
-    /** How much of the verses has been recited, from 0 to 1, after this part of the phrase. */
+    /** The translation of this phrase, or of a longer part, if the verse can't be split there. */
+    fun meaning(phrase: Phrase): Translation {
+        val whole = translation(phrase.verses)
+        val (start, end) = shownPart(phrase)
+        val lastVerse = whole.text.length - translation(phrase.verses.last..phrase.verses.last).text.length
+        val to = end?.let { lastVerse + it.place } ?: whole.text.length
+        return Translation(
+            text = whole.text.substring(start.place, to).trimEnd(),
+            footnotes = whole.footnotes.filter { it.place in start.place + 1..to }
+                .map { it.copy(place = it.place - start.place) },
+        )
+    }
+
+    /** Where the shown translation starts in the first verse and ends in the last one, or null for its end. */
+    private fun shownPart(phrase: Phrase): Pair<Split, Split?> {
+        val (first, last) = span(phrase)
+        val start = splits[first.verse].orEmpty().lastOrNull { it.word <= first.word } ?: Split(0, 0)
+        return start to splits[last.verse].orEmpty().firstOrNull { it.word > last.word }
+    }
+
+    /** How much of its [meaning] has been recited, from 0 to 1, after this part of the phrase. */
     fun recited(phrase: Phrase, progress: Float): Float {
         val span = span(phrase)
-        fun wordsBefore(place: WordPlace) =
-            (phrase.verses.first..<place.verse).sumOf { verses[it].size } + place.word
-        val start = wordsBefore(span.first)
-        val end = wordsBefore(span.last) + 1
-        return (start + (end - start) * progress) / phrase.verses.sumOf { verses[it].size }
+        val (shownFrom, shownTo) = shownPart(phrase)
+        fun wordsBefore(verse: Int, word: Int) =
+            (phrase.verses.first..<verse).sumOf { verses[it].size } + word - shownFrom.word
+        val start = wordsBefore(span.first.verse, span.first.word)
+        val end = wordsBefore(span.last.verse, span.last.word) + 1
+        val shown = wordsBefore(span.last.verse, shownTo?.word ?: verses[span.last.verse].size)
+        return (start + (end - start) * progress) / shown
     }
 }
 
@@ -86,16 +116,36 @@ class QuranText(
     suspend fun surah(reciter: String, surah: Int, language: String = "en"): SurahText =
         withContext(Dispatchers.IO) {
             val translations = if (language == "ar") null else readTranslation(language).surah(surah)
-            SurahText(readVerses(surah), translations, readPhrases(reciter, surah))
+            val splits = translations?.let { readSplits(language, surah, it) }.orEmpty()
+            SurahText(readVerses(surah), translations, readPhrases(reciter, surah), splits)
         }
+
+    /**
+     * The file has the first words of every part, in their order, or the reason why there is none.
+     * Words that aren't in the translation, which a test prevents, only make the shown part longer.
+     */
+    private fun readSplits(language: String, surah: Int, translations: List<Translation>): Map<Int, List<Split>> =
+        readLines("quran/${translationName(language)}-parts.txt", surah).map { it.split("|") }
+            .filter { it[2] != NO_SPLIT }
+            .groupBy({ it[0].toInt() }, { (_, word, start) -> word.toInt() to start })
+            .mapValues { (verse, parts) ->
+                val text = translations[verse].text
+                var place = 0
+                parts.mapNotNull { (word, start) ->
+                    val found = text.indexOf(" $start", place) + 1
+                    if (found == 0) null else Split(word, found).also { place = found }
+                }
+            }
 
     private fun readTranslation(language: String): TranslationFile {
         val surahName = surahNames(language)
-        return when (language) {
-            "id" -> openAsset("quran/indonesian.txt").bufferedReader().useLines { IndonesianTranslation(it, surahName) }
-            else -> openAsset("quran/english.txt").bufferedReader().useLines { EnglishTranslation(it, surahName) }
+        return openAsset("quran/${translationName(language)}.txt").bufferedReader().useLines {
+            if (language == "id") IndonesianTranslation(it, surahName) else EnglishTranslation(it, surahName)
         }
     }
+
+    /** How the files of a language are called. */
+    private fun translationName(language: String) = if (language == "id") "indonesian" else "english"
 
     private fun readVerses(surah: Int): List<List<String>> {
         val verses = readLines("quran/arabic.txt", surah).map { line ->

@@ -1,0 +1,3 @@
+# Which part of the Indonesian translation belongs to which part of a verse. english-parts.txt explains the lines and the rules.
+# Made for the translation version 1.0.1. Its words are never changed here, only split.
+#

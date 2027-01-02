@@ -126,7 +126,7 @@ private fun Verse() {
             color = colors.primary,
             style = ArabicStyle.copy(fontSize = 28.sp),
         )
-        if (!booleanResource(R.bool.shows_arabic)) {
+        if (booleanResource(R.bool.shows_meaning)) {
             Text(
                 text = stringResource(R.string.about_verse_meaning),
                 color = colors.onSurfaceVariant,

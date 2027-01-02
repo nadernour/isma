@@ -263,6 +263,58 @@ class QuranTextTest {
         assertEquals(1f, text.recited(phrase(112, 99, 1..2), 1f))
     }
 
+    /** What the app shows while the sheikh recites: every part of the verse once, in order. */
+    private suspend fun meanings(surah: Int, verse: Int, reciter: String = testReciter, language: String = "en"): List<Translation> {
+        val text = testQuranText.surah(reciter, surah, language)
+        return phrases(reciter, surah).filter { it.verses == verse..verse }.map(text::meaning)
+    }
+
+    @Test
+    fun onlyTheMeaningOfTheRecitedPartIsShown() = runBlocking {
+        assertEquals(
+            listOf(
+                "Allāh has set a seal upon their hearts and upon their hearing,",
+                "and over their vision is a veil. And for them is a great punishment.",
+            ),
+            meanings(2, 7).map { it.text },
+        )
+        // The number of the footnote stays the same as in the whole verse
+        assertEquals(listOf(emptyList(), listOf("veil.")), meanings(2, 7).map { part -> part.footnotes.map { part.text.take(it.place).substringAfterLast(" ") } })
+        // Indonesian and the other surahs still have the whole verse
+        assertEquals(1, meanings(2, 7, language = "id").distinct().size)
+        assertEquals(1, meanings(4, 12).distinct().size)
+    }
+
+    /** Through the whole surah, because a sheikh can join the last part of a verse to the next one. */
+    @Test
+    fun thePartsTogetherHaveTheWholeTranslation() = runBlocking {
+        for (language in listOf("en", "id")) for (reciter in reciters) for (surah in 1..114) {
+            val text = testQuranText.surah(reciter.id, surah, language)
+            val phrases = phrases(reciter.id, surah)
+            val whole = text.translation(phrases.first().verses.first..text.verses.lastIndex)
+            val shownNotes = mutableSetOf<Int>()
+            var start = 0
+            var end = 0
+            for (phrase in phrases) {
+                val part = text.meaning(phrase)
+                val name = "$language ${reciter.id} $surah:${phrase.verses}: ${part.text}"
+                // He can repeat some words, but never goes back further than the part before
+                start = whole.text.indexOf(part.text, start)
+                assertTrue("$name isn't in the translation", part.text.isNotBlank() && start >= 0)
+                // Only the space between two parts may be left out
+                assertTrue("$name leaves out words before it", start <= end + 1)
+                end = maxOf(end, start + part.text.length)
+                for (footnote in part.footnotes) {
+                    assertEquals(name, text.translation(phrase.verses).footnotes[footnote.number - 1].text, footnote.text)
+                    shownNotes += start + footnote.place
+                }
+                assertTrue(name, text.recited(phrase, 0f) >= 0f && text.recited(phrase, 1f) <= 1f)
+            }
+            assertEquals("$language ${reciter.id} $surah", whole.text.length, end)
+            assertEquals("$language ${reciter.id} $surah", whole.footnotes.map { it.place }, shownNotes.toList())
+        }
+    }
+
     private companion object {
         val testReciter = reciters.first().id
     }

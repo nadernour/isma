@@ -49,12 +49,13 @@ import app.isma.data.SurahText
 import app.isma.data.reciters
 import app.isma.data.surahs
 import app.isma.playback.PlayerState
+import app.isma.ui.ARABIC_TEXT_TAG
 import app.isma.ui.AboutScreen
 import app.isma.ui.IsmaTheme
+import app.isma.ui.MEANING_TEXT_TAG
 import app.isma.ui.PracticeScreen
 import app.isma.ui.PracticeUiState
 import app.isma.ui.QURAN_AREA_TAG
-import app.isma.ui.QURAN_TEXT_TAG
 import app.isma.ui.SurahListScreen
 import app.isma.ui.SurahListUiState
 import app.isma.ui.SurahUiState
@@ -197,7 +198,7 @@ class ScreenLayoutTest {
         val area = compose.onNode(hasTestTag(QURAN_AREA_TAG), useUnmergedTree = true).fetchSemanticsNode()
         val room = area.size.height / density.density
         assertTrue(room >= minRoom, "$look: the verse has only $room dp")
-        val text = compose.onNode(hasTestTag(QURAN_TEXT_TAG), useUnmergedTree = true).fetchSemanticsNode()
+        val text = compose.onNode(hasTestTag(ARABIC_TEXT_TAG), useUnmergedTree = true).fetchSemanticsNode()
         assertTrue(text.size.height > 0 && text.size.height <= area.size.height, "$look: the verse doesn't fit")
     }
 
@@ -362,7 +363,7 @@ class ScreenLayoutTest {
         .toMap()
 
     private fun isQuran(node: SemanticsNode) =
-        node.config.getOrNull(SemanticsProperties.TestTag) == QURAN_TEXT_TAG
+        node.config.getOrNull(SemanticsProperties.TestTag) in listOf(ARABIC_TEXT_TAG, MEANING_TEXT_TAG)
 
     private fun nodes(): List<SemanticsNode> =
         compose.onAllNodes(hasText("", substring = true) or hasScrollAction() or isNamed, useUnmergedTree = true)

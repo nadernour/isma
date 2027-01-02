@@ -5,6 +5,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.DeviceConfigurationOverride
 import androidx.compose.ui.test.FontScale
 import androidx.compose.ui.test.ForcedSize
@@ -17,6 +18,7 @@ import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.then
+import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.intl.LocaleList
 import androidx.compose.ui.text.rememberTextMeasurer
@@ -32,14 +34,15 @@ import app.isma.data.Surah
 import app.isma.data.SurahText
 import app.isma.data.reciters
 import app.isma.playback.PlayerState
+import app.isma.ui.ARABIC_TEXT_TAG
 import app.isma.ui.ArabicStyle
 import app.isma.ui.IsmaTheme
+import app.isma.ui.MEANING_TEXT_TAG
 import app.isma.ui.PracticeScreen
 import app.isma.ui.PracticeUiState
 import app.isma.ui.QURAN_AREA_TAG
-import app.isma.ui.QURAN_TEXT_TAG
 import app.isma.ui.SmallestArabic
-import app.isma.ui.withStopMarksBesideTheirWords
+import app.isma.ui.arabicAsDrawn
 import java.io.File
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -114,7 +117,7 @@ class TextFitTest {
         }
         // The switch has two buttons, the player three, and there are two boxes and the way back
         assertEquals(setOf(8), buttons.toSet())
-        if (language == "ar") checkThatAllFit(phrases)
+        checkThatAllFit(phrases)
     }
 
     /** A phone that is held sideways has lower bars. */
@@ -156,11 +159,15 @@ class TextFitTest {
     /** Returns the number of buttons that are completely on the screen, and don't touch the text. */
     private fun checkScreen(name: String): Int {
         val screen = compose.onAllNodes(isRoot()).onLast().fetchSemanticsNode().boundsInRoot
-        val text = compose.onNode(hasTestTag(QURAN_TEXT_TAG)).fetchSemanticsNode()
+        val arabic = compose.onNode(hasTestTag(ARABIC_TEXT_TAG)).fetchSemanticsNode()
+        val meaning = compose.onAllNodes(hasTestTag(MEANING_TEXT_TAG)).fetchSemanticsNodes().firstOrNull()
         val area = compose.onNode(hasTestTag(QURAN_AREA_TAG)).fetchSemanticsNode()
-        assertTrue(text.size.height <= area.size.height, "$name is higher than its place")
+        val layouts = mutableListOf<TextLayoutResult>()
+        assertTrue(arabic.config[SemanticsActions.GetTextLayoutResult].action?.invoke(layouts) == true)
+        assertTrue(!layouts.single().hasVisualOverflow, "The Arabic text of $name is cut off")
+        assertTrue(arabic.size.height + (meaning?.size?.height ?: 0) <= area.size.height, "$name is higher than its place")
         assertTrue(area.size.height > with(density) { 100.dp.toPx() }, "$name has no room")
-        val isButton = hasClickAction() and !hasAnyAncestor(hasTestTag(QURAN_TEXT_TAG)) // Not the numbers of footnotes
+        val isButton = hasClickAction() and !hasAnyAncestor(hasTestTag(MEANING_TEXT_TAG)) // Not the numbers of footnotes
         return compose.onAllNodes(isButton).fetchSemanticsNodes().count { button ->
             val place = button.boundsInRoot
             assertTrue(place.height >= with(density) { 40.dp.toPx() }, "A button is cut off at $name")
@@ -174,7 +181,7 @@ class TextFitTest {
         val area = compose.onNode(hasTestTag(QURAN_AREA_TAG)).fetchSemanticsNode().size
         val style = ArabicStyle.copy(fontSize = with(density) { SmallestArabic.toSp() })
         val tooLong = phrases.filter { phrase ->
-            val layout = measurer.measure(withStopMarksBesideTheirWords(phrase.arabic), style, constraints = Constraints(maxWidth = area.width))
+            val layout = measurer.measure(arabicAsDrawn(phrase.arabic), style, constraints = Constraints(maxWidth = area.width))
             layout.size.height > area.height || layout.hasVisualOverflow
         }
         assertEquals(emptyList(), tooLong.map { "${it.phrase.id} ${it.phrase.verses}" })

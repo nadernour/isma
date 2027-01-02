@@ -1,3 +1,3 @@
 <resources>
-    <bool name="shows_arabic">false</bool>
+    <bool name="shows_meaning">true</bool>
 </resources>

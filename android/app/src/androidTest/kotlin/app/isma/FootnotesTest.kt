@@ -25,7 +25,7 @@ import androidx.test.espresso.Espresso
 import app.isma.data.Phrase
 import app.isma.playback.PlayerState
 import app.isma.ui.IsmaTheme
-import app.isma.ui.QURAN_TEXT_TAG
+import app.isma.ui.MEANING_TEXT_TAG
 import app.isma.ui.QuranTextView
 import java.io.File
 import kotlin.test.Test
@@ -39,8 +39,8 @@ class FootnotesTest {
 
     private var player by mutableStateOf(at(verse = 3))
 
-    private val verse = compose.onNodeWithTag(QURAN_TEXT_TAG)
-    private val numbers = compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag(QURAN_TEXT_TAG)))
+    private val verse = compose.onNodeWithTag(MEANING_TEXT_TAG)
+    private val numbers = compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag(MEANING_TEXT_TAG)))
     private val firstNote = compose.onNodeWithText("At its proper times and according to its specified conditions.")
     private val secondNote = compose.onNodeWithText("It is to be noted", substring = true)
 

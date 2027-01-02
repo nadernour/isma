@@ -13,7 +13,7 @@ import androidx.compose.ui.test.swipeUp
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso
 import androidx.test.platform.app.InstrumentationRegistry
-import app.isma.ui.QURAN_TEXT_TAG
+import app.isma.ui.MEANING_TEXT_TAG
 import java.util.Locale
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
@@ -116,7 +116,7 @@ class ScreenshotsTest {
                     steps.press(R.string.next_phrase)
                     steps.waitForText(R.string.verse, verse)
                 }
-                compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag(QURAN_TEXT_TAG))).onFirst().performClick()
+                compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag(MEANING_TEXT_TAG))).onFirst().performClick()
                 takePicture("$name-10-footnote")
                 Espresso.pressBack()
                 compose.waitForIdle()
