@@ -69,9 +69,31 @@ When [recitation/](../recitation/README.md) has published his sound:
 1. Copy `download_bytes_RECITER.xml` into `app/src/main/res/values`.
 2. Add his name to all three `strings.xml` files.
 3. Add him to the list in `data/Reciter.kt`. A test checks that the words of all his phrases are in `app/src/main/assets/words`.
-4. Run the tests. `TranslationPartsTest` lists the places where only he stops. Add them to `english-parts.txt` and `indonesian-parts.txt` in `app/src/main/assets/quran`. The English one says how.
+4. Run the tests. `TranslationPartsTest` lists the places where only he stops. [Match them](#matching-a-translation) in every language.
 
 With more than one reciter, his name at the top of the list becomes a button to choose another. The app remembers the choice. There is one place in the whole Quran, so another reciter goes on with the same verse.
+
+## Adding a translation
+
+Choose one that scholars trust, whose owner allows its use in an app, and don't change its words. Those of [QuranEnc](https://quranenc.com) fit both. Ask someone who knows the language to check the result.
+
+1. Put it in `app/src/main/assets/quran/LANGUAGE.txt`, like `english.txt`: first lines with `#` that name its source and version, then lines with the surah, the verse and the text. The first line of a verse is its text, and the others are its footnotes.
+2. Make `LANGUAGE-parts.txt` beside it with only its first lines, like those of `indonesian-parts.txt`, and with the same version.
+3. In the code, add the language to `AppLanguage.kt`, to `localeFilters` in `app/build.gradle.kts`, and to `translationName` and `readTranslation` in `QuranText.kt`. Its footnotes need a small class in `Translation.kt`. Translate `strings.xml` and `surahs.xml`.
+4. In the tests, search for `"id"` and add the new language there too. In `TranslationPartsTest`, no surah is done yet. Run the tests. The app works now, and shows the meaning of whole verses.
+5. [Match it](#matching-a-translation), so that the app shows only the meaning of what is recited. This can also come in a later version.
+
+## Matching a translation
+
+`LANGUAGE-parts.txt` says where the translation of a verse can be split. `english-parts.txt` explains its lines and the rules. A new translation has about 6,800 places to match, and a new reciter only adds a few to each. Run everything from this folder; `LANGUAGE` is a name like `indonesian`:
+
+1. `python3 tools/translation_parts.py sheets LANGUAGE` writes worksheets with the places that are missing into `build/matching/LANGUAGE`. Every one is there twice, like `1a` and `1b`.
+2. Two people or AI agents match each worksheet, without seeing each other's answers. All they need is in the folder, and `task.md` explains it. For an agent, this is enough: "Your folder is FOLDER. Read task.md there and do what it says, working only in that folder." A worksheet takes an agent a few minutes.
+3. Read their reports. They name the doubtful places, and sometimes a mistake in the text.
+4. `python3 tools/translation_parts.py compare LANGUAGE` shows where the two differ. Decide by the rules, and correct the wrong answer in its folder, until nothing differs. Two agents can make the same mistake, so this doesn't replace step 7.
+5. `python3 tools/translation_parts.py merge LANGUAGE` puts the answers into the list.
+6. `python3 tools/translation_parts.py negations LANGUAGE` shows parts that may have lost their "not", like "or backbite each other". Where that is true, write `-` and the reason in the list instead of the first words. Some will be fine. Write the words for "not" of a new language in the script first.
+7. Take the surahs out of `notDoneYet` in `TranslationPartsTest`, and run the tests. Then listen to some surahs in the app, with someone who knows the language.
 
 ## Trying new sound before it is published
 

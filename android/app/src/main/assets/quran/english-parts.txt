@@ -10,6 +10,7 @@
 # The rules:
 # - Split only where the English before and after gives the meaning of the Arabic before and after.
 # - Words in [brackets], which the translators added, go with the part that they explain.
+# - A "not" stays with what it is about. "Or backbite each other" alone would say the opposite.
 # - In doubt, don't split, and write down why.
 #
 # TranslationPartsTest lists the places that are missing. A surah without lines isn't done yet, and shows whole verses.
@@ -166,7 +167,7 @@
 2|83|18|and establish prayer
 2|83|22|Then you turned
 2|84|3|[saying], "Do not
-2|84|6|or evict one
+2|84|6|-|its "not" is in the part before
 2|84|11|Then you acknowledged
 2|85|5|and evicting a
 2|85|7|of your people
@@ -752,3 +753,6032 @@
 2|286|37|-|no English words of its own
 2|286|38|And pardon us;
 2|286|43|You are our
+3|3|8|And He revealed
+3|4|4|And He revealed
+3|4|6|Indeed, those who
+3|4|14|and Allāh is
+3|6|7|There is no
+3|7|13|As for those
+3|7|26|And no one knows
+3|7|31|But those firm
+3|7|37|All [of it]
+3|7|41|And no one will
+3|8|12|Indeed, You are
+3|9|8|Indeed, Allāh does
+3|10|12|And it is
+3|11|6|They denied Our
+3|11|11|And Allāh is
+3|12|7|and wretched is
+3|13|7|one fighting in
+3|13|18|But Allāh supports
+3|13|23|Indeed in that
+3|14|16|That is the
+3|14|20|but Allāh has
+3|15|5|For those who
+3|15|14|wherein they abide
+3|15|16|and purified spouses
+3|15|18|and approval from
+3|15|21|And Allāh is
+3|18|12|There is no
+3|19|5|And those who
+3|19|18|And whoever disbelieves
+3|20|8|And say to
+3|20|14|And if they
+3|20|18|but if they
+3|20|23|And Allāh is
+3|21|9|and kill those
+3|21|10|those who order
+3|21|15|give them tidings
+3|23|14|then a party
+3|24|9|and [because] they
+3|24|10|in their religion
+3|26|8|and You take
+3|26|12|You honor whom
+3|26|15|and You humble
+3|26|18|In Your hand
+3|26|20|Indeed, You are
+3|27|8|and You bring the living
+3|27|12|and You bring the dead
+3|27|16|And You give
+3|28|8|And whoever [of
+3|28|21|And Allāh warns
+3|28|24|and to Allāh
+3|29|10|And He knows
+3|29|17|And Allāh is
+3|30|9|and what it
+3|30|20|And Allāh warns
+3|30|23|and Allāh is
+3|31|11|And Allāh is
+3|32|4|But if you
+3|34|4|And Allāh is
+3|35|12|so accept this
+3|35|14|Indeed, You are
+3|36|7|And Allāh was
+3|36|11|and the male
+3|36|14|"And I have
+3|36|17|and I seek
+3|37|7|and put her
+3|37|9|Every time Zechariah
+3|37|17|He said, "O
+3|37|22|She said, "It
+3|37|27|Indeed, Allāh provides
+3|38|4|saying, "My Lord,
+3|38|12|Indeed, You are
+3|39|7|"Indeed, Allāh gives
+3|39|10|of John,
+3|39|11|confirming
+3|39|12|a word
+3|39|13|from Allāh
+3|39|15|and [who will
+3|39|16|abstaining [from women],
+3|40|11|He [the angel]
+3|41|5|He said, "Your
+3|41|14|And remember your
+3|44|6|And you were
+3|44|15|Nor were you
+3|45|4|indeed Allāh gives
+3|45|9|whose name will
+3|45|14|distinguished
+3|45|15|in this world
+3|45|18|and among those
+3|47|9|[The angel] said,
+3|47|15|When He decrees
+3|49|10|in that I design
+3|49|13|from clay
+3|49|15|[that which is]
+3|49|17|then I breathe
+3|49|23|And I cure
+3|49|30|And I inform
+3|49|37|Indeed in that
+3|50|12|And I have
+3|51|5|That is the
+3|52|10|The disciples said,
+3|54|3|And Allāh is
+3|55|8|and purify [i.e.,
+3|55|12|and make those
+3|55|18|until the Day
+3|55|21|Then to Me
+3|55|24|and I will
+3|55|26|concerning that in
+3|57|7|and Allāh does
+3|61|9|say, "Come,
+3|61|11|let us call
+3|61|14|our women
+3|61|15|and your women,
+3|61|16|ourselves and yourselves,
+3|61|18|then supplicate earnestly
+3|61|20|and invoke the
+3|62|5|And there is
+3|62|10|And indeed, Allāh
+3|64|9|that we will
+3|64|13|and not associate
+3|64|17|and not take
+3|64|25|But if they
+3|65|2|why do you
+3|65|6|while the Torah
+3|65|10|until after him?
+3|65|13|Then will you
+3|66|2|who have argued
+3|66|7|but why do
+3|66|14|And Allāh knows,
+3|67|6|but he was
+3|67|10|And he was
+3|68|10|And Allāh is
+3|69|7|But they do
+3|72|11|at the beginning
+3|72|13|and reject it
+3|72|15|that perhaps they
+3|73|11|[Do you fear]
+3|73|13|-|other word order
+3|73|17|or that they
+3|73|21|Say, "Indeed, [all]
+3|73|29|And Allāh is
+3|74|4|And Allāh is
+3|75|9|And among them
+3|75|17|unless you are
+3|75|22|That is because
+3|76|1|whoever fulfills his
+3|77|8|will have no
+3|77|9|-|no English words of its own
+3|77|14|and Allāh will
+3|77|17|-|its "not" is in the part before
+3|77|22|nor will He
+3|78|6|so you may
+3|78|9|but it is not from the
+3|78|13|And they say,
+3|78|18|but it is not from Allāh.
+3|78|23|And they speak
+3|78|27|while they know.
+3|79|9|and then he
+3|79|14|to me rather
+3|79|18|but [instead, he
+3|79|19|"Be pious scholars
+3|79|21|because of what you have taught
+3|80|7|Would he order
+3|81|10|and then there
+3|81|12|a messenger
+3|81|13|confirming what is
+3|81|16|you [must] believe
+3|81|19|[Allāh] said, "Have
+3|81|25|They said, "We
+3|81|27|He said, "Then
+3|83|4|while to Him
+3|84|6|and what was
+3|84|10|Ishmael,
+3|84|11|Isaac, Jacob,
+3|84|13|and the Descendants
+3|84|14|and in what was given
+3|84|18|and to the prophets
+3|84|21|We make no
+3|84|26|and we are
+3|86|7|and had witnessed
+3|86|11|and clear signs
+3|86|13|And Allāh does
+3|90|8|never will their
+3|90|11|and they are
+3|91|16|For those there
+3|92|7|And whatever you
+3|93|17|Say, [O Muḥammad],
+3|95|3|So follow the
+3|95|7|and he was
+3|97|5|And whoever enters
+3|97|9|And [due] to
+3|97|18|But whoever disbelieves
+3|99|14|And Allāh is
+3|101|9|And whoever holds
+3|103|6|And remember the
+3|103|16|and you became,
+3|103|19|And you were
+3|103|27|Thus does Allāh
+3|104|11|and those will
+3|105|10|And those will
+3|106|5|As for those
+3|107|7|They will abide
+3|108|6|and Allāh wants
+3|109|7|And to Allāh will
+3|110|12|If only the
+3|110|19|Among them are
+3|111|4|And if they
+3|112|6|except for a
+3|112|13|And they have
+3|112|17|and have been
+3|112|20|That is because they disbelieved
+3|112|30|That is because they disobeyed
+3|113|2|among the People
+3|114|12|And those are
+3|115|6|And Allāh is
+3|116|12|and those are
+3|116|15|they will abide
+3|117|11|which strikes
+3|117|12|the harvest of
+3|117|14|who have wronged
+3|117|17|And Allāh has
+3|118|8|for they will
+3|118|11|They wish you
+3|118|14|Hatred has already
+3|118|19|and what their
+3|118|23|We have certainly
+3|119|5|while you believe
+3|119|8|And when they
+3|119|12|But when they
+3|119|19|Say, "Die in
+3|119|22|Indeed, Allāh is
+3|120|9|And if you
+3|120|16|Indeed, Allāh is
+3|121|8|and Allāh is
+3|122|8|and upon Allāh
+3|123|6|Then fear Allāh;
+3|125|1|if you remain
+3|125|4|and they [i.e.,
+3|125|8|your Lord will
+3|125|10|with five thousand
+3|125|12|angels having marks
+3|126|8|thereby.
+3|126|9|And victory is
+3|129|7|He forgives whom
+3|129|13|And Allāh is
+3|130|8|but fear Allāh
+3|134|10|and Allāh loves
+3|135|7|remember Allāh
+3|135|9|and seek forgiveness
+3|135|11|and who can
+3|135|16|and [who] do
+3|136|12|and excellent is
+3|140|8|And these days
+3|140|20|and Allāh does
+3|144|9|So if he
+3|144|16|And he who
+3|144|24|but Allāh will
+3|145|10|And whoever desires
+3|145|16|and whoever desires
+3|145|22|And We will
+3|146|7|But they never
+3|146|9|due to what
+3|146|14|nor did they
+3|146|18|And Allāh loves
+3|147|13|and plant firmly
+3|147|15|and give us
+3|148|7|And Allāh loves
+3|149|7|they will turn
+3|149|8|on your heels,
+3|151|14|And their refuge
+3|151|16|and wretched is
+3|152|7|until [the time]
+3|152|13|and disobeyed
+3|152|14|after He had
+3|152|20|Among you are
+3|152|28|Then He turned
+3|152|35|and Allāh is
+3|153|10|So Allāh repaid
+3|153|11|with distress upon
+3|153|13|so you would
+3|153|21|And Allāh is
+3|154|8|overcoming a faction
+3|154|11|while another faction
+3|154|15|thinking of Allāh
+3|154|19|the thought of
+3|154|21|saying, "Is there
+3|154|28|Say, "Indeed, the
+3|154|33|They conceal within
+3|154|40|They say, "If
+3|154|50|Say, "Even if
+3|154|62|[It was] so
+3|154|71|And Allāh is
+3|155|7|it was Satan
+3|155|13|But Allāh has
+3|155|17|Indeed, Allāh is
+3|156|7|and said about
+3|156|9|when they traveled
+3|156|13|or went out
+3|156|16|"If they had
+3|156|23|so Allāh makes
+3|156|26|a regret within
+3|156|29|And it is
+3|156|32|and Allāh is
+3|159|6|And if you
+3|159|14|So pardon them
+3|159|21|And when you
+3|159|26|Indeed, Allāh loves
+3|160|6|but if He
+3|160|14|And upon Allāh
+3|161|5|And whoever betrays,
+3|161|12|Then will every
+3|162|11|And wretched is
+3|163|4|and Allāh is
+3|164|11|reciting to them
+3|164|14|and purifying them
+3|164|15|and teaching them
+3|164|18|although they had
+3|165|9|Say, "It is
+3|165|14|Indeed, Allāh is
+3|167|3|For it was
+3|167|12|They said, "If
+3|167|17|They were nearer
+3|167|23|saying with their
+3|167|29|And Allāh is
+3|168|8|Say, "Then prevent
+3|169|8|Rather, they are
+3|170|6|and they receive
+3|170|13|that there will
+3|172|9|For those who
+3|174|11|and Allāh is
+3|176|6|Indeed, they will
+3|176|11|Allāh intends that
+3|176|19|and for them
+3|178|9|We only extend
+3|178|14|and for them
+3|179|14|Nor would Allāh
+3|179|27|so believe in
+3|179|30|And if you
+3|180|12|Rather, it is
+3|180|16|Their necks will
+3|180|22|And to Allāh
+3|180|26|And Allāh, of
+3|181|11|We will record
+3|183|14|Say, "There have
+3|185|4|and you will
+3|185|9|So he who
+3|185|17|And what is
+3|186|4|And you will
+3|186|11|and from those
+3|186|16|But if you
+3|187|9|and not conceal
+3|187|11|But they threw
+3|187|14|and exchanged it
+3|187|18|And wretched is
+3|188|6|and like to
+3|188|12|never think them
+3|188|14|[to be] in
+3|188|17|and for them
+3|189|4|and Allāh is
+3|191|7|and give thought
+3|191|12|[saying], "Our Lord,
+3|191|17|exalted are You
+3|192|7|and for the
+3|193|10|Our Lord, so
+3|194|10|Indeed, You do
+3|195|13|you are of
+3|195|16|So those who
+3|195|24|or fought or
+3|195|26|I will surely remove
+3|195|29|and I will
+3|195|30|to gardens
+3|195|31|beneath which rivers
+3|195|39|and Allāh has
+3|197|5|and wretched is
+3|198|16|And that which
+3|199|13|[being] humbly submissive
+3|199|15|They do not
+3|199|21|Those will have
+3|199|26|Indeed, Allāh is
+3|200|6|and fear Allāh
+4|1|9|and created from
+4|1|12|and dispersed from
+4|1|17|And fear Allāh,
+4|1|23|Indeed Allāh is
+4|2|12|Indeed, that is
+4|3|15|But if you
+4|3|24|That is more
+4|4|4|But if they
+4|6|10|release their property to them.
+4|6|13|And do not
+4|6|19|And whoever, [when
+4|6|23|and whoever is
+4|6|28|Then when you
+4|6|34|And sufficient is
+4|7|6|and for women
+4|7|12|be it little
+4|7|17|an obligatory share.
+4|11|4|for the male,
+4|11|8|But if there
+4|11|17|And if there
+4|11|22|And for one's
+4|11|33|But if he
+4|11|42|And if he
+4|11|48|after any bequest
+4|11|55|Your parents or
+4|11|63|[These shares are]
+4|11|66|Indeed, Allāh is
+4|12|10|But if they have
+4|12|18|after any bequest they
+4|12|25|And for them
+4|12|34|But if you leave
+4|12|42|after any bequest you
+4|12|49|And if a man
+4|12|64|But if they are
+4|12|73|after any bequest which
+4|12|82|[This is] an ordinance
+4|12|85|and Allāh is Knowing
+4|13|3|and whoever obeys
+4|13|15|and that is
+4|15|9|And if they
+4|16|4|But if they
+4|16|9|Indeed, Allāh is
+4|17|8|and then repent
+4|17|12|It is those
+4|17|16|and Allāh is
+4|18|5|up until, when
+4|18|14|-|its "not" is in the part before
+4|18|19|For them We
+4|19|10|And do not
+4|19|21|And live with
+4|19|23|For if you
+4|20|13|Would you take
+4|22|11|Indeed, it was
+4|23|7|your brother's daughters,
+4|23|9|your sister's daughters,
+4|23|11|your [milk] mothers
+4|23|12|who nursed you,
+4|23|14|your sisters through
+4|23|17|your wives' mothers,
+4|23|19|and your step-daughters
+4|23|20|under your guardianship
+4|23|23|[born] of your
+4|23|25|unto whom you
+4|23|28|But if you
+4|23|33|there is no
+4|23|36|And [also prohibited
+4|23|41|and that you
+4|23|49|Indeed, Allāh is
+4|24|7|[This is] the
+4|24|10|And lawful to
+4|24|21|So for whatever
+4|24|28|And there is
+4|24|37|Indeed, Allāh is
+4|25|16|And Allāh is most
+4|25|19|You [believers] are
+4|25|22|So marry them
+4|25|28|[They should be]
+4|25|29|neither [of] those
+4|25|31|nor those who
+4|25|34|But once they
+4|25|46|This [allowance] is
+4|25|51|but to be
+4|25|55|And Allāh is Forgiving
+4|26|11|And Allāh is
+4|28|5|and mankind was
+4|29|3|do not consume
+4|29|8|but only [in
+4|29|12|by mutual consent.
+4|29|15|And do not
+4|29|18|Indeed, Allāh is
+4|30|8|And that, for
+4|32|9|For men is
+4|32|17|And ask Allāh
+4|32|21|Indeed Allāh is
+4|33|7|And to those
+4|33|12|Indeed Allāh is
+4|34|14|So righteous women
+4|34|21|But those [wives]
+4|34|29|But if they
+4|34|35|Indeed, Allāh is
+4|35|4|send an arbitrator
+4|35|11|If they both
+4|35|17|Indeed, Allāh is
+4|36|6|and to parents
+4|36|8|and to relatives,
+4|36|12|the near neighbor,
+4|36|15|the neighbor farther
+4|36|17|the companion at
+4|36|19|the traveler, and
+4|36|24|Indeed, Allāh does
+4|37|11|and We have
+4|38|11|And he to
+4|39|11|And Allāh is
+4|40|6|while if there
+4|43|3|do not approach
+4|43|12|-|its "not" is in the part before
+4|43|17|until you have
+4|43|19|And if you
+4|43|31|or you have
+4|43|33|-|other word order
+4|43|34|and find no
+4|43|36|-|other word order
+4|43|37|then seek
+4|43|38|clean earth and
+4|43|43|Indeed, Allāh is
+4|45|3|and sufficient is Allāh as an
+4|46|19|And if they
+4|46|30|But Allāh has
+4|46|34|so they believe
+4|47|10|before We obliterate
+4|47|15|and turn them
+4|47|18|or curse them
+4|47|20|as We cursed
+4|47|24|And ever is
+4|48|13|And he who
+4|49|6|Rather, Allāh purifies
+4|50|6|and sufficient is
+4|51|11|and say about
+4|51|14|"These are better
+4|52|4|and he whom
+4|54|9|But We had
+4|54|15|and conferred upon
+4|55|8|And sufficient is
+4|56|7|Every time their
+4|56|15|Indeed, Allāh is
+4|57|13|For them therein
+4|57|17|and We will
+4|58|15|Excellent is that
+4|58|20|Indeed, Allāh is
+4|59|10|And if you
+4|59|24|That is the
+4|60|14|They wish
+4|60|15|to refer legislation
+4|60|17|to ṭāghūt,
+4|60|19|while they were
+4|60|24|and Satan wishes
+4|62|7|and then they
+4|62|11|"We intended nothing
+4|64|8|And if, when
+4|65|9|and then find
+4|65|15|from what you
+4|65|17|and submit in
+4|66|16|But if they
+4|69|15|And excellent are
+4|70|4|and sufficient is
+4|72|4|and if disaster
+4|74|9|And he who
+4|75|12|who say, "Our
+4|75|15|take us out
+4|75|19|of oppressive people
+4|75|21|and appoint for us from Yourself a protector
+4|76|6|and those who
+4|76|12|So fight against
+4|76|15|Indeed, the plot
+4|77|12|But then when
+4|77|16|at once a
+4|77|19|feared men
+4|77|21|as they fear
+4|77|23|or with [even]
+4|77|26|They said, "Our
+4|77|37|Say, "The enjoyment
+4|77|41|and the Hereafter
+4|77|45|And injustice will
+4|78|9|But if good
+4|78|17|and if evil
+4|78|24|Say, "All [things]
+4|78|29|So what is
+4|79|6|but what comes
+4|79|12|And We have
+4|79|15|and sufficient is
+4|80|6|but those who
+4|81|6|a group of
+4|81|12|But Allāh records
+4|81|16|So leave them
+4|81|21|And sufficient is
+4|82|3|If it had
+4|83|8|-|other word order
+4|83|9|But if they
+4|83|21|And if not
+4|84|8|And encourage the
+4|84|10|that perhaps Allāh
+4|84|17|And Allāh is
+4|85|8|and whoever intercedes
+4|85|16|And ever is
+4|86|8|Indeed Allāh is
+4|87|5|He will surely
+4|87|12|And who is
+4|88|9|Do you wish
+4|88|15|And he whom
+4|89|7|So do not
+4|89|16|But if they
+4|89|22|and take not
+4|90|17|And if Allāh
+4|90|23|So if they
+4|91|14|So if they
+4|91|26|And those
+4|92|8|And whoever kills
+4|92|12|then the freeing
+4|92|15|and a compensation
+4|92|22|But if he
+4|92|33|and if he
+4|92|47|And whoever does
+4|92|56|And Allāh is
+4|93|8|and Allāh has
+4|93|12|and has prepared
+4|94|8|investigate;
+4|94|9|and do not
+4|94|17|aspiring for the
+4|94|21|for with Allāh
+4|94|25|You [yourselves] were
+4|94|33|Indeed Allāh is
+4|95|14|Allāh has preferred the mujāhideen through
+4|95|22|And to all
+4|95|26|But Allāh has
+4|96|4|And Allāh is
+4|97|6|[the angels] will say, "In
+4|97|9|They will say,
+4|97|14|They [the angels]
+4|97|22|For those, their
+4|97|25|and evil it
+4|99|6|and Allāh is
+4|100|11|And whoever leaves
+4|100|27|And Allāh is
+4|101|17|Indeed, the disbelievers
+4|102|10|and let them carry
+4|102|12|And when they
+4|102|14|let them be
+4|102|17|and have the
+4|102|24|taking precaution and
+4|102|27|Those who disbelieve
+4|102|39|But there is
+4|102|54|but take precaution.
+4|102|56|Indeed, Allāh has
+4|103|9|But when you
+4|103|13|Indeed, prayer has
+4|104|5|If you should
+4|104|12|but you expect
+4|104|18|And Allāh is
+4|105|11|And do not
+4|106|2|Indeed, Allāh is
+4|107|6|Indeed, Allāh loves
+4|108|16|And ever is
+4|109|7|but who will
+4|109|13|or who will
+4|111|7|And Allāh is
+4|113|10|But they do
+4|113|14|and they will
+4|113|18|And Allāh has
+4|113|28|And ever has
+4|114|16|And whoever does
+4|115|13|We will give
+4|115|18|and evil it
+4|116|13|And he who
+4|118|2|For he had
+4|119|10|And whoever takes
+4|120|2|But Satan does
+4|122|13|[It is] the
+4|122|16|and who is
+4|123|6|Whoever does a
+4|125|13|And Allāh took
+4|126|7|And ever is
+4|127|3|Say, "Allāh gives
+4|127|7|and [about] what
+4|127|15|to whom you
+4|127|21|and [yet] you
+4|127|22|to marry them
+4|127|24|and concerning the
+4|127|31|And whatever you
+4|128|15|and settlement is
+4|128|17|And present in
+4|128|20|But if you
+4|129|8|So do not
+4|129|14|And if you
+4|130|7|And ever is
+4|131|7|And We have
+4|131|18|But if you
+4|131|28|And ever is
+4|132|7|And sufficient is
+4|133|7|And ever is
+4|134|10|And ever is
+4|135|3|be persistently standing
+4|135|11|or parents and
+4|135|14|Whether one is
+4|135|22|So follow not
+4|135|27|And if you
+4|136|3|believe in Allāh
+4|136|6|and the Book
+4|136|16|And whoever disbelieves
+4|137|7|then disbelieved, and
+4|137|9|and then increased
+4|137|12|never will Allāh
+4|137|17|nor will He
+4|139|7|Do they seek
+4|140|14|so do not
+4|140|17|until they enter
+4|140|22|Indeed, you would
+4|140|25|Indeed, Allāh will
+4|141|9|they say, "Were
+4|141|13|But if the
+4|141|18|"Did we not
+4|141|24|Allāh will judge
+4|141|29|and never will
+4|142|6|And when they
+4|142|12|showing [themselves to]
+4|142|14|and not remembering
+4|143|9|And whoever Allāh
+4|144|10|Do you wish
+4|146|9|for those will
+4|146|12|And Allāh is
+4|147|7|And ever is
+4|148|10|And ever is
+4|150|11|and say,
+4|150|12|"We believe in
+4|150|14|and disbelieve in
+4|150|16|and wish to adopt
+4|151|4|And We have
+4|152|13|And ever is
+4|153|9|But they had
+4|153|15|and said, "Show
+4|153|19|so the thunderbolt
+4|153|22|Then they took
+4|153|33|And We gave
+4|154|4|and We said to them, "Enter
+4|154|9|and We said to them, "Do
+4|155|6|and their killing
+4|155|10|and their saying,
+4|155|13|Rather, Allāh has
+4|157|16|And indeed, those
+4|157|23|They have no
+4|157|31|And they did not kill him, for
+4|158|4|And ever is
+4|159|9|And on the
+4|161|9|And We have
+4|162|14|And the establishers
+4|162|16|and the givers
+4|162|17|of zakāh
+4|162|18|and the believers in
+4|163|10|And We revealed
+4|163|11|to Abraham, Ishmael,
+4|163|17|Jesus,
+4|163|18|Job, Jonah, Aaron,
+4|163|22|and to David
+4|164|10|And Allāh spoke
+4|165|11|And ever is
+4|166|10|And sufficient is
+4|169|6|And that, for
+4|170|11|But if you
+4|170|19|And ever is
+4|171|12|The Messiah, Jesus
+4|171|25|So believe in
+4|171|28|And do not
+4|171|31|desist - it
+4|171|34|Indeed, Allāh is
+4|171|38|Exalted is He
+4|171|43|To Him belongs
+4|171|50|And sufficient is
+4|172|10|And whoever disdains
+4|173|10|But as for
+4|175|6|He will admit
+4|175|10|and bounty
+4|175|11|and guide them
+4|176|6|If a man
+4|176|18|And he inherits
+4|176|25|But if there
+4|176|32|If there are
+4|176|41|Allāh makes clear
+4|176|46|And Allāh is
+5|1|5|Lawful for you
+5|1|18|Indeed, Allāh ordains
+5|2|3|do not violate
+5|2|12|-|its "not" is in the part before
+5|2|14|-|its "not" is in the part before
+5|2|23|But when you
+5|2|26|And do not let
+5|2|37|And cooperate in
+5|2|41|but do not cooperate
+5|2|46|And fear Allāh;
+5|2|48|indeed, Allāh is
+5|3|11|and [those animals]
+5|3|12|or by a violent
+5|3|13|or by a head-long
+5|3|14|or by the goring
+5|3|15|and those from
+5|3|21|and those which
+5|3|28|That is grave
+5|3|30|This day those
+5|3|39|This day I have
+5|3|50|But whoever is
+5|4|4|Say, "Lawful
+5|4|8|and [game caught
+5|4|13|which you train
+5|4|17|So eat of
+5|4|25|and fear Allāh."
+5|4|27|Indeed, Allāh is
+5|5|4|and the food
+5|5|10|and your food
+5|5|13|And [lawful in
+5|5|16|and chaste women
+5|5|23|when you have
+5|5|26|desiring chastity,
+5|5|27|not unlawful sexual
+5|5|29|-|its "not" is in the part before
+5|5|32|And whoever denies
+5|6|7|wash your faces
+5|6|12|and wipe over your heads
+5|6|17|And if you are
+5|6|21|But if you
+5|6|33|or you have contacted
+5|6|35|women and do
+5|6|36|and do not find
+5|6|38|water, then
+5|6|39|then seek clean
+5|6|42|and wipe over your faces
+5|6|46|Allāh does not
+5|6|53|but He intends
+5|6|56|and complete His
+5|6|59|that you may
+5|7|12|and fear Allāh.
+5|7|14|Indeed, Allāh is
+5|8|8|and do not let
+5|8|12|-|its "not" is in the part before
+5|8|15|Be just; that
+5|8|19|And fear Allāh;
+5|8|21|indeed, Allāh is
+5|11|7|when a people
+5|11|14|but He withheld
+5|11|17|and fear Allāh.
+5|11|19|And upon Allāh
+5|12|11|And Allāh said,
+5|12|15|If you establish
+5|12|23|and loan Allāh
+5|12|27|I will surely
+5|12|30|and admit you
+5|12|31|to gardens beneath
+5|12|36|But whoever of
+5|13|4|and made their
+5|13|7|They distort words
+5|13|13|of that of which
+5|13|16|And you will
+5|13|25|But pardon them
+5|13|28|Indeed, Allāh loves
+5|14|7|but they forgot
+5|14|12|So We caused
+5|14|15|and hatred until
+5|14|19|And Allāh is
+5|15|5|making clear to
+5|15|13|and overlooking much.
+5|15|16|There has come
+5|16|8|and brings them
+5|16|14|and guides them
+5|16|15|to a straight
+5|17|10|Say, "Then who
+5|17|28|And to Allāh
+5|17|34|He creates what
+5|17|37|and Allāh is
+5|18|7|Say, "Then
+5|18|11|Rather, you are
+5|18|16|He forgives whom
+5|18|22|And to Allāh
+5|18|28|and to Him
+5|19|5|to make clear
+5|19|7|after a period
+5|19|11|lest you say,
+5|19|13|"There came not
+5|19|19|But there has
+5|19|23|And Allāh is
+5|20|9|when He appointed
+5|20|13|and made you
+5|20|15|and gave you
+5|20|16|that which He
+5|21|8|and do not turn
+5|21|12|and [thus] become
+5|22|6|and indeed, we
+5|22|12|but if they
+5|23|15|And upon Allāh
+5|24|9|so go, you
+5|24|13|Indeed, we are
+5|25|8|so part us
+5|26|4|for forty years
+5|26|6|[in which] they
+5|26|9|So do not
+5|27|16|Said [the latter],
+5|27|18|Said [the former],
+5|28|11|Indeed, I fear
+5|29|10|And that is
+5|31|11|He said,
+5|31|22|And he became
+5|32|7|that whoever kills
+5|32|8|whoever kills a
+5|32|17|it is as if he had slain
+5|32|21|And whoever saves
+5|32|24|he had saved
+5|32|27|And Our messengers
+5|33|6|and strive upon
+5|33|10|is none but
+5|33|12|or crucified or
+5|33|14|or that their
+5|33|20|or that they
+5|33|24|That is for
+5|33|29|and for them
+5|36|12|by which to
+5|36|18|it will not
+5|36|21|and for them
+5|37|9|and for them
+5|38|10|And Allāh is
+5|39|10|Indeed, Allāh is
+5|40|14|and Allāh is
+5|41|16|and from among
+5|41|26|They distort words
+5|41|31|saying, "If
+5|41|40|But he for
+5|41|50|Those are the
+5|41|58|For them in
+5|42|4|So if they
+5|42|11|And if you turn
+5|42|17|And if you judge,
+5|42|22|Indeed, Allāh loves
+5|43|12|but those are
+5|44|6|The prophets who
+5|44|13|as did the
+5|44|15|by that with
+5|44|20|and they were
+5|44|23|So do not
+5|44|32|And whoever does
+5|45|6|an eye for
+5|45|8|a nose for
+5|45|10|an ear for
+5|45|12|a tooth for
+5|45|16|But whoever gives
+5|45|22|And whoever does
+5|46|12|and We gave
+5|46|14|in which was
+5|46|17|and confirming that
+5|47|7|And whoever does
+5|48|12|So judge between
+5|48|14|by what Allāh
+5|48|17|and do not
+5|48|24|To each of
+5|48|29|Had Allāh willed,
+5|48|40|so race to
+5|48|42|To Allāh is
+5|49|9|and beware of
+5|49|10|lest they tempt
+5|49|18|And if they
+5|49|28|And indeed, many
+5|50|3|But who is
+5|51|8|They are [in
+5|51|11|And whoever is
+5|51|16|Indeed, Allāh guides
+5|52|12|But perhaps Allāh
+5|53|11|Their deeds have
+5|54|8|Allāh will bring
+5|54|14|[who are] humble
+5|54|17|strong against the
+5|54|20|they strive
+5|54|21|in the cause
+5|54|24|and do not fear
+5|54|28|That is the
+5|54|34|And Allāh is
+5|57|3|take not those
+5|57|10|among the ones
+5|57|16|nor the disbelievers
+5|57|18|And fear Allāh,
+5|58|7|That is because
+5|59|6|except [for the
+5|59|10|and what was revealed to us
+5|59|13|and what was revealed before
+5|60|9|[It is that
+5|60|20|Those are worse
+5|61|11|And Allāh is
+5|62|9|How wretched is
+5|63|9|How wretched is
+5|64|5|Chained are their
+5|64|10|Rather, both His
+5|64|16|And that which
+5|64|26|And We have
+5|64|33|Every time they
+5|64|39|And they strive
+5|64|43|and Allāh does
+5|66|10|they would have
+5|66|13|and from beneath
+5|66|16|Among them are
+5|66|19|but many of
+5|67|8|and if you
+5|67|14|And Allāh will
+5|67|18|Indeed, Allāh does
+5|68|15|And that which
+5|68|25|So do not
+5|69|7|those [among them]
+5|69|12|and did righteousness
+5|69|14|no fear will
+5|69|17|nor will they
+5|70|5|and had sent
+5|70|8|Whenever there came
+5|71|15|And Allāh is
+5|72|10|while the Messiah
+5|72|18|Indeed, he who
+5|72|29|And there are
+5|73|8|And there is
+5|73|14|And if they
+5|74|5|And Allāh is
+5|75|16|Look how We
+5|76|12|while it is
+5|77|9|and do not
+5|77|17|and misled many
+5|77|19|and have strayed
+5|78|12|That was because
+5|79|6|How wretched was
+5|80|6|How wretched is
+5|81|11|but many of
+5|82|9|and you will
+5|82|18|That is because
+5|83|6|you see their
+5|83|15|They say, "Our
+5|85|11|And that is
+5|87|12|Indeed, Allāh does
+5|88|6|And fear Allāh,
+5|89|11|So its expiation
+5|89|15|from the average
+5|89|25|But whoever cannot
+5|89|31|That is the
+5|89|36|But guard your
+5|89|38|Thus does Allāh
+5|90|12|so avoid it
+5|90|13|that you may
+5|91|11|and to avert
+5|91|17|So will you
+5|92|5|And if you
+5|93|9|if they [now]
+5|93|13|and do righteous deeds,
+5|93|15|and then fear Allāh and believe,
+5|93|17|and believe, and
+5|93|21|and Allāh loves
+5|94|3|Allāh will surely
+5|94|8|that your hands
+5|94|11|that Allāh may
+5|94|16|And whoever transgresses
+5|95|8|And whoever of
+5|95|12|the penalty is
+5|95|18|as judged by
+5|95|20|two just men
+5|95|23|as an offering
+5|95|26|or an expiation:
+5|95|30|or the equivalent
+5|95|37|Allāh has pardoned
+5|95|41|but whoever returns
+5|95|46|And Allāh is
+5|96|8|but forbidden to
+5|96|15|And fear Allāh
+5|97|11|That is so
+5|99|5|And Allāh knows
+5|100|9|So fear Allāh,
+5|101|7|which, if they
+5|101|11|But if you
+5|101|19|Allāh has pardoned
+5|101|22|and Allāh is
+5|103|7|-|its "not" is in the part before
+5|103|11|But those who
+5|103|18|and most of
+5|104|16|Even though their
+5|105|5|Those who have
+5|105|11|To Allāh is
+5|106|11|[that of] two just
+5|106|15|or two others
+5|106|19|if you are
+5|106|27|Detain them after
+5|106|35|"We will not
+5|106|43|and we will
+5|106|47|Indeed, we would
+5|107|6|let two others
+5|107|9|[who are] foremost
+5|107|14|And let them
+5|107|15|by Allāh,
+5|107|16|"Our testimony
+5|107|17|is truer than
+5|107|20|and we have
+5|107|22|Indeed, we would
+5|108|7|or [at least]
+5|108|9|that [other] oaths
+5|108|14|And fear Allāh
+5|108|17|and Allāh does
+5|109|11|Indeed, it is
+5|110|11|when I supported
+5|110|15|and you spoke
+5|110|20|and [remember] when
+5|110|26|and when you designed
+5|110|32|with My permission, then
+5|110|38|and you healed
+5|110|42|and when you brought
+5|110|46|and when I restrained
+5|110|54|and those who
+5|110|58|"This is not
+5|112|15|[Jesus] said,
+5|114|11|to be for us
+5|114|14|for the first
+5|114|18|And provide for
+5|115|5|but whoever disbelieves
+5|115|9|then indeed will
+5|115|11|with a punishment
+5|116|15|He will say,
+5|116|17|It was not
+5|116|26|If I had
+5|116|31|You know what
+5|116|40|Indeed, it is
+5|117|12|And I was
+5|117|18|but when You
+5|117|24|and You are,
+5|118|4|but if You
+5|119|7|For them are
+5|119|16|Allāh being pleased
+5|119|21|That is the
+5|120|6|And He is
+6|1|9|Then those who
+6|2|5|and then decreed
+6|2|8|and a specified
+6|2|11|then [still] you
+6|5|5|but there is
+6|6|8|which We had
+6|6|15|And We sent
+6|6|16|[rain from] the
+6|6|18|in showers and
+6|6|19|and made rivers
+6|6|24|then We destroyed
+6|6|25|for their sins
+6|6|26|and brought forth
+6|7|8|the disbelievers would
+6|7|11|"This is not
+6|8|5|But if We
+6|12|6|Say, "To Allāh."
+6|12|8|He has decreed
+6|12|12|He will surely
+6|12|19|Those who will
+6|13|6|and He is
+6|14|8|while it is
+6|14|12|Say, [O Muḥammad],
+6|16|6|And that is
+6|17|9|And if He
+6|18|4|And He is
+6|19|5|Say, "Allāh
+6|19|7|is witness between
+6|19|10|And this Qur’ān
+6|19|18|Do you [truly]
+6|19|25|Say, "I will
+6|19|28|Say, "Indeed,
+6|20|7|Those who will
+6|21|10|Indeed, the wrongdoers
+6|24|5|And lost from
+6|25|4|but We have
+6|25|13|And if they
+6|25|20|Even when they
+6|25|24|those who disbelieve
+6|25|27|"This is not
+6|28|8|And even if
+6|30|6|He will say,
+6|30|10|They will say,
+6|30|13|He will [then]
+6|31|6|until when the
+6|31|11|they will say,
+6|31|13|over what we
+6|31|17|while they bear
+6|31|22|Unquestionably, evil is
+6|32|6|but the home
+6|32|11|so will you
+6|33|6|And indeed, they
+6|33|9|but it is
+6|34|13|And none can
+6|34|17|And there has
+6|35|5|then if you
+6|35|16|to bring them
+6|35|18|But if Allāh
+6|35|24|So never be
+6|36|4|But the dead
+6|37|7|Say, "Indeed,
+6|38|12|We have not
+6|38|18|Then unto their
+6|39|7|Whomever Allāh wills
+6|40|9|is it other
+6|42|6|then We seized
+6|42|8|and hardship that
+6|43|5|But their hearts
+6|43|8|and Satan made
+6|44|5|We opened to
+6|44|10|until, when they
+6|44|15|We seized them
+6|44|17|and they were
+6|45|5|And praise to
+6|46|16|Look how We
+6|48|6|So whoever believes
+6|50|10|nor do I
+6|50|15|I only follow
+6|50|21|Say, "Is
+6|50|26|Then will you
+6|51|8|for them besides
+6|51|15|that they might
+6|52|9|Not upon you
+6|52|15|and not upon
+6|52|21|So were you
+6|53|11|Is not Allāh
+6|54|8|Your Lord has
+6|54|13|that any of
+6|54|19|and then repents
+6|54|24|indeed, He is
+6|56|10|Say, "I will
+6|57|8|I do not
+6|57|13|The decision is
+6|57|17|He relates the
+6|58|11|but Allāh is
+6|59|7|And He knows
+6|59|12|Not a leaf
+6|59|23|and no moist
+6|59|27|but that it
+6|60|8|Then He revives
+6|60|10|therein [i.e., by
+6|60|11|that a specified
+6|60|14|Then to Him
+6|60|17|then He will
+6|61|4|and He sends
+6|61|7|until, when death
+6|62|6|Unquestionably, His is
+6|63|7|[when] you call
+6|63|10|'If He should
+6|63|14|we will surely
+6|65|10|or from beneath
+6|65|14|or to confuse
+6|65|17|and make you
+6|65|21|Look how We
+6|66|5|Say, "I am
+6|67|3|and you are
+6|68|13|And if Satan
+6|70|9|But remind with
+6|70|16|it will have
+6|70|24|And if it
+6|70|31|Those are the
+6|70|36|For them will
+6|71|10|and be turned
+6|71|17|[We would then
+6|71|20|[to wander] upon
+6|71|23|[while] he has
+6|71|29|Say, "Indeed,
+6|71|35|and we have
+6|72|4|And it is
+6|73|6|And the day
+6|73|10|His word is
+6|73|12|And His is
+6|73|18|[He is] Knower
+6|73|21|and He is
+6|76|9|But when it
+6|77|7|But when it
+6|78|9|But when it
+6|80|2|He said,
+6|80|8|And I fear
+6|80|18|My Lord encompasses
+6|80|23|then will you
+6|81|15|So which of
+6|81|19|if you should
+6|82|6|those will have
+6|82|9|and they are
+6|83|6|We raise by
+6|83|10|Indeed, your Lord
+6|84|4|all [of them]
+6|84|6|And Noah, We
+6|84|18|Thus do We
+6|85|4|and all were
+6|86|4|and all [of
+6|87|4|and We chose
+6|88|9|But if they
+6|89|6|But if they
+6|90|4|so from their
+6|90|6|Say, "I ask
+6|90|11|It is not
+6|91|14|Say, "Who
+6|91|25|You [Jews] make
+6|91|26|into pages,
+6|91|27|disclosing [some of]
+6|91|30|And you were
+6|91|37|Say, "Allāh [revealed
+6|91|39|Then leave them
+6|92|13|Those who believe
+6|92|18|and they are
+6|93|7|or says,
+6|93|15|and one who
+6|93|22|And if you
+6|93|34|Today you will
+6|94|12|And We do
+6|94|18|that they were
+6|94|21|It has [all]
+6|95|5|He brings the
+6|95|13|That is Allāh;
+6|95|15|so how are
+6|96|8|That is the
+6|97|11|We have detailed
+6|98|8|We have detailed
+6|99|6|and We produce
+6|99|11|We produce from
+6|99|14|from which We
+6|99|18|And from the
+6|99|24|And [We produce]
+6|99|25|of grapevines and
+6|99|27|and olives and
+6|99|32|Look at [each
+6|99|38|Indeed in that
+6|100|11|Exalted is He
+6|101|3|How could He
+6|101|11|and He created
+6|101|14|And He is,
+6|102|3|there is no
+6|102|7|the Creator of
+6|102|11|And He is
+6|103|6|and He is
+6|104|5|So whoever will
+6|104|8|and whoever is
+6|104|11|And [say], "I
+6|106|6|there is no
+6|106|10|and turn away
+6|107|5|And We have
+6|107|9|nor are you
+6|108|12|Thus We have
+6|108|17|Then to their
+6|108|21|and He will
+6|109|9|Say, "The
+6|109|14|And what will
+6|110|9|And We will leave
+6|111|12|they would not
+6|111|15|unless Allāh should
+6|112|15|But if your
+6|112|20|so leave them
+6|114|10|And those to
+6|114|19|so never be
+6|115|5|None can alter
+6|115|8|and He is
+6|116|10|They follow not
+6|117|8|and He is
+6|119|19|And indeed do
+6|119|25|Indeed, your Lord
+6|120|4|Indeed, those who
+6|121|10|And indeed do
+6|121|16|And if you
+6|122|4|and made for
+6|122|11|like one who
+6|122|18|Thus it has
+6|123|7|to conspire therein.
+6|123|9|But they conspire
+6|124|13|Allāh is most
+6|124|18|There will afflict
+6|125|8|and whoever He
+6|125|20|Thus does Allāh
+6|126|4|We have detailed
+6|127|5|And He will
+6|128|9|And their allies
+6|128|22|He will say,
+6|128|31|Indeed, your Lord
+6|130|7|relating to you
+6|130|10|and warning you
+6|130|11|of the meeting
+6|130|14|They will say,
+6|130|18|and the worldly
+6|130|21|and they will
+6|132|4|And your Lord
+6|133|4|If He wills,
+6|133|7|and give succession
+6|133|12|just as He
+6|134|4|and you will
+6|135|7|And you are
+6|135|14|Indeed, the wrongdoers
+6|136|8|and say,
+6|136|9|"This is for
+6|136|14|But what is
+6|136|21|while what is
+6|136|28|Evil is that
+6|137|12|And if Allāh
+6|137|17|So leave them
+6|138|5|no one may
+6|138|11|And there are
+6|138|14|and those upon
+6|138|22|He will punish
+6|139|6|is exclusively for
+6|139|8|and forbidden to
+6|139|11|But if it
+6|139|17|He will punish
+6|139|19|Indeed, He is
+6|140|15|They have gone
+6|141|7|and palm trees
+6|141|11|and olives and
+6|141|13|similar and dissimilar.
+6|141|14|and dissimilar.
+6|141|16|Eat of [each
+6|141|27|Indeed, He does
+6|142|4|Eat of what
+6|142|12|Indeed, he is
+6|143|2|of the sheep,
+6|143|8|Say, "Is
+6|143|18|Inform me with
+6|143|20|if you should
+6|144|6|Say, "Is
+6|144|11|or that which
+6|144|16|Or were you
+6|144|23|Then who is
+6|144|34|Indeed, Allāh does
+6|145|11|unless it be
+6|145|15|or blood spilled
+6|145|18|or the flesh
+6|145|21|for indeed, it
+6|145|29|But whoever is
+6|146|7|and of the cattle
+6|146|13|except what adheres
+6|146|17|or the entrails
+6|146|23|[By] that We
+6|146|26|And indeed, We
+6|148|14|Likewise did those
+6|148|22|Say, "Do
+6|148|29|You follow not
+6|148|33|and you are
+6|149|4|If He had
+6|150|9|And if they
+6|150|14|And do not
+6|150|20|and those who
+6|151|7|[He commands] that
+6|151|11|and to parents,
+6|151|13|and do not kill
+6|151|16|out of poverty;
+6|151|18|We will provide
+6|151|21|And do not approach
+6|151|29|And do not kill
+6|151|37|This has He
+6|152|11|And give full
+6|152|15|We do not
+6|152|20|And when you
+6|152|27|And the covenant
+6|152|30|This has He
+6|153|5|and do not
+6|153|12|This has He
+6|154|8|and as a
+6|154|11|and as guidance
+6|154|12|and mercy that
+6|154|13|that perhaps in
+6|157|10|So there has
+6|157|17|Then who is
+6|157|25|We will recompense
+6|158|14|The Day that
+6|158|33|Say, "Wait.
+6|159|10|Their affair is
+6|160|6|and whoever comes
+6|161|12|And he was
+6|163|3|And this I
+6|164|9|And every soul
+6|164|15|and no bearer
+6|164|20|Then to your
+6|165|5|and has raised
+6|165|10|that He may
+6|165|14|Indeed, your Lord
+7|3|11|Little do you
+7|8|3|So those
+7|10|8|Little are you
+7|11|4|Then We said
+7|11|9|so they prostrated,
+7|11|10|except for Iblees.
+7|11|12|He was not
+7|12|7|[Satan] said,
+7|17|11|and You will
+7|18|5|Whoever follows
+7|20|3|to make apparent
+7|20|10|He said,
+7|20|13|-|other word order
+7|20|14|this tree
+7|20|17|except that you
+7|20|21|or become of
+7|22|2|And when they
+7|22|14|And their Lord
+7|22|16|"Did I not
+7|24|5|And for you
+7|26|9|But the clothing
+7|26|13|That is from
+7|27|5|as he removed
+7|27|10|stripping them
+7|27|13|to show them
+7|27|15|Indeed, he sees
+7|27|23|Indeed, We have
+7|28|10|Say, "Indeed,
+7|28|16|Do you say
+7|29|4|and that you direct
+7|29|13|Just as He
+7|30|6|Indeed, they
+7|31|11|Indeed, He likes
+7|32|11|Say, "They are
+7|32|21|Thus do We
+7|33|10|and sin,
+7|33|14|and that you associate
+7|33|17|that for which
+7|33|22|and that you say
+7|34|3|So when their
+7|34|9|nor will they
+7|35|9|then whoever
+7|35|15|nor will they
+7|36|8|they will abide
+7|37|10|Those will attain
+7|37|15|until, when
+7|37|20|they will say,
+7|37|21|"Where are
+7|37|28|They will say,
+7|37|31|and will bear
+7|37|34|that they were
+7|38|13|Every time
+7|38|18|until, when
+7|38|21|-|other word order
+7|38|23|the last of
+7|38|26|"Our Lord,
+7|38|29|so give them
+7|38|34|He will say,
+7|40|6|the gates of
+7|40|11|nor will they
+7|40|14|until a camel
+7|40|20|And thus do
+7|41|7|And thus do
+7|42|9|Those are the
+7|42|12|they will abide
+7|43|10|And they will say,
+7|43|13|who has guided
+7|43|16|and we would
+7|43|23|Certainly the messengers
+7|43|28|And they will be
+7|44|12|Have you found
+7|44|14|what your Lord
+7|44|18|They will say,
+7|44|20|Then an announcer
+7|46|2|and on [its]
+7|46|8|And they call
+7|46|14|They have not
+7|48|6|saying,
+7|48|7|"Of no avail
+7|48|11|and [the fact]
+7|49|7|Enter Paradise,
+7|50|14|They will say,
+7|51|8|So today
+7|53|4|The Day its
+7|53|7|those who had
+7|53|17|so are there
+7|53|19|any intercessors to
+7|53|23|or could we
+7|53|26|other than what
+7|53|30|They will have
+7|54|14|He covers
+7|54|17|[another night] chasing
+7|54|19|and [He created]
+7|54|24|Unquestionably,
+7|54|28|blessed is
+7|55|4|indeed, He
+7|56|9|Indeed, the mercy
+7|57|8|until, when
+7|57|13|We drive them
+7|57|16|and We send
+7|57|17|rain therein
+7|57|20|thereby [some]
+7|57|24|Thus will We
+7|58|6|but that which
+7|58|12|Thus do We
+7|59|5|and he said,
+7|59|14|Indeed, I fear
+7|64|10|Indeed, they were
+7|65|4|He said,
+7|65|13|Then will you
+7|69|10|And remember when
+7|69|18|and increased you
+7|69|22|So remember
+7|70|10|Then bring us
+7|71|8|Do you dispute
+7|71|11|you have named
+7|71|12|you and your
+7|71|14|for which Allāh
+7|71|20|Then wait;
+7|72|10|and they were not
+7|73|4|He said,
+7|73|13|There has come
+7|73|18|This is the
+7|73|23|So leave her
+7|73|28|and do not
+7|74|7|and settled you
+7|74|10|[and] you take
+7|74|14|and carve
+7|74|17|Then remember
+7|74|20|and do not
+7|75|8|to those who believed
+7|75|11|"Do you [actually]
+7|75|17|They said,
+7|81|7|Rather, you
+7|82|10|Indeed, they
+7|84|3|Then see
+7|85|4|He said,
+7|85|13|There has come
+7|85|18|So fulfill
+7|85|21|and do not
+7|85|25|and cause not
+7|85|31|That is better
+7|86|14|And remember
+7|86|19|And see
+7|87|11|then be patient
+7|87|12|until Allāh
+7|87|16|And He is
+7|88|6|"We will surely
+7|88|13|or you must
+7|88|17|He said,
+7|89|14|And it is not
+7|89|25|Our Lord has
+7|89|30|Upon Allāh
+7|89|33|Our Lord, decide
+7|92|7|Those who denied Shuʿayb - it was they
+7|93|10|so how could
+7|94|6|except that We
+7|94|9|with poverty
+7|95|7|and said,
+7|95|8|"Our fathers
+7|95|13|So We seized
+7|95|15|while they did
+7|96|6|We would have
+7|96|8|blessings from
+7|96|12|but they denied
+7|96|14|so We seized
+7|99|3|But no one
+7|100|13|But We seal
+7|101|6|And certainly did
+7|101|17|Thus does Allāh
+7|103|11|So see
+7|105|9|I have come
+7|116|2|and when they
+7|117|6|and at once
+7|123|8|Indeed, this
+7|123|17|But you are
+7|126|10|Our Lord, pour
+7|127|13|[Pharaoh] said,
+7|128|6|Indeed, the earth
+7|128|14|And the [best]
+7|129|10|He said,
+7|131|6|And if a
+7|131|13|Unquestionably,
+7|133|9|but they were
+7|133|10|and were a
+7|134|6|invoke for us
+7|134|12|If you [can]
+7|134|16|we will surely
+7|134|18|and we will
+7|136|2|and We drowned
+7|136|8|and were heedless
+7|137|11|And the good
+7|137|15|for the Children
+7|137|20|And We destroyed
+7|137|26|and what they
+7|138|11|They [the Children
+7|138|19|He said,
+7|141|8|killing your
+7|141|12|And in that
+7|142|11|And Moses said
+7|143|11|[Allāh] said,
+7|143|23|But when his
+7|143|32|And when he
+7|144|8|So take
+7|144|11|and be among
+7|145|11|[saying], "Take
+7|145|13|and order your
+7|145|17|I will show
+7|146|9|and if they
+7|146|16|And if they
+7|146|23|but if they
+7|146|29|That is because
+7|147|7|Are they recompensed
+7|148|11|Did they not
+7|148|19|They took it
+7|149|8|they said,
+7|149|15|we will surely
+7|150|12|Were you impatient
+7|150|15|And he threw
+7|150|22|[Aaron] said,
+7|151|8|for You are
+7|152|12|and thus do
+7|153|3|and then repented
+7|153|8|indeed your Lord,
+7|154|7|and in their
+7|154|11|for those who
+7|155|6|And when the
+7|155|9|he said,
+7|155|14|before and me
+7|155|17|Would You
+7|155|22|This is not
+7|155|26|by which You
+7|155|33|You are our
+7|155|35|so forgive
+7|155|38|and You are
+7|156|8|indeed, we
+7|156|11|[Allāh] said,
+7|156|21|So I will
+7|156|24|and give zakāh
+7|157|5|whom they find
+7|157|12|who enjoins
+7|157|14|and prohibits
+7|157|17|and makes
+7|157|20|and forbids
+7|157|23|and relieves
+7|157|26|and the shackles
+7|157|30|So they who
+7|158|13|There is no
+7|158|17|He gives
+7|158|19|So believe
+7|158|20|in Allāh and His Messenger,
+7|158|22|the unlettered
+7|160|5|And We inspired
+7|160|15|and there gushed
+7|160|20|Every people
+7|160|25|And We shaded
+7|160|32|[saying], "Eat
+7|160|37|And they wronged
+7|161|12|and enter
+7|161|15|We will [then]
+7|161|18|We will increase
+7|162|9|So We sent
+7|162|12|from the sky
+7|162|14|for the wrong
+7|163|11|when their fish
+7|163|14|openly on their
+7|163|17|and the day
+7|163|22|Thus did We
+7|164|13|they [the advisors]
+7|165|10|and seized those
+7|165|13|with a wretched
+7|167|12|Indeed, your Lord
+7|168|4|Of them some
+7|168|9|And We tested
+7|168|12|that perhaps
+7|169|10|and saying,
+7|169|13|And if an
+7|169|18|Was not the
+7|169|33|And the home
+7|169|38|so will you
+7|171|6|and they were
+7|171|10|[and Allāh said],
+7|171|14|and remember
+7|172|9|and made them
+7|172|14|They said,
+7|172|16|we have testified."
+7|172|17|[This] - lest
+7|173|11|Then would You
+7|175|8|so Satan
+7|175|10|and he became
+7|176|10|So his example
+7|176|20|That is the
+7|176|26|So relate
+7|178|5|and whoever He
+7|179|7|They have hearts
+7|179|12|they have eyes
+7|179|22|Those are
+7|179|27|It is they
+7|180|5|And leave
+7|180|10|They will be
+7|183|2|Indeed, My
+7|184|2|There is in
+7|184|6|He is not
+7|185|11|and [think]
+7|185|18|So in what
+7|186|6|And He leaves
+7|187|5|Say, "Its knowledge is only with my
+7|187|15|It lays
+7|187|19|It will not
+7|187|23|They ask you as
+7|187|27|Say, "Its knowledge is only with Allāh,
+7|187|32|but most
+7|188|11|And if I
+7|188|21|I am not
+7|189|11|And when he
+7|189|14|a light burden
+7|189|18|And when it
+7|190|8|Exalted is
+7|193|6|It is all
+7|194|8|So call
+7|194|11|if you should
+7|195|4|Or do they have hands
+7|195|9|Or do they have eyes
+7|195|14|Or do they have ears
+7|195|19|Say, [O
+7|198|6|and you see
+7|200|7|Indeed, He
+7|201|3|when an impulse
+7|201|9|and at once
+7|203|7|Say, "I only
+7|203|15|This [Qur’ān]
+7|205|6|without being
+7|205|12|And do not
+8|1|3|Say, "The
+8|1|7|So fear
+8|1|12|and obey
+8|2|8|and when His
+8|2|14|and upon their
+8|4|4|For them are
+8|7|7|and you wished
+8|7|14|But Allāh
+8|7|20|and to eliminate
+8|10|8|And victory
+8|10|14|Indeed, Allāh
+8|11|5|and sent down
+8|11|10|by which to
+8|11|11|-|other word order
+8|11|12|and remove
+8|11|16|and to make
+8|11|19|and plant
+8|12|10|I will cast
+8|13|5|And whoever opposes
+8|16|4|unless swerving
+8|16|7|or joining
+8|16|11|has certainly returned
+8|16|14|from Allāh,
+8|16|18|and wretched
+8|17|5|And you threw
+8|17|12|that He might
+8|17|17|Indeed, Allāh is
+8|19|5|And if you
+8|19|10|but if you
+8|19|13|and never will
+8|19|20|and [that
+8|23|6|And if He
+8|24|3|respond to
+8|24|10|And know
+8|24|17|and that to
+8|25|8|and know
+8|26|11|but He sheltered
+8|26|12|supported you
+8|26|14|and provided
+8|29|14|And Allāh is
+8|30|10|But they plan
+8|30|13|And Allāh is
+8|31|4|they say,
+8|31|12|This is not
+8|32|10|then rain
+8|32|15|or bring
+8|33|6|and Allāh would
+8|34|13|Its [true]
+8|35|8|So taste
+8|36|9|So they will
+8|36|10|then it will
+8|36|14|then they will
+8|36|16|And those who
+8|37|15|It is those
+8|39|9|And if they
+8|40|6|Excellent is
+8|41|5|then indeed, for
+8|41|9|and for [his]
+8|41|11|and the orphans,
+8|41|12|the needy,
+8|41|13|and the [stranded]
+8|41|15|if you have
+8|41|18|in Allāh and
+8|41|19|and in that
+8|41|23|on the day of
+8|41|28|And Allāh, over
+8|42|10|If you had
+8|42|15|But [it was]
+8|42|21|that those who
+8|42|26|and those who
+8|42|27|-|other word order
+8|42|31|and indeed,
+8|43|6|and if He
+8|43|16|Indeed, He
+8|44|7|and He made
+8|44|8|in their eyes
+8|44|15|And to Allāh
+8|46|9|Indeed, Allāh
+8|47|13|And Allāh is
+8|48|15|But when the
+8|48|18|he turned
+8|48|21|and said, "Indeed,
+8|48|25|Indeed, I see
+8|48|33|And Allāh is
+8|49|10|But whoever
+8|52|6|They disbelieved
+8|52|12|Indeed, Allāh
+8|53|3|would not change
+8|53|10|until they
+8|53|14|And indeed,
+8|54|6|They denied
+8|54|9|so We destroyed
+8|54|11|and We drowned
+8|54|14|And all
+8|58|9|Indeed, Allāh
+8|59|5|Indeed, they
+8|60|9|by which you
+8|60|14|and others besides
+8|60|17|whom you do
+8|60|21|And whatever you
+8|61|8|Indeed, it is
+8|62|7|It is He
+8|63|3|If you had
+8|63|17|Indeed, He
+8|65|6|If there are
+8|65|13|And if there
+8|66|8|So if there
+8|66|15|And if there
+8|66|23|And Allāh is
+8|67|11|You [i.e.,
+8|67|17|And Allāh is
+8|69|5|and fear
+8|69|7|Indeed, Allāh
+8|70|8|"If Allāh knows
+8|70|14|He will give
+8|70|16|than what was
+8|70|19|and He will
+8|70|21|and Allāh is
+8|71|10|And Allāh is
+8|72|10|and those who gave
+8|72|13|they are allies
+8|72|17|But those who
+8|72|29|And if they
+8|72|41|And Allāh is
+8|73|5|If you do
+8|74|14|For them
+8|75|9|But those of
+8|75|17|Indeed, Allāh
+9|3|15|So if you
+9|3|20|but if you
+9|3|27|And give
+9|4|5|and then they
+9|4|9|-|its "not" is in the part before
+9|4|13|so complete
+9|4|14|for them their
+9|4|18|Indeed, Allāh
+9|5|14|But if they
+9|5|22|Indeed, Allāh
+9|6|13|That is because
+9|7|8|except for those
+9|7|14|So as long
+9|7|17|be upright
+9|7|19|Indeed, Allāh
+9|8|10|They satisfy
+9|9|8|Indeed, it was
+9|10|7|And it is
+9|11|9|and We detail
+9|12|9|then combat
+9|12|12|for indeed,
+9|12|16|[fight them
+9|13|12|Do you fear
+9|13|13|But Allāh
+9|15|3|And Allāh turns
+9|15|8|and Allāh is
+9|16|10|and do not take
+9|16|12|other than Allāh,
+9|16|17|-|its "not" is in the part before
+9|16|20|And Allāh is
+9|17|11|[For] those,
+9|18|4|by those who
+9|18|9|and establish
+9|18|17|for it is
+9|19|15|They are not
+9|19|19|And Allāh does
+9|20|13|And it is
+9|22|3|Indeed, Allāh
+9|23|3|do not take
+9|23|8|if they have
+9|23|13|And whoever does
+9|24|7|your relatives,
+9|24|8|wealth which
+9|24|10|commerce wherein
+9|24|11|wherein you fear
+9|24|13|and dwellings
+9|24|14|with which you
+9|24|15|are more beloved
+9|24|17|than Allāh and
+9|24|20|and jihād
+9|24|23|then wait
+9|24|24|until Allāh
+9|24|28|And Allāh does
+9|25|6|and [even]
+9|25|11|but it did
+9|25|15|and the earth
+9|26|15|And that is
+9|27|9|and Allāh is
+9|28|13|And if you
+9|28|23|Indeed, Allāh is
+9|29|8|and who do not consider
+9|29|14|and who do not adopt
+9|29|18|from those who
+9|29|22|[fight] until
+9|29|25|willingly while
+9|29|27|while they are
+9|30|10|That is their
+9|30|13|they imitate
+9|30|19|May Allāh
+9|30|21|how are they
+9|31|10|And they were
+9|31|12|except to worship
+9|31|16|there is no
+9|31|20|Exalted is
+9|34|8|devour the
+9|34|12|and avert
+9|34|16|And those who
+9|35|11|[it will be said],
+9|35|15|so taste
+9|36|18|That is the
+9|36|21|so do not
+9|36|25|And fight
+9|36|31|And know
+9|37|9|They make it
+9|37|11|and unlawful another
+9|37|13|to correspond
+9|37|18|and [thus]
+9|37|22|Made pleasing
+9|37|26|and Allāh does
+9|38|15|Are you satisfied
+9|38|20|But what is
+9|39|11|And Allāh is
+9|40|5|when those who
+9|40|11|when they were
+9|40|15|and he [i.e.,
+9|40|23|And Allāh sent
+9|40|27|and supported
+9|40|31|and made the
+9|40|36|while the word
+9|40|40|And Allāh is
+9|41|9|That is better
+9|42|11|And they will
+9|44|11|And Allāh is
+9|47|14|And Allāh is
+9|49|7|Unquestionably,
+9|49|11|And indeed,
+9|50|4|but if disaster
+9|51|10|And upon
+9|52|7|while we await
+9|52|16|or at our
+9|52|18|So wait;
+9|53|8|Indeed, you
+9|54|11|and that they come
+9|54|14|except while they are lazy
+9|54|17|and that they do
+9|55|5|Allāh only
+9|59|7|and said,
+9|59|8|"Sufficient for
+9|59|10|Allāh will give
+9|59|15|indeed, we
+9|60|8|and for freeing
+9|60|10|and for those in
+9|60|11|and for the cause
+9|60|14|and for the [stranded]
+9|60|16|an obligation
+9|60|19|And Allāh is
+9|61|7|Say, "[It
+9|61|19|And those who
+9|63|13|That is the
+9|64|10|Say, "Mock
+9|65|7|Say, "Is
+9|66|6|If We pardon
+9|67|5|They enjoin
+9|67|12|They have
+9|67|15|Indeed, the
+9|68|9|It is sufficient
+9|68|11|And Allāh has
+9|68|13|and for them
+9|69|10|They enjoyed
+9|69|12|and you have enjoyed
+9|69|14|as those before
+9|69|23|[It is]
+9|69|29|and it is
+9|70|15|Their messengers
+9|70|18|And Allāh would
+9|71|5|They enjoin
+9|71|17|Those - Allāh
+9|71|20|Indeed, Allāh
+9|72|16|but approval
+9|72|20|It is that
+9|73|7|And their refuge
+9|73|9|and wretched
+9|74|15|And they were
+9|74|24|So if they
+9|74|29|but if they
+9|74|38|And there will
+9|79|14|Allāh will ridicule
+9|79|17|and they will
+9|80|15|That is because
+9|80|20|and Allāh does
+9|81|6|and disliked
+9|81|14|and said,
+9|81|15|"Do not go
+9|81|19|Say, "The
+9|81|24|if they would
+9|83|17|Indeed, you were
+9|84|11|Indeed, they
+9|85|4|Allāh only
+9|88|8|Those will have
+9|88|11|and it is
+9|89|10|That is the
+9|90|11|There will strike
+9|91|18|There is not upon the doers
+9|91|23|And Allāh is
+9|92|13|They turned
+9|92|14|while their
+9|92|19|that they could
+9|93|7|They are satisfied
+9|94|5|Say, "Make
+9|94|16|And Allāh will
+9|94|20|then you will
+9|94|26|and He will
+9|95|8|So leave
+9|95|10|indeed they
+9|96|4|But if you
+9|97|13|And Allāh is
+9|98|10|Upon them
+9|98|13|And Allāh is
+9|99|15|Unquestionably,
+9|99|19|Allāh will admit
+9|99|23|Indeed, Allāh
+9|100|8|Allāh is pleased
+9|100|13|and He has
+9|100|16|beneath which
+9|100|22|That is the
+9|101|5|and [also]
+9|101|8|They have
+9|101|13|[but] We
+9|101|15|We will punish
+9|102|8|Perhaps Allāh
+9|102|13|Indeed, Allāh
+9|103|9|Indeed, your
+9|103|13|And Allāh is
+9|105|7|And you will
+9|105|12|and He will
+9|106|9|And Allāh is
+9|107|15|And they will
+9|107|16|"We intended
+9|108|4|A mosque
+9|108|15|Within it
+9|108|20|and Allāh loves
+9|109|9|or one who
+9|109|17|so it collapsed
+9|109|19|into the fire
+9|109|22|And Allāh does
+9|110|12|And Allāh is
+9|111|10|They fight
+9|111|16|[It is]
+9|111|23|And who is
+9|111|28|So rejoice
+9|111|33|And it is
+9|112|6|those who enjoin
+9|112|8|and forbid
+9|112|11|and those who observe
+9|112|14|And give
+9|114|10|But when it
+9|114|18|Indeed was
+9|115|13|Indeed, Allāh
+9|116|6|He gives
+9|116|8|And you have
+9|117|7|who followed
+9|117|12|after the hearts
+9|117|23|Indeed, He
+9|118|11|and their souls
+9|118|14|and they were
+9|118|15|that there is
+9|118|22|Then He
+9|118|26|Indeed, Allāh
+9|120|18|That is because
+9|120|25|-|its "not" is in the part before
+9|120|30|nor do they tread
+9|120|32|on any ground
+9|120|33|that enrages
+9|120|35|nor do they inflict
+9|120|40|but that it
+9|120|46|Indeed, Allāh
+9|121|6|-|its "not" is in the part before
+9|121|12|that Allāh may
+9|122|5|For there should
+9|122|15|and warn
+9|122|17|when they return
+9|123|11|And know
+9|124|11|As for those
+9|127|14|Allāh has dismissed
+9|129|5|there is no
+9|129|9|On Him
+9|129|11|and He is
+10|1|1|These are
+10|2|11|and give good
+10|2|14|that they will
+10|2|16|a [firm]
+10|2|20|[But] the
+10|3|16|There is no
+10|3|23|That is Allāh,
+10|3|27|Then will you
+10|4|3|[It is] the
+10|4|6|Indeed, He
+10|4|17|But those who
+10|5|13|Allāh has not
+10|5|19|He details
+10|9|8|Beneath them
+10|10|7|And the last
+10|11|10|But We leave
+10|12|6|or sitting
+10|12|10|but when We
+10|12|18|to [remove]
+10|12|21|Thus is made
+10|13|13|Thus do We
+10|15|16|Say, [O
+10|15|25|I only follow
+10|15|31|Indeed I fear,
+10|16|10|for I had
+10|16|16|Then will you
+10|17|10|Indeed, the criminals
+10|18|14|Say, "Do
+10|18|25|Exalted is
+10|19|7|And if not
+10|20|7|So say,
+10|20|11|so wait;
+10|21|13|Say, "Allāh
+10|21|17|Indeed, Our
+10|22|6|until, when
+10|22|11|and they sail
+10|22|15|and they rejoice
+10|22|17|there comes
+10|22|20|and the waves
+10|22|25|and they expect
+10|22|26|to be engulfed,
+10|22|29|they supplicate
+10|22|31|sincere to
+10|22|34|"If You should
+10|22|38|we will surely
+10|23|9|O mankind,
+10|23|15|[being merely]
+10|23|18|Then to Us
+10|23|21|and We will
+10|24|8|that the plants
+10|24|12|[those] from
+10|24|16|until, when
+10|24|21|and is beautified
+10|24|22|and its people
+10|24|27|there comes
+10|24|29|by night or
+10|24|32|and We make
+10|24|34|as if it
+10|24|38|Thus do We
+10|26|4|No darkness
+10|26|10|Those are
+10|26|13|they will abide
+10|27|8|They will have
+10|27|14|It will be
+10|27|21|Those are
+10|27|24|they will abide
+10|28|10|Then We will
+10|30|6|and they will
+10|30|11|and lost
+10|31|10|and who brings
+10|31|15|and brings the
+10|31|19|and who arranges
+10|31|22|They will say,
+10|31|24|so say,
+10|32|4|And what can
+10|32|9|So how
+10|34|9|Say, "Allāh
+10|34|15|so how
+10|35|8|Say, "Allāh
+10|35|12|So is He
+10|35|25|Then what is
+10|36|5|Indeed, assumption
+10|36|12|Indeed, Allāh
+10|37|9|but [it
+10|37|16|about which
+10|38|3|Say, "Then
+10|39|9|Thus did
+10|39|14|Then observe
+10|40|9|And your Lord
+10|42|4|But can you
+10|43|4|But can you
+10|45|11|Those will have
+10|47|3|So when
+10|49|11|For every
+10|49|14|When their
+10|49|20|nor will they
+10|51|5|in it?
+10|51|6|Now?
+10|53|3|Say, "Yes,
+10|53|8|and you will
+10|54|10|And they will
+10|54|15|and they will be judged
+10|54|18|and they will not
+10|55|7|Unquestionably, the
+10|57|7|and healing
+10|57|11|and guidance
+10|59|8|of which you
+10|59|12|Say, "Has
+10|59|16|or do you
+10|60|9|Indeed, Allāh
+10|61|9|and you [people]
+10|61|17|when you are
+10|61|20|And not absent
+10|61|32|-|its "not" is in the part before
+10|61|36|-|its "not" is in the part before
+10|64|7|No change
+10|64|11|That is what
+10|65|3|Indeed, honor
+10|65|7|He is the
+10|66|9|And those who
+10|66|17|They follow
+10|67|9|Indeed in
+10|68|4|Exalted is
+10|68|5|He is the
+10|68|7|To Him
+10|68|14|You have
+10|68|19|Do you say
+10|70|6|then We will
+10|70|10|because they
+10|71|8|if my residence
+10|71|14|-|other word order
+10|71|16|then I have
+10|71|19|So resolve
+10|71|21|and [call
+10|71|22|Then let
+10|71|28|Then carry
+10|72|6|My reward
+10|73|8|and We drowned
+10|73|12|Then see
+10|74|17|Thus We
+10|81|8|Indeed, Allāh will
+10|81|11|Indeed, Allāh does
+10|83|14|And indeed,
+10|85|4|Our Lord,
+10|87|14|and give good
+10|88|2|"Our Lord, indeed
+10|88|4|have given
+10|88|12|our Lord,
+10|88|16|Our Lord, obliterate
+10|88|23|so that they
+10|90|9|until, when
+10|90|13|he said,
+10|90|15|that there is
+10|90|24|and I am
+10|92|7|And indeed,
+10|93|14|Indeed, your
+10|94|13|The truth
+10|98|6|except the
+10|98|9|When they
+10|98|11|We removed
+10|98|13|the punishment
+10|98|18|and gave them
+10|99|9|Then, [O
+10|100|8|and He will
+10|101|6|But of no
+10|102|9|Say, "Then
+10|103|5|Thus, it is
+10|104|9|then I do
+10|104|16|but I worship
+10|104|21|And I have
+10|106|10|for if you
+10|107|9|and if He
+10|107|15|He causes
+10|107|21|And He is
+10|108|8|so whoever
+10|108|13|and whoever
+10|108|18|And I am
+10|109|8|And He is
+11|1|1|[This is] a
+11|2|4|Indeed, I am
+11|3|6|[and] He will
+11|3|12|and give every
+11|3|17|But if you
+11|4|3|and He is
+11|5|6|Unquestionably, [even] when
+11|5|15|Indeed, He is
+11|6|12|All is in
+11|7|16|But if you
+11|8|10|Unquestionably, on the
+11|10|10|Indeed, he is
+11|12|9|because they say,
+11|12|11|"Why has there
+11|12|19|But you are
+11|12|22|And Allāh is
+11|13|3|Say, "Then
+11|13|9|and call upon
+11|13|15|if you should
+11|14|3|then know that
+11|14|8|and that there
+11|14|13|Then, would you
+11|17|15|Those [believers in
+11|17|18|But whoever disbelieves
+11|17|25|So be not
+11|17|30|Indeed, it is
+11|18|7|Those will be
+11|18|11|and the witnesses
+11|18|18|Unquestionably, the curse
+11|20|14|For them the
+11|20|17|They were not
+11|23|8|those are the
+11|23|11|they will abide
+11|24|6|Are they equal
+11|24|9|Then, will you
+11|26|5|Indeed, I fear
+11|27|8|but as a
+11|27|11|and we do
+11|27|18|[and] at first
+11|27|20|And we do
+11|28|9|while He has
+11|28|13|but it has
+11|28|15|should we force
+11|29|5|My reward is
+11|29|10|And I am
+11|29|15|Indeed, they will
+11|30|7|Then will you
+11|31|9|nor do I tell
+11|31|13|nor do I say
+11|31|22|Allāh is most
+11|31|27|Indeed, I would
+11|34|14|He is your
+11|35|3|Say, "If I
+11|37|9|indeed, they are
+11|38|10|He said, "If
+11|40|6|We said, "Load
+11|40|9|of each [creature]
+11|40|13|and your family,
+11|40|14|except those about
+11|40|21|But none had
+11|41|7|Indeed, my Lord
+11|42|9|who was apart
+11|42|12|"O my son,
+11|42|15|and be not
+11|43|7|[Noah] said, "There
+11|43|17|And the waves
+11|44|4|and O sky,
+11|44|6|And the water
+11|44|8|and the matter
+11|44|10|and it [i.e.,
+11|46|6|indeed, he is
+11|46|10|so ask Me
+11|46|17|Indeed, I advise
+11|47|12|And unless You
+11|47|16|I will be
+11|48|11|But other nations
+11|49|6|You knew it
+11|49|15|So be patient;
+11|49|16|indeed, the [best]
+11|50|4|He said, "O
+11|50|13|You are not
+11|51|5|My reward is
+11|51|11|Then will you
+11|52|3|and then repent
+11|52|6|He will send
+11|52|10|and increase you
+11|52|14|And do not
+11|54|7|He said, "Indeed,
+11|56|6|There is no
+11|56|13|Indeed, my Lord
+11|57|8|My Lord will
+11|57|15|Indeed my Lord
+11|58|3|We saved Hūd
+11|58|10|and We saved
+11|59|7|and followed the
+11|59|8|the order of
+11|60|7|Unquestionably, ʿAad denied
+11|60|12|then away with
+11|61|4|He said, "O
+11|61|13|He has produced
+11|61|19|so ask forgiveness
+11|61|23|Indeed, my Lord
+11|62|8|Do you forbid
+11|62|14|And indeed we
+11|63|9|and He has
+11|63|12|who would protect
+11|63|18|So you would
+11|64|6|So let her
+11|64|11|and do not
+11|64|14|or you will
+11|65|7|That is a
+11|66|13|Indeed, it is
+11|68|4|Unquestionably, Thamūd denied
+11|68|9|then, away with
+11|69|7|He said, "Peace,"
+11|69|9|and did not
+11|70|10|They said, "Fear
+11|72|8|Indeed, this is
+11|73|5|May the mercy
+11|73|11|Indeed, He is
+11|76|4|Indeed, the command
+11|76|9|and indeed, there
+11|78|9|He said, "O
+11|78|16|So fear Allāh
+11|78|22|Is there not
+11|81|8|So set out
+11|81|13|and let not
+11|81|19|indeed, she will
+11|81|23|Indeed, their appointment
+11|81|26|Is not the
+11|83|3|And it [i.e.,
+11|84|4|He said, "O
+11|84|13|And do not
+11|84|17|Indeed, I see
+11|85|5|and do not deprive
+11|86|7|But I am
+11|87|9|or not do
+11|87|16|Indeed, you are
+11|88|13|And I do
+11|88|21|I only intend
+11|88|27|And my success
+11|88|31|Upon Him I
+11|89|17|And the people
+11|90|5|Indeed, my Lord
+11|91|7|and indeed, we
+11|91|11|And if not
+11|91|14|and you are
+11|92|10|Indeed, my Lord
+11|93|6|You are going
+11|93|15|So watch; indeed,
+11|94|10|And the shriek
+11|94|14|and they became
+11|95|4|Then, away with
+11|98|6|and wretched is
+11|99|6|And wretched is
+11|100|6|of them, some
+11|101|5|And they were
+11|101|14|-|other word order
+11|101|20|And they did
+11|102|8|Indeed, His seizure
+11|103|8|That is a
+11|105|7|And among them
+11|107|10|Indeed, your Lord
+11|108|15|a bestowal uninterrupted.
+11|109|7|They worship not
+11|109|15|And indeed, We
+11|110|6|And if not
+11|110|13|And indeed they
+11|111|6|Indeed, He is
+11|112|8|Indeed, He is
+11|113|7|and you would
+11|113|14|then you would
+11|114|7|Indeed, good deeds
+11|114|11|That is a
+11|116|18|But those who
+11|118|7|but they will
+11|119|4|and for that
+11|119|6|But the word
+11|120|10|And there has
+11|123|11|And your Lord
+12|1|1|These are the
+12|3|5|in what We
+12|3|10|although you were,
+12|5|10|Indeed Satan, to
+12|6|7|and complete His
+12|6|10|and upon the
+12|6|13|as He completed
+12|6|15|upon your fathers
+12|6|21|Indeed, your Lord
+12|15|9|But We inspired
+12|17|5|and left Joseph
+12|17|9|and a wolf
+12|17|11|But you would
+12|17|15|even if we
+12|18|5|[Jacob] said, "Rather,
+12|18|11|so patience is
+12|18|13|And Allāh is
+12|19|6|He said, "Good
+12|19|10|And they concealed
+12|19|12|and Allāh was
+12|21|14|And thus, We
+12|21|23|And Allāh is
+12|22|6|And thus We
+12|23|12|He said, "[I
+12|23|15|Indeed, he is
+12|23|19|Indeed, wrongdoers will
+12|24|3|and he would
+12|24|10|And thus [it
+12|24|15|Indeed, he was
+12|25|10|She said, "What
+12|26|5|And a witness
+12|28|10|Indeed, your plan
+12|29|4|And, [my wife],
+12|29|6|Indeed, you were
+12|30|6|is seeking to
+12|30|10|he has impassioned
+12|30|13|Indeed, we see
+12|31|5|and prepared for
+12|31|8|and gave each
+12|31|13|and said [to
+12|31|14|"Come out before
+12|31|16|And when they
+12|31|19|and cut their
+12|31|21|and said, "Perfect
+12|31|27|this is none
+12|32|5|And I certainly
+12|32|10|and if he
+12|33|8|And if You
+12|33|14|and [thus] be
+12|34|6|Indeed, He is
+12|36|4|One of them
+12|36|10|The other said,
+12|36|21|Inform us of
+12|36|23|indeed, we see
+12|37|11|That is from
+12|37|15|Indeed, I have
+12|38|6|And it was
+12|38|14|That is from
+12|40|6|you have named
+12|40|7|you and your
+12|40|9|for which Allāh
+12|40|15|Legislation is not
+12|40|19|He has commanded
+12|40|24|That is the
+12|41|7|but as for
+12|41|14|The matter has
+12|42|9|But Satan made
+12|42|13|and he [i.e.,
+12|43|15|O eminent ones,
+12|44|3|and we are
+12|46|3|explain to us
+12|46|4|about seven fat
+12|46|11|and seven green
+12|46|13|-|other word order
+12|46|14|and others [that
+12|46|16|that I may
+12|50|4|But when the
+12|50|7|[Joseph] said, "Return
+12|50|11|and ask him
+12|50|15|who cut their
+12|50|18|Indeed, my Lord
+12|51|8|They said, "Perfect
+12|51|16|The wife of
+12|53|3|Indeed, the soul
+12|53|11|Indeed, my Lord
+12|54|6|And when he
+12|56|9|We touch with
+12|56|13|and We do
+12|59|9|Do you not
+12|62|6|so they might
+12|62|8|when they have
+12|62|12|that perhaps they
+12|63|9|so send with
+12|63|12|[that] we will
+12|63|13|And indeed, we
+12|64|11|But Allāh is
+12|64|14|and He is
+12|65|7|They said, "O
+12|65|11|This is our
+12|65|15|And we will
+12|65|22|that is an
+12|66|15|And when they
+12|67|11|and I cannot
+12|67|18|The decision is
+12|67|22|upon Him I
+12|67|24|and upon Him
+12|68|6|it did not
+12|68|14|except [it was]
+12|68|20|And indeed, he
+12|69|7|he said, "Indeed,
+12|70|3|he put the
+12|70|8|Then an announcer
+12|70|11|"O caravan, indeed
+12|75|8|Thus do we
+12|76|10|Thus did We
+12|76|13|He could not
+12|76|24|We raise in
+12|76|28|but over every
+12|77|9|But Joseph kept
+12|77|16|He said, "You
+12|77|20|and Allāh is
+12|78|8|so take one
+12|78|11|Indeed, we see
+12|80|5|The eldest of
+12|80|7|"Do you not
+12|80|11|has taken upon
+12|80|15|by Allāh and
+12|80|17|and [that] before
+12|80|23|So I will
+12|80|30|or Allāh decides
+12|80|34|and He is
+12|81|8|and we did
+12|81|13|And we were
+12|82|9|and indeed, we
+12|83|6|so patience is
+12|83|8|Perhaps Allāh will
+12|83|14|Indeed, it is
+12|87|11|Indeed, no one
+12|88|9|and we have
+12|88|12|but give us
+12|88|15|and be charitable
+12|88|17|Indeed, Allāh rewards
+12|90|4|He said, "I
+12|90|9|Allāh has certainly
+12|90|13|Indeed, he who
+12|92|5|May Allāh forgive
+12|92|8|and He is
+12|94|9|[and would say
+12|96|9|He said, "Did
+12|96|13|that I know
+12|98|5|Indeed, it is
+12|100|7|And he said,
+12|100|14|My Lord has
+12|100|18|And He was
+12|100|25|and brought you
+12|100|27|from bedouin life
+12|100|29|after Satan had
+12|100|37|Indeed, my Lord
+12|100|42|Indeed, it is
+12|101|9|Creator of the
+12|101|17|Cause me to
+12|102|6|And you were
+12|104|5|It is not
+12|108|6|with insight, I
+12|109|11|So have they
+12|109|22|And the home
+12|109|27|then will you
+12|110|8|there came to
+12|110|10|and whoever We
+12|110|13|And Our punishment
+12|111|7|Never was it
+12|111|11|but a confirmation
+12|111|16|and a detailed
+12|111|19|and guidance and
+12|111|21|for a people
+13|1|1|These are the
+13|1|4|and what has
+13|2|7|then He established
+13|2|11|and made subject
+13|2|14|each running [its
+13|2|18|He arranges [each]
+13|3|8|and from all
+13|3|15|He causes the
+13|3|18|Indeed in that
+13|4|7|and crops
+13|4|8|and palm trees,
+13|4|9|[growing] several from
+13|4|12|watered with one
+13|4|15|but We make
+13|4|21|Indeed in that
+13|5|11|Those are the
+13|5|15|and those will
+13|5|19|and those are
+13|5|22|they will abide
+13|6|9|And indeed, your
+13|6|16|and indeed, your
+13|7|9|You are only
+13|7|12|and for every
+13|8|11|And everything with
+13|11|11|Indeed, Allāh will
+13|11|21|And when Allāh
+13|11|29|And there is
+13|13|6|and He sends
+13|13|12|while they dispute
+13|14|3|And those they
+13|14|7|do not respond
+13|14|11|except as one
+13|14|16|to reach his
+13|14|21|And the supplication
+13|16|7|Say, "Have
+13|16|18|Say, "Is the
+13|16|28|Or have they
+13|16|37|Say, "Allāh is
+13|17|7|and the torrent
+13|17|11|And from that
+13|17|22|Thus Allāh presents
+13|17|27|As for the
+13|17|38|Thus does Allāh
+13|18|4|but those who
+13|18|19|Those will have
+13|18|25|and wretched is
+13|19|11|They will only
+13|22|7|and spend from
+13|22|10|secretly and publicly
+13|22|12|and prevent evil
+13|22|15|those will have
+13|23|9|And the angels
+13|24|4|And excellent is
+13|25|7|and sever that
+13|25|14|and spread corruption
+13|25|17|for them is
+13|25|20|and they will
+13|26|6|And they rejoice
+13|27|9|Say, [O Muḥammad],
+13|28|6|Unquestionably, by the
+13|30|9|so you might
+13|30|11|that which We
+13|30|14|while they disbelieve
+13|30|17|Say, "He is
+13|31|14|but to Allāh
+13|31|18|Then have those
+13|31|29|And those who
+13|31|46|Indeed, Allāh does
+13|32|10|and how [terrible]
+13|33|8|But to Allāh
+13|33|13|Or do you
+13|33|24|Rather, their [own]
+13|33|32|And whomever Allāh
+13|34|5|and the punishment
+13|34|8|And they will
+13|35|5|is [that] beneath
+13|35|9|Its fruit is
+13|35|12|That is the
+13|35|16|and the consequence
+13|36|7|but among the
+13|36|12|Say, "I have
+13|36|21|To Him I
+13|37|4|And if you
+13|38|9|And it was
+13|38|18|For every term
+13|39|5|and with Him
+13|41|8|And Allāh decides;
+13|41|13|And He is
+13|42|8|He knows what
+13|42|13|and the disbelievers
+13|43|5|Say, [O Muḥammad],
+14|1|1|[This is] a
+14|2|9|And woe [i.e.,
+14|3|12|Those are in
+14|4|9|and Allāh sends
+14|4|16|And He is
+14|5|14|Indeed in that
+14|6|8|when He saved
+14|6|13|who were afflicting
+14|6|16|and were slaughtering
+14|6|18|and keeping your
+14|6|19|-|other word order
+14|6|20|And in that
+14|7|6|but if you
+14|9|10|and those after
+14|9|17|Their messengers brought
+14|9|24|and said, "Indeed,
+14|9|25|"Indeed, we disbelieve
+14|9|27|in that with
+14|9|30|and indeed we
+14|10|8|He invites you
+14|10|13|and He delays
+14|10|17|They said, "You
+14|10|23|who wish to
+14|10|30|So bring us
+14|11|16|It has never
+14|11|25|And upon Allāh
+14|12|9|And we will
+14|12|13|And upon Allāh
+14|13|11|So their Lord
+14|14|4|That is for
+14|17|4|And death will
+14|17|9|but he is
+14|17|12|And before him
+14|18|4|is [that] their
+14|18|12|they are unable
+14|18|18|That is what
+14|19|8|If He wills,
+14|21|3|and the weak
+14|21|7|"Indeed, we were
+14|21|11|so can you
+14|21|13|avail us anything
+14|21|15|anything against the
+14|21|20|They will say,
+14|21|25|It is all
+14|22|12|But I had
+14|22|18|except that I
+14|22|21|and you responded
+14|22|23|So do not
+14|22|27|I cannot be
+14|22|30|nor can you
+14|22|33|Indeed, I deny
+14|22|39|Indeed, for the
+14|23|10|abiding eternally therein
+14|23|14|and their greeting
+14|25|6|And Allāh presents
+14|27|11|And Allāh sends
+14|27|14|And Allāh does
+14|29|2|and wretched is
+14|30|6|Say, "Enjoy
+14|31|6|and spend from
+14|31|11|before a Day
+14|32|9|and produced thereby
+14|32|15|and subjected for you the ships
+14|32|22|and subjected for you the rivers
+14|33|5|and subjected for
+14|34|5|And if you
+14|34|11|Indeed, mankind is
+14|36|6|So whoever follows
+14|36|10|and whoever disobeys
+14|37|12|our Lord, that
+14|37|15|So make hearts
+14|37|21|and provide for
+14|38|7|and nothing is
+14|39|9|Indeed, my Lord
+14|40|6|Our Lord, and
+14|42|7|He only delays
+14|43|7|and their hearts
+14|44|5|and those who
+14|44|10|for a short
+14|44|17|[But it will
+14|45|6|and it had
+14|45|11|And We presented
+14|47|6|Indeed, Allāh is
+14|48|6|and they [i.e.,
+14|51|6|Indeed, Allāh is
+14|52|5|and that they
+14|52|10|and that those
+15|1|1|These are the
+15|3|5|for they are
+15|22|3|and sent down
+15|22|8|And you are
+15|25|4|indeed, He is
+15|85|8|And indeed, the
+15|85|11|so forgive with
+15|96|6|But they are
+16|1|5|Exalted is He
+16|2|10|[telling them], "Warn
+16|2|12|that there is
+16|3|4|High is He
+16|5|2|for you; in
+16|7|10|Indeed, your Lord
+16|8|5|And He creates
+16|9|6|And if He
+16|10|6|from it is drink
+16|11|10|Indeed in that
+16|12|6|and the stars
+16|12|9|Indeed in that
+16|13|7|Indeed in that
+16|14|8|and to extract
+16|14|12|And you see
+16|14|16|and [He subjected
+16|14|19|and perhaps you
+16|16|1|And by the
+16|17|5|So will you
+16|18|6|Indeed, Allāh is
+16|22|3|But those who
+16|23|9|Indeed, He does
+16|25|11|Unquestionably, evil is
+16|26|5|but Allāh came
+16|26|10|so the roof
+16|26|15|and the punishment
+16|27|11|Those who were
+16|28|5|and [who] then
+16|28|12|But, yes!
+16|28|13|Indeed, Allāh is
+16|29|5|and how wretched
+16|30|6|They will say,
+16|30|8|For those who
+16|30|14|and the home
+16|30|17|And how excellent
+16|31|11|Thus does Allāh
+16|32|4|[the angels] will
+16|32|7|Enter Paradise for
+16|33|10|Thus did those
+16|33|15|And Allāh wronged
+16|35|6|we would not
+16|35|12|neither we nor
+16|35|15|nor would we
+16|35|17|anything through other
+16|35|21|Thus did those
+16|35|26|So is there
+16|36|11|And among them
+16|36|15|and among them
+16|36|20|So proceed [i.e.,
+16|38|9|But yes -
+16|41|12|but the reward
+16|41|15|if only they
+16|43|8|So ask the
+16|44|2|And We revealed
+16|47|4|But indeed, your
+16|51|10|so fear only
+16|52|8|Then is it
+16|53|6|Then when adversity
+16|55|3|Then enjoy yourselves,
+16|56|7|By Allāh, you
+16|59|8|Should he keep
+16|59|15|Unquestionably, evil is
+16|60|6|and for Allāh
+16|60|9|And He is
+16|61|10|but He defers
+16|61|12|for a specified
+16|61|15|And when their
+16|61|21|nor will they
+16|62|10|Assuredly, they will
+16|63|7|but Satan made
+16|63|11|And he is
+16|65|10|Indeed in that
+16|66|5|We give you
+16|66|15|palatable to drinkers.
+16|67|9|Indeed in that
+16|69|9|There emerges from
+16|69|18|Indeed in that
+16|70|4|And among you
+16|70|16|Indeed, Allāh is
+16|71|7|But those who
+16|71|19|Then is it
+16|72|6|and has made
+16|72|12|and has provided
+16|72|15|Then in falsehood
+16|74|4|Indeed, Allāh knows
+16|75|9|and he to
+16|75|14|so he spends
+16|75|19|Can they be
+16|75|21|Praise to Allāh!
+16|75|23|But most of
+16|76|10|while he is a burden
+16|76|14|Wherever he directs
+16|76|19|Is he equal
+16|77|4|And the command
+16|77|13|Indeed, Allāh is
+16|78|8|and He made
+16|78|13|that perhaps you
+16|79|12|Indeed in that
+16|80|6|and made for
+16|80|12|which you find
+16|80|13|on your day
+16|80|17|and from their
+16|80|22|and enjoyment [i.e.,
+16|81|6|and has made for you from
+16|81|11|and has made for you garments
+16|81|19|Thus does He
+16|86|5|they will say,
+16|86|9|whom we used
+16|86|14|But they will
+16|86|17|"Indeed, you are
+16|87|5|and lost from
+16|89|9|And We will
+16|89|14|And We have
+16|90|13|He admonishes you
+16|91|15|Indeed, Allāh knows
+16|92|9|[by] taking your
+16|92|13|because one community
+16|92|20|Allāh only tries
+16|92|24|And He will
+16|93|13|And you will
+16|94|5|lest a foot
+16|94|9|and you would taste
+16|94|11|for what [people]
+16|94|16|and you would have
+16|95|6|Indeed, what is
+16|96|7|And We will
+16|97|9|We will surely cause
+16|97|12|and We will
+16|101|13|But most of
+16|103|7|The tongue of
+16|105|8|and it is
+16|106|6|except for one
+16|106|12|But those who
+16|106|17|upon them is
+16|106|21|and for them
+16|108|8|and it is
+16|110|9|and thereafter fought
+16|110|12|indeed, your Lord,
+16|112|7|its provision coming
+16|112|10|from every location,
+16|112|13|but it denied
+16|112|14|the favors of
+16|112|16|So Allāh made
+16|112|20|and fear for
+16|115|12|But whoever is
+16|116|14|Indeed, those who
+16|118|9|And We did
+16|119|7|and then repent
+16|119|9|after that and
+16|119|13|indeed, your Lord,
+16|121|2|He [i.e., Allāh]
+16|122|4|and indeed, in
+16|123|8|and he was
+16|124|7|And indeed, your
+16|125|11|Indeed, your Lord
+16|126|7|But if you
+16|127|5|And do not
+17|1|17|Indeed, He is
+17|3|5|Indeed, he was
+17|5|14|and it was
+17|7|4|and if you
+17|7|7|Then when the
+17|7|13|and to enter
+17|7|19|and to destroy
+17|8|4|But if you
+17|8|7|And We have
+17|11|5|and man is
+17|12|4|and We erased
+17|12|7|and made the
+17|12|11|that you may
+17|12|15|and may know
+17|12|19|And everything We
+17|13|6|and We will
+17|15|5|And whoever errs
+17|15|10|And no bearer
+17|15|15|And never would
+17|17|7|And sufficient is
+17|18|11|Then We have
+17|18|16|censured and banished.
+17|20|7|And never has
+17|21|6|But the Hereafter
+17|23|8|Whether one or
+17|23|15|say not to
+17|23|21|but speak to
+17|25|5|If you should
+17|27|5|and ever has
+17|30|7|Indeed He is
+17|31|5|We provide for
+17|31|8|Indeed, their killing
+17|32|3|Indeed, it is
+17|33|8|And whoever is
+17|33|11|We have given
+17|33|19|Indeed, he has
+17|34|11|And fulfill [every]
+17|34|13|Indeed, the commitment
+17|35|7|That is the
+17|36|7|Indeed, the hearing,
+17|37|5|Indeed, you will
+17|39|7|And, [O mankind],
+17|40|7|Indeed, you say
+17|44|7|And there is
+17|44|13|but you do
+17|44|17|Indeed, He is
+17|46|9|And when you
+17|47|5|when they listen
+17|47|8|and [of] when
+17|47|11|when the wrongdoers
+17|51|6|And they will
+17|51|9|Say, "He who
+17|51|14|Then they will
+17|51|20|Say, "Perhaps it
+17|53|6|Indeed, Satan induces
+17|53|10|Indeed Satan is
+17|54|10|And We have
+17|55|6|And We have
+17|55|12|and to David
+17|57|13|Indeed, the punishment
+17|58|13|That has ever
+17|59|10|And We gave
+17|59|16|And We send
+17|60|7|And We did
+17|60|19|And We threaten
+17|62|6|If You delay
+17|62|11|I will surely
+17|64|14|But Satan does
+17|65|6|And sufficient is
+17|66|10|Indeed, He is
+17|67|10|But when He
+17|67|15|And ever is
+17|69|7|and send upon
+17|69|12|and drown you
+17|69|15|Then you would
+17|70|8|and provided for
+17|70|11|and preferred them
+17|70|12|over much of
+17|71|5|Then whoever is
+17|77|7|and you will
+17|78|9|Indeed, the recitation
+17|81|5|Indeed is falsehood,
+17|85|3|Say, "The soul
+17|87|4|Indeed, His favor
+17|88|11|they could not
+17|88|14|even if they
+17|93|18|Say, "Exalted is
+17|96|6|Indeed He is
+17|97|5|and whoever He
+17|97|13|and We will
+17|97|16|[fallen] on their
+17|97|21|Their refuge is
+17|97|23|every time it
+17|98|5|and said,
+17|98|6|"When we are
+17|98|10|will we [truly]
+17|99|8|is [the one]
+17|99|13|And He has
+17|99|16|about which there
+17|99|19|But the wrongdoers
+17|100|11|And ever has
+17|101|6|so ask the
+17|101|11|and Pharaoh said
+17|101|14|"Indeed I think,
+17|102|11|and indeed I
+17|105|4|And We have
+17|107|6|Indeed, those who
+17|110|6|Whichever [name] you
+17|110|12|And do not
+17|111|7|and has had
+17|111|13|and has no
+18|2|6|and to give
+18|5|7|Grave is the
+18|5|12|they speak not
+18|13|5|Indeed, they were
+18|14|5|and said, "Our
+18|14|10|Never will we
+18|14|15|We would have
+18|15|6|Why do they
+18|15|11|And who is
+18|16|6|retreat to the
+18|16|14|and will prepare
+18|17|9|and when it
+18|17|18|That was from
+18|17|22|He whom Allāh
+18|17|27|but he whom
+18|18|4|And We turned
+18|18|9|while their dog
+18|18|13|If you had
+18|19|4|Said a speaker
+18|19|9|They said, "We
+18|19|15|They said, "Your
+18|19|26|and let him look
+18|19|27|to which is
+18|19|30|and bring you
+18|19|33|and let him be
+18|19|34|And let no
+18|21|3|that they [who
+18|21|13|[That was] when
+18|21|17|and [then] said,
+18|21|24|Said those who
+18|22|4|and they will say there were five,
+18|22|10|and they will say there were seven,
+18|22|14|Say, [O Muḥammad],
+18|22|22|So do not
+18|24|4|And remember your
+18|24|8|and say, "Perhaps
+18|26|5|He has [knowledge
+18|26|9|How Seeing is
+18|26|12|They have not
+18|28|10|And let not
+18|28|14|desiring adornments of
+18|28|18|and do not
+18|29|4|so whoever wills
+18|29|10|Indeed, We have
+18|29|17|And if they
+18|29|24|Wretched is the
+18|31|8|They will be
+18|31|12|of gold and
+18|31|14|and will wear
+18|31|16|-|other word order
+18|31|20|reclining therein on
+18|31|22|on adorned couches.
+18|31|24|Excellent is the
+18|33|8|And We caused
+18|37|5|"Have you disbelieved
+18|37|13|and then proportioned
+18|39|12|Although you see
+18|40|7|and will send
+18|40|10|from the sky,
+18|40|12|and it will
+18|42|9|while it had
+18|42|11|upon its trellises,
+18|42|13|and said, "Oh,
+18|42|15|I had not
+18|44|4|He is best
+18|45|9|and the vegetation
+18|45|13|and [then] it
+18|45|15|scattered by the
+18|45|17|And Allāh is
+18|46|5|But the enduring
+18|48|10|But you claimed
+18|49|7|and they will
+18|49|9|What is this
+18|49|12|that leaves nothing
+18|49|17|except that it
+18|49|19|And they will
+18|49|23|And your Lord
+18|50|15|Then will you
+18|50|23|Wretched it is
+18|54|9|but man has
+18|55|8|and from asking
+18|55|10|except that there
+18|55|15|or that the
+18|56|6|And those who
+18|56|13|and have taken
+18|57|12|Indeed, We have
+18|57|22|And if you
+18|58|4|If He were
+18|58|11|Rather, for them
+18|63|15|And it took
+18|64|5|So they returned,
+18|71|7|[Moses] said,
+18|74|6|[Moses] said,
+18|74|10|for other than
+18|74|12|You have certainly
+18|76|8|You have obtained
+18|77|8|but they refused
+18|77|11|And they found
+18|77|18|[Moses] said,
+18|78|5|I will inform
+18|79|10|as there was
+18|79|13|who seized every
+18|82|7|and there was
+18|82|11|and their father
+18|82|14|So your Lord
+18|82|16|that they reach
+18|82|21|as a mercy
+18|82|24|And I did
+18|82|28|That is the
+18|83|4|Say, "I will
+18|86|13|We [i.e., Allāh]
+18|88|8|and we [i.e.,
+18|91|1|And We had
+18|94|9|So may we
+18|94|13|that you might
+18|96|3|until, when he
+18|96|10|until when he
+18|96|16|that I may
+18|98|5|but when the
+18|98|11|and ever is
+18|99|6|and [then] the
+18|102|9|Indeed, We have
+18|110|11|So whoever would
+19|6|5|And make him,
+19|10|5|He said, "Your
+19|12|4|And We gave
+19|17|4|Then We sent
+19|17|7|and he represented
+19|21|7|and We will
+19|21|12|And it is
+19|26|4|And if you
+19|26|9|say, 'Indeed, I
+19|26|14|so I will
+19|27|4|They said, "O
+19|29|2|They said, "How
+19|34|4|the word of
+19|35|7|exalted is He!
+19|35|8|When He decrees
+19|36|5|That is a
+19|37|4|so woe to
+19|38|5|but the wrongdoers
+19|41|4|Indeed, he was
+19|44|4|Indeed Satan has
+19|46|6|If you do
+19|47|6|Indeed, He is
+19|49|11|and each [of
+19|51|4|Indeed, he was
+19|54|4|Indeed, he was
+19|56|4|Indeed, he was
+19|58|10|and of those We
+19|58|14|and of the
+19|58|17|and Israel [i.e.,
+19|58|18|and of those whom
+19|58|21|When the verses
+19|59|8|so they are
+19|61|7|Indeed, His promise
+19|62|6|and they will
+19|64|5|To Him belongs
+19|64|14|And never is
+19|65|8|Do you know
+19|71|4|This is upon
+19|73|5|those who disbelieve
+19|73|10|"Which of [our]
+19|73|14|and best in
+19|75|9|until, when they
+19|76|5|and the enduring
+19|79|1|We will record
+19|82|1|They [i.e., those
+19|84|3|We only count
+19|98|5|Do you perceive
+20|10|3|and said to
+20|10|9|perhaps I can
+20|10|13|or find at
+20|21|4|We will return
+20|39|15|And I bestowed
+20|40|9|So We restored
+20|40|12|that she might
+20|40|17|And you killed
+20|40|24|And you remained
+20|47|5|so send with
+20|47|11|We have come
+20|47|16|And peace will
+20|52|6|My Lord neither
+20|53|9|and sent down
+20|53|13|and produced thereby
+20|53|14|thereby categories of
+20|54|3|Indeed in that
+20|58|3|so make between
+20|58|9|-|other word order
+20|61|9|or He will
+20|61|11|and he has
+20|64|5|And he has
+20|66|3|And suddenly their
+20|69|7|What they have
+20|69|11|and the magician
+20|71|7|Indeed, he is
+20|71|12|So I will
+20|71|14|and your feet
+20|71|17|and I will
+20|71|21|and you will
+20|72|10|So decree whatever
+20|72|14|You can only
+20|73|11|And Allāh is
+20|76|8|And that is
+20|80|6|and We made
+20|80|10|and We sent
+20|81|11|And he upon
+20|86|6|He said, "O
+20|86|13|Then, was the
+20|87|5|but we were
+20|87|8|from the ornaments
+20|87|11|so we threw
+20|87|12|and thus did
+20|90|10|and indeed, your
+20|90|14|and obey my
+20|94|7|Indeed, I feared
+20|96|12|and thus did
+20|97|10|And indeed, you
+20|97|15|And look at
+20|97|22|We will surely
+20|98|8|He has encompassed
+20|99|8|And We have
+20|101|2|and evil it
+20|102|4|And We will
+20|108|6|and [all] voices
+20|111|4|And he will
+20|113|4|and have diversified
+20|113|8|that perhaps they
+20|114|4|And, [O Muḥammad],
+20|114|13|and say, "My
+20|121|11|And Adam disobeyed
+20|123|4|[your descendants] being
+20|123|7|And if there
+20|123|11|then whoever follows
+20|126|5|and thus will
+20|127|8|And the punishment
+20|128|11|Indeed in that
+20|130|4|and exalt [Allāh]
+20|130|12|and during periods
+20|130|16|and at the
+20|131|14|And the provision
+20|132|5|We ask you
+20|132|8|We provide for
+20|132|10|and the [best]
+20|133|6|Has there not
+20|134|6|they would have
+20|134|7|"Our Lord,
+20|134|8|why did You
+20|135|4|For you will
+21|3|2|And those who
+21|3|11|So would you
+21|4|7|and He is
+21|5|9|So let him
+21|5|11|just as the
+21|6|6|so will they
+21|7|7|so ask the
+21|10|6|Then will you
+21|17|5|We could have
+21|17|8|if [indeed] We
+21|18|9|And for you
+21|19|5|And those near
+21|22|7|So exalted is
+21|24|5|Say, [O Muḥammad],
+21|24|8|This [Qur’ān] is
+21|24|15|But most of
+21|26|4|Exalted is He!
+21|26|5|Rather, they are
+21|28|6|and they cannot
+21|28|11|And they, from
+21|29|10|Thus do We
+21|30|9|and then We
+21|30|10|and made from
+21|30|16|Then will they
+21|32|4|but they, from
+21|33|7|all [heavenly bodies]
+21|34|6|so if you
+21|35|4|And We test
+21|35|8|and to Us
+21|37|4|I will show
+21|42|7|But they are,
+21|43|6|They are unable
+21|44|8|Then do they
+21|44|16|Is it they
+21|45|4|But the deaf
+21|46|6|they would surely
+21|46|8|Indeed, we have
+21|47|9|And if there
+21|47|17|And sufficient are
+21|50|4|Then are you
+21|67|7|Then will you
+21|72|5|and all [of
+21|73|4|And We inspired
+21|73|8|establishment of prayer,
+21|73|10|and giving of
+21|73|12|and they were
+21|74|11|Indeed, they were
+21|75|3|Indeed, he was
+21|77|6|Indeed, they were
+21|79|2|and to each
+21|79|6|And We subjected
+21|79|12|And We were
+21|80|7|So will you
+21|81|10|And We are
+21|82|9|And We were
+21|84|7|And We gave
+21|84|9|and the like
+21|84|11|as mercy from
+21|84|14|and a reminder
+21|85|4|all were of
+21|86|3|Indeed, they were
+21|87|10|And he called
+21|87|11|within the darknesses,
+21|87|13|"There is no
+21|87|19|Indeed, I have
+21|88|5|And thus do
+21|90|8|Indeed, they used
+21|90|16|and they were
+21|91|3|so We blew
+21|91|7|and We made
+21|93|3|[but] all to
+21|97|3|then suddenly the
+21|97|9|"O woe to
+21|99|6|but all are
+21|102|3|while they are,
+21|104|6|As We began
+21|104|11|[That is] a
+21|104|13|Indeed, We will
+21|108|8|so will you
+21|109|6|And I know
+21|112|4|And our Lord
+22|1|4|Indeed, the convulsion
+22|2|7|and every pregnant
+22|2|12|and you will
+22|2|15|while they are
+22|5|8|then [consider that]
+22|5|10|from dust,
+22|5|12|then from a sperm-drop,
+22|5|15|then from a clinging
+22|5|18|and then from
+22|5|24|that We may
+22|5|26|And We settle
+22|5|34|then We bring
+22|5|37|and then [We
+22|5|40|And among you
+22|5|55|And you see
+22|5|62|it quivers and
+22|5|64|and grows [something]
+22|9|6|For him in
+22|11|7|If he is
+22|11|12|but if he
+22|11|18|He has lost
+22|11|21|That is what
+22|12|10|That is what
+22|13|6|how wretched the protector
+22|14|12|Indeed, Allāh does
+22|15|10|let him extend
+22|15|12|to the ceiling,
+22|15|14|then cut off
+22|15|17|will his effort
+22|17|16|Indeed Allāh is,
+22|18|14|the stars, the
+22|18|16|the trees, the
+22|18|17|the moving creatures
+22|18|18|and many of
+22|18|21|But upon many
+22|18|25|And he whom
+22|18|32|Indeed, Allāh does
+22|19|5|But those who
+22|23|12|They will be
+22|23|14|with bracelets of
+22|23|19|and their garments
+22|25|16|and [also] whoever
+22|26|10|and purify My
+22|26|12|for those who
+22|28|15|So eat of
+22|30|1|and whoever honors
+22|30|10|And permitted to
+22|30|17|So avoid the
+22|31|5|And he who
+22|31|12|and was snatched
+22|31|14|or the wind
+22|32|1|And whoever honors
+22|34|13|For your god
+22|34|18|And, [O Muḥammad],
+22|36|9|So mention the
+22|36|14|and when they
+22|36|22|Thus have We
+22|37|10|Thus have We
+22|37|18|and give good
+22|38|6|Indeed, Allāh does
+22|39|5|And indeed, Allāh
+22|40|11|And were it
+22|40|27|And Allāh will
+22|40|31|Indeed, Allāh is
+22|41|14|And to Allāh
+22|44|2|And Moses was
+22|44|4|so I prolonged
+22|44|8|and how [terrible]
+22|45|6|so it is
+22|45|10|and [how many] an
+22|46|13|For indeed, it
+22|47|6|And indeed, a
+22|52|8|except that when
+22|52|11|Satan threw into
+22|52|15|But Allāh abolishes
+22|52|20|then Allāh makes
+22|52|24|And Allāh is
+22|53|11|And indeed, the
+22|54|13|And indeed is
+22|56|5|So they who
+22|58|13|And indeed, it
+22|59|3|and indeed, Allāh
+22|60|1|And whoever responds
+22|60|12|Indeed, Allāh is
+22|63|11|Indeed, Allāh is
+22|64|7|And indeed, Allāh
+22|65|9|and the ships
+22|65|14|And He restrains
+22|65|22|Indeed Allāh, to
+22|66|7|Indeed, mankind is
+22|67|6|So, [O Muḥammad],
+22|67|10|but invite [them]
+22|67|13|Indeed, you are
+22|70|9|Indeed, that is
+22|70|13|Indeed that, for
+22|71|14|And there will
+22|72|11|They are almost
+22|72|17|Say, "Then shall
+22|72|22|[It is] the
+22|72|27|and wretched is
+22|73|6|Indeed, those you
+22|73|17|for it [i.e.,
+22|73|18|And if the
+22|73|25|Weak are the
+22|74|5|Indeed, Allāh is
+22|75|7|Indeed, Allāh is
+22|76|6|And to Allāh
+22|78|5|He has chosen
+22|78|14|[It is] the
+22|78|17|He [i.e., Allāh]
+22|78|32|So establish prayer
+22|78|40|and excellent is the protector,
+23|14|7|and We made [from]
+23|14|10|and We covered
+23|14|13|then We developed
+23|14|17|So blessed is
+23|18|8|And indeed, We
+23|19|7|in which for
+23|19|11|and from which
+23|21|5|We give you
+23|21|9|and for you
+23|21|13|and from them
+23|23|14|then will you
+23|24|11|who wishes to
+23|24|15|and if Allāh
+23|24|20|We have not
+23|27|7|and when Our
+23|27|12|put into it
+23|27|14|from each [creature]
+23|27|19|except him for
+23|27|25|And do not
+23|27|30|indeed, they are
+23|32|12|then will you
+23|33|9|-|other word order
+23|33|10|-|other word order
+23|33|13|"This is not
+23|33|16|a man like
+23|33|18|He eats of
+23|33|22|and drinks of
+23|41|5|Then away with
+23|44|4|Every time there
+23|44|10|so We made
+23|44|15|So away with
+23|51|7|Indeed I, of
+23|53|4|each faction, in
+23|56|4|Rather, they do
+23|62|5|and with Us
+23|62|9|and they will
+23|65|3|Indeed, by Us
+23|70|4|Rather, he brought
+23|71|9|Rather, We have
+23|72|6|and He is
+23|78|7|little are you
+23|80|8|Then will you
+23|85|2|Say, "Then will
+23|87|2|Say, "Then will
+23|89|2|Say, "Then how
+23|91|10|[If there had
+23|91|20|Exalted is Allāh
+23|96|5|We are most
+23|100|5|No! It is
+23|100|6|It is only
+23|100|10|and behind them
+23|109|8|so forgive us
+23|109|11|and You are
+23|114|5|if only you
+23|116|4|there is no
+23|117|14|Indeed, the disbelievers
+24|2|8|and do not
+24|2|12|in the religion
+24|2|21|And let a
+24|3|14|and that [i.e.,
+24|4|8|lash them with
+24|4|11|and do not
+24|4|16|And those are
+24|6|3|and have no
+24|6|9|then the witness
+24|6|13|[swearing] by Allāh
+24|6|14|that indeed, he
+24|11|6|Do not think
+24|11|10|rather, it is
+24|11|14|For every person
+24|11|21|and he who
+24|13|5|And when they
+24|15|10|and thought it
+24|15|12|while it was,
+24|18|4|and Allāh is
+24|19|15|And Allāh knows
+24|21|7|And whoever follows
+24|21|15|And if not
+24|21|31|and Allāh is
+24|22|15|and let them
+24|22|17|Would you not
+24|22|23|And Allāh is
+24|26|4|And good words
+24|26|8|Those [good people]
+24|26|12|For them is
+24|27|13|That is best
+24|28|10|And if it
+24|28|15|it is purer
+24|28|18|And Allāh is
+24|29|11|And Allāh knows
+24|30|7|That is purer
+24|30|10|Indeed, Allāh is
+24|31|7|and not expose their adornment except that
+24|31|14|and to wrap
+24|31|18|and not expose their adornment [i.e.,
+24|31|23|their fathers,
+24|31|25|their husbands' fathers,
+24|31|28|their sons,
+24|31|30|their husbands' sons,
+24|31|33|their brothers,
+24|31|35|their brothers' sons,
+24|31|38|their sisters' sons,
+24|31|41|their women,
+24|31|43|that which their
+24|31|46|-|other word order
+24|31|47|or those male
+24|31|49|-|other word order
+24|31|54|or children who
+24|31|56|who are not
+24|31|62|And let them
+24|31|70|And turn to
+24|32|7|If they should
+24|32|14|and Allāh is
+24|33|10|And those who
+24|33|16|then make a
+24|33|21|and give them
+24|33|27|And do not
+24|33|39|And if someone
+24|35|4|The example of
+24|35|9|the lamp is
+24|35|12|the glass as
+24|35|16|lit from [the
+24|35|21|neither of the
+24|35|25|whose oil would
+24|35|28|even if untouched
+24|35|32|Light upon light.
+24|35|35|Allāh guides to
+24|35|40|And Allāh presents
+24|35|44|and Allāh is
+24|37|9|and performance of
+24|37|11|and giving of
+24|37|13|They fear a
+24|37|15|in which the
+24|38|8|And Allāh gives
+24|39|5|which a thirsty
+24|39|8|until, when he
+24|39|14|but finds Allāh
+24|39|17|and He will
+24|39|19|and Allāh is
+24|40|13|darknesses, some of
+24|40|23|And he to
+24|41|12|Each [of them]
+24|41|17|and Allāh is
+24|42|4|and to Allāh
+24|43|9|then He makes
+24|43|12|and you see
+24|43|17|And He sends
+24|43|25|and He strikes
+24|43|26|with it whom
+24|43|29|and averts it
+24|43|33|The flash of
+24|44|4|Indeed in that
+24|45|6|And of them
+24|45|11|and of them are those that walk on two
+24|45|21|Allāh creates what
+24|45|25|Indeed, Allāh is
+24|46|4|And Allāh guides
+24|47|12|And those are
+24|50|12|Rather, it is
+24|51|15|And those are
+24|53|7|Say, "Do not
+24|53|10|[Such] obedience is
+24|53|12|Indeed, Allāh is
+24|54|5|but if you
+24|54|14|And if you
+24|54|17|And there is
+24|55|7|that He will surely grant
+24|55|15|and that He will surely establish
+24|55|18|which He has
+24|55|21|and that He will surely substitute
+24|55|26|[for] they worship
+24|55|31|But whoever disbelieves
+24|57|7|Their refuge will
+24|57|9|and how wretched
+24|58|7|-|other word order
+24|58|14|before the dawn
+24|58|23|and after the
+24|58|27|[These are] three
+24|58|30|There is no
+24|58|36|for they continually
+24|58|41|Thus does Allāh
+24|58|46|and Allāh is
+24|59|11|Thus does Allāh
+24|59|16|and Allāh is
+24|60|7|there is no
+24|60|13|[but] not displaying
+24|60|16|But to modestly
+24|60|19|for them. And
+24|60|20|And Allāh is
+24|61|12|nor upon yourselves
+24|61|15|when you eat
+24|61|17|from your [own]
+24|61|19|or the houses of your fathers
+24|61|22|or the houses of your mothers
+24|61|25|or the houses of your brothers
+24|61|28|or the houses of your sisters
+24|61|31|or the houses of your father's brothers
+24|61|34|or the houses of your father's sisters
+24|61|37|or the houses of your mother's brothers
+24|61|40|or the houses of your mother's sisters
+24|61|43|or [from houses]
+24|61|49|There is no
+24|61|57|But when you
+24|61|69|Thus does Allāh
+24|62|16|Indeed, those who
+24|62|24|So when they
+24|62|35|Indeed, Allāh is
+24|63|8|Already Allāh knows
+24|63|15|So let those
+24|64|7|Already He knows
+24|64|18|And Allāh is
+25|2|5|and who has not
+25|2|8|and has not had
+25|3|9|and possess not for
+25|3|13|-|its "not" is in the part before
+25|3|15|and possess not [power
+25|4|12|But they have committed
+25|6|8|Indeed, He is
+25|8|10|And the wrongdoers
+25|11|3|and We have
+25|15|9|It will be
+25|16|5|It is ever
+25|18|12|But You provided
+25|18|14|and their fathers
+25|19|9|And whoever commits
+25|20|12|And We have made
+25|20|17|And ever is
+25|21|12|They have certainly
+25|26|4|And it will
+25|29|7|And ever is
+25|31|7|But sufficient is
+25|32|9|Thus [it is]
+25|32|13|And We have spaced
+25|37|6|and We made
+25|37|9|And We have prepared
+25|39|4|and each We
+25|40|8|So have they
+25|40|11|But they are
+25|42|9|But they are
+25|44|7|They are not
+25|44|11|Rather, they are
+25|48|8|and We send
+25|54|9|And ever is
+25|55|9|and the disbeliever
+25|58|8|And sufficient is
+25|59|13|the Most Merciful,
+25|65|7|Indeed, its punishment
+25|68|17|And whoever should
+25|70|12|And ever is
+25|76|2|Good is the
+25|77|7|For you [disbelievers]
+26|8|4|but most of
+26|11|2|Will they not
+26|15|2|Go both of
+26|15|4|indeed, We are
+26|24|6|if you should
+26|28|6|if you were
+26|49|7|Indeed, he is
+26|49|12|but you are
+26|49|14|I will surely cut
+26|50|3|Indeed, to our
+26|62|2|Indeed, with me
+26|67|4|but most of
+26|86|2|Indeed, he has
+26|103|4|but most of
+26|109|5|My payment is
+26|113|5|if you [could]
+26|121|4|but most of
+26|127|5|My payment is
+26|139|2|Indeed in that
+26|139|6|but most of
+26|145|5|My payment is
+26|158|2|Indeed in that
+26|158|6|but most of
+26|164|5|My payment is
+26|166|7|But you are
+26|173|3|and evil was
+26|174|4|but most of
+26|180|5|My payment is
+26|189|5|Indeed, it was
+26|190|4|but most of
+26|227|13|And those who
+27|1|1|These are the
+27|7|4|"Indeed, I have
+27|7|7|I will bring
+27|7|10|or will bring
+27|7|13|-|other word order
+27|10|2|But when he
+27|10|11|[Allāh said], "O Moses,
+27|12|15|Indeed, they have
+27|14|6|So see how
+27|15|5|and they said,
+27|16|3|He said, "O
+27|16|13|Indeed, this is
+27|18|6|an ant said,
+27|18|12|that you not
+27|18|16|while they perceive
+27|19|4|and said, "My
+27|19|10|which You have
+27|19|15|and to do
+27|19|18|of which You
+27|19|19|And admit me
+27|19|21|into [the ranks
+27|21|3|or slaughter him
+27|21|5|unless he brings
+27|24|7|and Satan has
+27|24|11|and averted them
+27|24|14|so they are
+27|34|11|And thus do
+27|36|6|But what Allāh
+27|36|12|Rather, it is
+27|37|8|and we will
+27|37|11|and they will
+27|39|12|and indeed, I
+27|40|14|And when [Solomon]
+27|40|27|And whoever is grateful
+27|40|32|And whoever is ungrateful
+27|42|5|She said, "[It
+27|42|8|[Solomon said], "And
+27|43|7|Indeed, she was
+27|44|4|But when she
+27|44|11|He said, "Indeed,
+27|44|17|She said, "My
+27|46|7|Why do you
+27|47|5|He said, "Your
+27|47|9|Rather, you are
+27|49|5|Then we will
+27|49|8|'We did not
+27|49|12|and indeed, we
+27|52|5|Indeed in that
+27|55|7|Rather, you are
+27|56|12|Indeed, they are
+27|58|3|and evil was
+27|59|8|Is Allāh better
+27|60|4|and sent down
+27|60|9|causing to grow
+27|60|11|gardens of joyful
+27|60|14|which you could
+27|60|20|Is there a
+27|60|23|[No], but they
+27|61|14|Is there a
+27|61|17|[No], but most
+27|62|10|Is there a
+27|62|13|Little do you
+27|63|13|Is there a
+27|63|16|High is Allāh
+27|64|10|Is there a
+27|64|13|Say, "Produce
+27|65|10|and they do
+27|66|5|Rather, they are in
+27|66|10|Rather, they are, concerning
+27|78|5|And He is
+27|79|3|indeed, you are
+27|81|6|You will only
+27|82|4|We will bring
+27|82|10|[saying] that the
+27|84|3|He will say,
+27|84|10|or what [was
+27|86|9|Indeed in that
+27|87|15|And all will
+27|88|8|[It is] the
+27|88|14|Indeed, He is
+27|89|6|and they, from
+27|90|7|[and it will
+27|91|12|And I am
+27|92|3|And whoever is guided
+27|92|8|and whoever strays
+27|93|6|And your Lord
+28|4|8|oppressing a sector
+28|4|11|slaughtering their
+28|4|13|and keeping their
+28|4|15|Indeed, he was
+28|7|6|but when you
+28|7|12|and do not fear
+28|7|16|Indeed, We will
+28|8|7|Indeed, Pharaoh and
+28|9|7|Do not kill
+28|9|9|perhaps he may
+28|9|15|And they perceived
+28|10|5|She was about
+28|10|14|that she would
+28|11|3|so she watched
+28|12|5|so she said,
+28|12|13|while they are
+28|13|6|and not grieve
+28|13|8|and that she would
+28|13|13|But most of
+28|14|7|And thus do
+28|15|7|and found therein
+28|15|11|one from his faction and
+28|15|17|And the one
+28|15|25|so Moses struck
+28|15|29|[Moses] said, "This
+28|15|34|Indeed, he is
+28|16|9|Indeed, He is
+28|18|10|Moses said to
+28|19|9|he said, "O
+28|19|11|do you intend
+28|19|14|as you killed
+28|19|18|You only want
+28|20|6|He said, "O
+28|20|11|over you [intending]
+28|20|13|so leave [the
+28|20|14|indeed, I am
+28|23|10|and he found aside
+28|23|15|He said, "What
+28|23|18|They said, "We
+28|23|24|and our father
+28|25|5|She said, "Indeed,
+28|25|9|that he may
+28|25|14|So when he
+28|26|4|Indeed, the best
+28|27|13|but if you
+28|27|18|And I do
+28|27|23|You will find
+28|28|4|Whichever of the
+28|28|10|and Allāh, over
+28|29|11|He said to
+28|29|14|indeed, I have
+28|29|17|Perhaps I will
+28|29|21|or burning wood
+28|30|12|"O Moses, indeed
+28|30|14|indeed I am
+28|31|3|But when he
+28|31|12|[Allāh said], "O
+28|31|16|Indeed, you are
+28|32|14|for those are
+28|32|18|to Pharaoh and
+28|32|21|Indeed, they have
+28|34|6|so send him
+28|34|10|Indeed, I fear
+28|35|10|[It will be] through
+28|36|5|they said, "This
+28|36|11|and we have
+28|37|14|Indeed, wrongdoers do
+28|38|10|Then ignite for
+28|38|15|and make for
+28|38|18|that I may
+28|38|23|And indeed, I
+28|40|5|So see how
+28|41|5|and on the
+28|42|5|and on the
+28|43|10|as enlightenment for
+28|43|12|and guidance and
+28|45|6|And you were
+28|46|6|but [were sent]
+28|46|10|to warn a
+28|46|12|to whom no
+28|46|16|before you that
+28|47|7|and they would
+28|47|8|"Our Lord, why
+28|47|9|why did You
+28|47|13|so we could
+28|48|12|Did they not
+28|48|19|They said, "[They
+28|50|8|And who is
+28|50|17|Indeed, Allāh does
+28|53|6|indeed, it is
+28|53|10|Indeed we were,
+28|54|6|and [because] they
+28|54|9|and from what
+28|56|10|And He is
+28|57|8|Have We not
+28|57|18|as provision from
+28|57|21|But most of
+28|58|6|and those are
+28|58|14|And it is
+28|59|13|And We would
+28|60|8|And what is
+28|60|13|so will you
+28|61|6|like he for
+28|61|11|[but] then he
+28|63|12|We declare our
+28|63|14|They did not
+28|64|9|If only they
+28|68|5|not for them
+28|68|9|Exalted is Allāh
+28|70|6|To Him is
+28|70|11|And His is
+28|71|17|Then will you
+28|72|11|what deity other
+28|72|19|Then will you
+28|75|5|and say, "Produce
+28|75|8|and they will
+28|75|9|that the truth
+28|76|4|the people of
+28|76|8|And We gave
+28|76|11|whose keys would
+28|76|18|thereupon his people
+28|76|24|Indeed, Allāh does
+28|77|6|and [yet], do
+28|77|11|And do good
+28|77|16|And desire not
+28|77|21|Indeed, Allāh does
+28|78|6|Did he not
+28|78|23|But the criminals,
+28|79|5|Those who desired
+28|79|16|Indeed, he is
+28|80|12|And none are
+28|81|4|And there was
+28|81|13|nor was he
+28|82|5|to say, "Oh,
+28|82|15|If not that
+28|82|22|Oh, how the
+28|83|12|And the [best]
+28|84|6|and whoever comes
+28|85|8|Say, "My
+28|86|11|So do not
+28|87|9|And invite [people]
+28|87|12|And never be
+28|88|6|There is no
+28|88|10|Everything will be
+28|88|15|His is the
+29|3|5|and Allāh will
+29|4|7|Evil is what
+29|5|9|And He is
+29|6|5|Indeed, Allāh is
+29|7|4|We will surely
+29|7|7|and will surely
+29|8|4|But if they
+29|8|15|To Me is
+29|10|6|but when one
+29|10|10|he considers the
+29|10|15|But if victory
+29|10|24|Is not Allāh
+29|12|16|Indeed, they are
+29|13|5|and they will
+29|16|7|That is best
+29|17|8|Indeed, those you
+29|17|18|So seek from
+29|17|25|To Him you
+29|18|7|And there is
+29|19|8|Indeed that, for
+29|20|8|Then Allāh will
+29|20|13|Indeed Allāh, over
+29|21|6|and to Him
+29|22|8|And you have
+29|23|5|those have despaired
+29|23|9|and they will
+29|24|14|Indeed in that
+29|25|12|Then on the
+29|26|3|[Abraham] said, "Indeed,
+29|26|8|Indeed, He is
+29|27|4|and placed in
+29|27|9|And We gave him
+29|27|13|and indeed, he
+29|29|9|And the answer
+29|31|11|Indeed, its people
+29|32|4|They said, "We
+29|32|9|We will surely
+29|33|10|They said, "Fear
+29|33|13|nor grieve.
+29|33|15|Indeed, we will
+29|38|7|And Satan had
+29|38|11|and averted them
+29|39|3|And Moses had
+29|40|3|and among them were those upon
+29|40|12|and among them were those whom We caused
+29|40|17|and among them were those whom We drowned
+29|40|20|And Allāh would
+29|41|7|is like that
+29|41|9|who takes [i.e.,
+29|41|11|And indeed, the
+29|41|16|if they only
+29|42|9|And He is
+29|43|4|but none will
+29|44|5|Indeed in that
+29|45|8|Indeed, prayer prohibits
+29|45|14|and the remembrance
+29|45|17|And Allāh knows
+29|46|12|and say, "We
+29|46|14|in that which
+29|46|19|And our God
+29|46|22|and we are
+29|47|4|And those to
+29|47|9|And among these
+29|47|14|And none reject
+29|48|10|Then [i.e., otherwise]
+29|49|9|And none reject
+29|50|7|Say, "The signs
+29|50|12|and I am
+29|51|8|Indeed in that
+29|52|6|He knows what
+29|52|11|And they who
+29|53|2|And if not
+29|53|7|But it will
+29|57|4|Then to Us
+29|58|4|We will surely
+29|58|8|beneath which rivers
+29|58|14|Excellent is the
+29|60|9|And He is
+29|61|11|Then how are
+29|62|9|Indeed Allāh is,
+29|63|7|and gives life
+29|63|13|they would surely
+29|63|15|Say, "Praise
+29|63|18|but most of
+29|64|7|And indeed, the
+29|64|12|if only they
+29|66|4|But they are
+29|67|10|Then in falsehood
+29|68|12|Is there not
+29|69|5|And indeed, Allāh
+30|4|3|To Allāh belongs
+30|4|9|And that day
+30|5|2|He gives victory
+30|5|5|and He is
+30|6|2|Allāh does not
+30|8|4|Allāh has not
+30|8|15|And indeed, many
+30|9|11|They were greater
+30|9|15|and they plowed
+30|9|17|and built it
+30|9|21|and their messengers
+30|9|24|And Allāh would
+30|9|28|but they were
+30|19|12|And thus will
+30|21|14|Indeed in that
+30|22|8|Indeed in that
+30|23|8|Indeed in that
+30|24|15|Indeed in that
+30|25|7|Then when He
+30|26|5|All are to
+30|27|9|To Him belongs
+30|27|15|And He is
+30|28|5|Do you have
+30|28|16|so that you
+30|28|19|[and] would fear
+30|28|22|Thus do We
+30|29|7|Then who can
+30|29|12|And for them
+30|30|4|[Adhere to] the
+30|30|10|No change should
+30|30|14|That is the
+30|32|6|every faction rejoicing
+30|33|4|they call upon
+30|33|8|Then when He
+30|33|16|associate others with
+30|34|3|Then enjoy yourselves,
+30|36|6|but if evil
+30|37|9|Indeed in that
+30|38|7|That is best
+30|38|13|and it is
+30|39|12|But what you
+30|40|9|Are there any
+30|40|18|Exalted is He
+30|42|11|Most of them
+30|43|14|That Day, they
+30|44|4|And whoever does
+30|45|7|Indeed, He does
+30|46|6|and to let
+30|46|9|and so the
+30|46|12|and so you
+30|47|9|then We took
+30|47|13|and incumbent upon
+30|48|6|and spread them
+30|48|11|and He makes
+30|48|13|so you see
+30|48|18|And when He
+30|50|10|Indeed, that [same
+30|50|14|and He is
+30|53|6|You will only
+30|54|5|then made after weakness
+30|54|11|then made after strength
+30|54|18|He creates what
+30|54|21|and He is
+30|55|9|Thus they were
+30|56|13|and this is
+30|56|16|but you did
+30|58|9|But, [O Muḥammad],
+30|60|5|And let them
+31|5|5|and it is
+31|6|14|Those will have
+31|7|13|So give him
+31|9|2|[it is] the
+31|9|5|And He is
+31|10|5|and has cast
+31|10|12|and dispersed therein
+31|10|17|And We sent
+31|11|3|So show Me
+31|11|9|Rather, the wrongdoers
+31|12|7|And whoever is
+31|12|12|And whoever denies
+31|13|10|Indeed, association [with
+31|14|8|and his weaning
+31|14|11|Be grateful to
+31|14|15|to Me is
+31|15|11|do not obey
+31|15|13|but accompany them
+31|15|17|and follow the
+31|15|22|Then to Me
+31|15|25|and I will
+31|16|8|and should be
+31|16|11|or [anywhere] in
+31|16|20|Indeed, Allāh is
+31|17|12|Indeed, [all] that
+31|18|9|Indeed, Allāh does
+31|19|6|indeed, the most
+31|20|17|But of the
+31|21|14|Even if Satan
+31|22|11|And to Allāh
+31|23|5|To Us is
+31|23|10|Indeed, Allāh is
+31|25|8|Say, "[All] praise
+31|25|11|but most of
+31|26|5|Indeed, Allāh is
+31|27|17|Indeed, Allāh is
+31|28|7|Indeed, Allāh is
+31|29|12|and has subjected
+31|29|15|each running [its
+31|29|20|and that Allāh,
+31|31|12|Indeed in that
+31|32|15|And none rejects
+31|33|4|and fear a
+31|33|11|nor will a
+31|33|18|Indeed, the promise
+31|33|22|so let not
+31|34|11|And no soul
+31|34|17|and no soul
+31|34|23|Indeed, Allāh is
+32|3|3|Rather, it is
+32|3|8|that you may
+32|3|16|[so] perhaps they
+32|4|14|You have not
+32|4|22|so will you
+32|5|6|then it will
+32|5|15|of those which
+32|7|5|and began the
+32|9|6|and made for
+32|9|11|little are you
+32|10|9|Rather, they are,
+32|12|4|are hanging their
+32|12|11|so return us
+32|13|6|but the word
+32|13|10|[that] "I will
+32|14|8|And taste the
+32|14|11|for what you
+32|15|7|fall down in
+32|15|12|and they are
+32|16|4|they supplicate their
+32|16|8|and from what
+32|18|6|They are not
+32|19|5|for them will
+32|19|8|as accommodation for
+32|20|5|Every time they
+32|20|10|they will be
+32|20|12|while it is
+32|20|15|the punishment of
+32|22|9|Indeed We, from
+32|23|10|And We made
+32|23|12|for the Children
+32|24|7|and [when] they
+32|26|12|Indeed in that
+32|26|16|then do they
+32|27|15|Then do they
+33|1|8|Indeed, Allāh is
+33|2|6|Indeed Allāh is
+33|3|3|and sufficient is
+33|4|8|And He has not made your wives
+33|4|15|And He has not made your claimed
+33|4|19|That is [merely]
+33|4|22|but Allāh says
+33|5|6|But if you
+33|5|14|And there is
+33|5|24|And ever is
+33|6|5|and his wives
+33|6|7|And those of
+33|6|15|than the [other]
+33|6|18|except that you
+33|6|21|to your close
+33|6|24|That was in
+33|7|13|and We took
+33|8|4|And He has
+33|9|10|and We sent
+33|9|13|and armies [of
+33|9|16|And ever is
+33|10|7|and when eyes
+33|13|10|And a party
+33|13|21|They did not
+33|15|9|And ever is
+33|17|15|And they will
+33|18|9|and do not
+33|19|2|And when fear
+33|19|15|But when fear
+33|19|19|with sharp tongues,
+33|19|24|Those have not
+33|19|30|and ever is
+33|20|4|And if the companies
+33|20|16|And if they
+33|22|13|And it increased
+33|23|8|Among them is
+33|23|15|And they did
+33|24|11|Indeed, Allāh is
+33|25|8|And sufficient was
+33|25|12|and ever is
+33|26|8|and cast terror
+33|26|12|[so that] a
+33|27|7|And ever is
+33|28|4|"If you should
+33|28|10|then come, I
+33|28|11|I will provide
+33|30|11|and ever is
+33|31|7|We will give
+33|31|10|and We have
+33|32|6|If you fear
+33|32|8|then do not
+33|32|16|but speak with
+33|33|8|And establish prayer
+33|33|15|Allāh intends only
+33|34|9|Indeed, Allāh is
+33|35|9|the patient men
+33|35|11|the humble men
+33|35|12|and humble women,
+33|35|13|the charitable men
+33|35|15|the fasting men
+33|35|17|the men who guard
+33|35|19|and the women who do so,
+33|35|20|and the men
+33|35|21|Allāh often and
+33|35|24|for them Allāh
+33|36|16|And whoever disobeys
+33|37|8|"Keep your wife
+33|37|11|and fear Allāh,"
+33|37|13|while you concealed
+33|37|19|And you feared
+33|37|21|while Allāh has
+33|37|25|So when Zayd
+33|37|30|We married her
+33|37|37|concerning the wives
+33|37|44|And ever is
+33|38|10|[This is] the
+33|38|17|And ever is
+33|39|10|And sufficient is
+33|40|12|And ever is
+33|43|10|And ever is
+33|44|4|And He has
+33|48|9|And sufficient is
+33|49|3|when you marry
+33|49|6|and then divorce
+33|49|12|then there is
+33|49|17|-|other word order
+33|49|18|So provide for
+33|50|9|and those your
+33|50|12|from what Allāh
+33|50|16|and the daughters of your paternal uncles
+33|50|18|and the daughters of your paternal aunts
+33|50|22|and the daughters of your maternal aunts
+33|50|24|who emigrated with
+33|50|27|and a believing
+33|50|29|if she gives
+33|50|32|to the Prophet
+33|50|33|[and] if the
+33|50|38|[this is] only
+33|50|43|We certainly know
+33|50|57|And ever is
+33|51|8|And any that
+33|51|15|That is more
+33|51|26|And Allāh knows
+33|51|31|And ever is
+33|52|19|And ever is
+33|53|7|except when you
+33|53|11|for a meal,
+33|53|16|But when you
+33|53|20|and when you
+33|53|23|without seeking to
+33|53|26|Indeed, that [behavior]
+33|53|33|But Allāh is
+33|53|38|And when you
+33|53|45|That is purer
+33|53|49|And it is
+33|53|63|Indeed, that would
+33|55|5|-|its "not" is in the part before
+33|55|7|-|its "not" is in the part before
+33|55|9|-|its "not" is in the part before
+33|55|12|-|its "not" is in the part before
+33|55|15|-|its "not" is in the part before
+33|55|17|-|its "not" is in the part before
+33|55|21|And fear Allāh.
+33|55|23|Indeed Allāh is
+33|56|6|O you who
+33|59|11|That is more
+33|59|17|And ever is
+33|60|8|-|other word order
+33|60|11|We will surely
+33|60|13|then they will
+33|61|1|wherever they are
+33|62|7|and you will
+33|63|4|Say, "Knowledge of
+33|63|9|And what may
+33|65|3|they will not
+33|69|12|And he, in
+33|71|6|And whoever obeys
+33|72|7|and they declined
+33|72|10|and feared it;
+33|72|14|Indeed, he was
+33|73|11|And ever is
+34|1|14|And He is
+34|2|15|And He is
+34|3|6|Say, "Yes,
+34|3|12|Not absent from
+34|3|17|within the heavens
+34|3|22|-|its "not" is in the part before
+34|3|28|except that it
+34|4|5|Those will have
+34|8|7|Rather, they who
+34|9|11|If We should
+34|9|22|Indeed in that
+34|10|5|[We said], "O
+34|10|9|And We made
+34|11|6|and work [all
+34|11|8|Indeed I, of
+34|12|6|and We made
+34|12|10|And among the
+34|12|18|And whoever deviated
+34|13|11|[We said], "Work,
+34|13|15|And few of
+34|14|13|But when he
+34|15|6|two [fields of]
+34|15|10|[They were told],
+34|15|16|A good land
+34|16|5|and We replaced
+34|16|8|of bitter fruit,
+34|16|12|and something of
+34|17|4|And do We
+34|18|12|[saying], "Travel between
+34|19|12|Indeed in that
+34|21|16|And your Lord,
+34|22|7|They do not
+34|22|16|and they do
+34|22|21|nor is there
+34|23|8|[And those wait]
+34|23|17|They will say,
+34|23|19|And He is
+34|24|6|Say, "Allāh.
+34|24|8|And indeed, we
+34|27|6|No! Rather,
+34|27|7|Rather, He [alone]
+34|30|8|nor will you
+34|31|11|But if you
+34|31|18|refuting each others'
+34|31|23|Those who were
+34|31|26|to those who
+34|32|12|Rather, you were
+34|33|5|"Rather, [it was
+34|33|9|when you were
+34|33|14|and attribute to
+34|33|17|But they will
+34|33|28|Will they be
+34|36|8|but most of
+34|37|8|but it is
+34|37|11|and done righteousness.
+34|37|13|For them there
+34|37|14|-|no English words of its own
+34|39|11|But whatever thing
+34|39|17|and He is
+34|41|6|Rather, they used
+34|41|10|most of them
+34|42|8|and We will
+34|42|14|which you used
+34|43|5|they say, "This is not but a
+34|43|10|who wishes to
+34|43|13|from that which
+34|43|17|And they say,
+34|43|18|"This is not except
+34|43|23|And those who
+34|44|5|and We had
+34|45|11|so how [terrible]
+34|46|4|that you stand
+34|46|11|There is not
+34|46|15|He is only
+34|47|7|My payment is
+34|47|12|and He is,
+34|48|5|Knower of the
+34|49|3|and falsehood can
+34|50|7|But if I
+34|50|13|Indeed, He is
+34|53|5|and would assault
+34|54|10|Indeed, they were
+35|1|13|He increases in
+35|1|18|Indeed, Allāh is
+35|2|9|and whatever He
+35|2|16|And He is
+35|3|6|Is there any
+35|3|15|There is no
+35|3|19|so how are
+35|4|7|And to Allāh
+35|5|6|so let not
+35|5|10|and be not
+35|6|6|He only invites
+35|7|5|and those who
+35|8|7|For indeed, Allāh
+35|8|15|So do not
+35|8|20|Indeed, Allāh is
+35|9|6|and We drive
+35|9|10|and give life
+35|9|15|Thus is the
+35|10|7|To Him ascends
+35|10|14|But they who
+35|10|20|and the plotting
+35|11|10|And no female
+35|11|18|And no aged
+35|11|29|Indeed, that for
+35|12|3|One is fresh
+35|12|11|And from each
+35|12|19|and you see
+35|13|15|That is Allāh,
+35|13|20|And those whom
+35|14|10|And on the
+35|14|14|And none can
+35|15|6|while Allāh is
+35|18|5|And if a
+35|18|18|You can only
+35|18|26|And whoever purifies
+35|18|31|And to Allāh
+35|22|5|Indeed, Allāh causes
+35|22|10|but you cannot
+35|24|5|And there was
+35|25|7|Their messengers came
+35|25|10|and written ordinances
+35|26|4|and how [terrible]
+35|27|8|and We produce
+35|27|10|fruits of varying
+35|27|13|And in the
+35|28|7|Only those fear
+35|28|13|Indeed, Allāh is
+35|29|7|and spend [in
+35|29|10|secretly and publicly,
+35|29|12|[can] expect a
+35|30|5|Indeed, He is
+35|31|11|Indeed Allāh, of
+35|32|7|and among them is he who wrongs
+35|32|17|That [inheritance] is
+35|33|10|and their garments
+35|34|7|Indeed, our Lord
+35|35|6|There touches us
+35|35|10|and there touches
+35|36|14|Thus do We
+35|37|11|But did We
+35|37|20|So taste [the
+35|38|6|Indeed, He is
+35|39|6|And whoever disbelieves
+35|39|10|And the disbelief
+35|39|18|and the disbelief
+35|40|8|Show me what
+35|40|13|or have they
+35|40|18|Or have We
+35|40|21|so they are
+35|40|25|[No], rather, the
+35|41|7|And if they
+35|41|15|Indeed, He is
+35|42|12|But when a
+35|43|5|but the evil
+35|43|11|Then do they
+35|43|16|But you will
+35|43|21|and you will
+35|44|15|But Allāh is
+35|44|26|Indeed, He is
+35|45|12|But He defers
+35|45|14|for a specified
+35|45|17|And when their
+36|11|8|So give him
+36|12|8|and all things
+36|18|4|If you do
+36|19|3|Is it because
+36|19|5|Rather, you are
+36|23|4|[while], if the
+36|26|3|He said, "I
+36|30|3|There did not
+36|35|6|so will they
+36|38|4|That is the
+36|40|11|but each, in
+36|47|7|those who disbelieve
+36|47|12|"Should we feed
+36|47|18|You are not
+36|52|6|[The reply will
+36|60|9|[for] indeed, he
+36|61|2|This is a
+36|62|5|so did you
+36|68|5|so will they
+36|69|6|It is not
+36|73|4|so will they
+36|76|3|Indeed, We know
+36|78|5|He says, "Who
+36|79|6|and He is,
+36|81|10|Yes, [it is
+36|81|11|and He is
+37|9|1|and for them
+37|11|7|Indeed, We created
+37|24|1|indeed, they are
+37|30|6|but you were
+37|31|4|indeed, we will
+37|102|15|He said, "O
+37|102|20|You will find
+37|105|3|Indeed, We thus
+37|113|4|But among their
+37|138|1|Then will you
+37|151|2|-|other word order
+37|152|2|and indeed, they
+37|158|5|but the jinn
+37|170|2|so they are
+38|1|1|By the Qur’ān
+38|4|5|And the disbelievers
+38|5|4|Indeed, this is
+38|6|8|Indeed, this is
+38|8|5|Rather, they are
+38|8|11|Rather, they have
+38|10|7|Then let them
+38|13|5|Those are the
+38|17|9|indeed, he was
+38|19|2|all with him
+38|22|6|They said, "Fear
+38|22|9|[We are] two
+38|22|14|so judge between
+38|22|19|and guide us
+38|23|7|and I have
+38|23|10|so he said,
+38|24|7|And indeed, many
+38|24|20|and few are
+38|24|23|And David became
+38|25|3|and indeed, for
+38|26|10|and do not
+38|26|13|as it will
+38|26|17|Indeed, those who
+38|27|7|That is the
+38|27|11|so woe to
+38|30|3|An excellent servant,
+38|30|5|indeed he was
+38|33|2|and set about
+38|35|12|Indeed, You are
+38|42|2|this is a
+38|44|7|Indeed, We found
+38|44|10|an excellent servant.
+38|44|12|Indeed, he was
+38|48|5|and all are
+38|49|2|And indeed, for
+38|55|1|But indeed, for
+38|59|4|No welcome for
+38|59|7|Indeed, they will
+38|60|6|You, [our leaders],
+38|60|9|and wretched is
+38|65|4|and there is
+38|75|9|Were you arrogant
+39|3|4|And those who
+39|3|16|Indeed, Allāh will
+39|3|20|concerning that over
+39|3|25|Indeed, Allāh does
+39|4|11|Exalted is He;
+39|4|12|He is Allāh,
+39|5|4|He wraps the
+39|5|12|and has subjected
+39|5|15|each running [its
+39|5|19|Unquestionably, He is
+39|6|14|He creates you
+39|6|25|That is Allāh,
+39|6|30|There is no
+39|6|34|so how are
+39|7|6|And He does
+39|7|10|And if you
+39|7|14|and no bearer
+39|7|19|Then to your
+39|7|27|Indeed, He is
+39|8|8|then when He
+39|8|18|before, and
+39|8|20|and he attributes
+39|8|26|Say, "Enjoy your
+39|8|30|indeed, you are
+39|9|12|Say, "Are those
+39|9|20|Only they will
+39|10|6|For those who
+39|10|12|and the earth
+39|10|15|Indeed, the patient
+39|15|5|Say, "Indeed, the
+39|15|14|Unquestionably, that is
+39|16|9|By that Allāh
+39|16|14|O My servants,
+39|17|10|So give good
+39|18|5|Those are the
+39|18|9|and those are
+39|20|4|for them are
+39|20|10|beneath which rivers
+39|20|14|[This is] the
+39|20|16|Allāh does not
+39|21|12|then He produces
+39|21|16|of varying colors;
+39|21|18|then they dry
+39|21|25|Indeed in that
+39|22|10|Then woe to
+39|22|16|Those are in
+39|23|6|wherein is reiteration.
+39|23|7|The skins shiver
+39|23|13|then their skins
+39|23|16|-|other word order
+39|23|20|That is the
+39|23|27|And one whom
+39|24|7|And it will
+39|26|6|But the punishment
+39|26|9|if they only
+39|29|10|are they equal
+39|29|13|Praise be to
+39|29|15|But most of
+39|32|10|Is there not
+39|34|5|That is the
+39|36|4|And [yet], they
+39|36|8|And whoever Allāh
+39|37|7|Is not Allāh
+39|38|8|Say, "Then have
+39|38|15|If Allāh intended
+39|38|23|or if He
+39|38|30|Say, "Sufficient for
+39|38|33|upon Him [alone]
+39|39|7|and you are
+39|41|6|So whoever is
+39|41|9|and whoever goes
+39|41|14|And you are
+39|42|10|Then He keeps
+39|42|15|and releases the
+39|42|20|Indeed in that
+39|43|6|Say, "Even though
+39|44|4|To Him belongs
+39|44|8|Then to Him
+39|45|10|but when those
+39|46|8|You will judge
+39|46|12|concerning that over
+39|47|17|And there will
+39|49|15|Rather, it is
+39|51|4|And those who
+39|52|9|Indeed in that
+39|53|11|Indeed, Allāh forgives
+39|53|16|Indeed, it is
+39|60|9|Is there not
+39|62|4|and He is,
+39|63|4|And they who
+39|67|13|Exalted is He
+39|68|14|Then it will
+39|69|6|and the prophets
+39|69|11|in truth, and
+39|70|5|and He is
+39|71|6|until, when they
+39|71|9|its gates are
+39|71|11|and its keepers
+39|71|14|"Did there not
+39|71|16|messengers from yourselves,
+39|71|18|reciting to you
+39|71|22|and warning you
+39|71|26|They will say,
+39|72|6|and wretched is
+39|73|7|until, when they
+39|73|12|and its keepers
+39|73|16|be upon you;
+39|73|17|you have become
+39|74|13|And excellent is
+39|75|9|And it will
+39|75|12|and it will
+40|3|8|There is no
+40|3|12|to Him is
+40|5|7|and every nation
+40|5|12|and they disputed
+40|5|14|to [attempt to]
+40|5|18|and how [terrible]
+40|7|10|and ask forgiveness
+40|7|13|[saying], "Our Lord,
+40|7|19|so forgive those
+40|8|12|Indeed, it is
+40|9|2|And he whom
+40|9|8|And that is
+40|12|7|but if others
+40|12|11|So the judgement
+40|13|9|But none will
+40|16|3|nothing concerning them
+40|16|9|To whom belongs
+40|16|12|To Allāh, the
+40|17|6|No injustice today!
+40|17|9|Indeed, Allāh is
+40|18|8|For the wrongdoers
+40|20|3|while those they
+40|20|10|Indeed, Allāh -
+40|21|12|They were greater
+40|21|20|but Allāh seized
+40|21|23|And they had
+40|22|9|Indeed, He is
+40|25|5|they said, "Kill
+40|25|7|the sons of
+40|25|13|But the plan
+40|26|7|Indeed, I fear
+40|28|8|"Do you kill
+40|28|10|[merely] because he
+40|28|14|while he has
+40|28|19|And if he
+40|28|24|but if he
+40|28|31|Indeed, Allāh does
+40|29|14|Pharaoh said, "I
+40|31|9|And Allāh wants
+40|33|9|And whoever Allāh
+40|34|6|but you remained
+40|34|12|-|no English words of its own
+40|34|13|until when he
+40|34|23|Thus does Allāh
+40|35|8|great is hatred
+40|35|15|Thus does Allāh
+40|37|9|And thus was
+40|37|17|And the plan
+40|40|7|but whoever does
+40|40|16|those will enter
+40|40|19|being given provision
+40|43|5|has no [response
+40|43|13|and indeed, our
+40|43|15|is to Allāh,
+40|43|17|and indeed, the
+40|44|4|and I entrust
+40|44|8|Indeed, Allāh is
+40|45|5|and the people
+40|46|5|And the Day
+40|47|4|and the weak
+40|47|8|"Indeed, we were
+40|47|12|so will you
+40|50|6|They will say, "Yes."
+40|50|8|They will reply,
+40|50|10|but the supplication
+40|52|5|and they will have the curse,
+40|56|17|So seek refuge
+40|56|19|Indeed, it is
+40|58|10|Little do you
+40|60|5|Indeed, those who
+40|61|9|Indeed, Allāh is
+40|62|10|so how are
+40|64|8|and formed you
+40|64|9|and perfected your
+40|64|14|That is Allāh,
+40|64|17|then blessed is
+40|65|10|[All] praise is
+40|67|11|then He brings
+40|67|14|then [He develops
+40|67|20|And among you
+40|67|25|so that you
+40|68|4|and when He
+40|69|8|how are they
+40|70|7|they are going
+40|74|3|They will say,
+40|74|13|Thus does Allāh
+40|76|5|and wretched is
+40|77|5|And whether We
+40|78|14|And it was
+40|78|23|So when the
+40|82|11|They were more
+40|85|7|[It is] the
+41|4|2|but most of
+41|5|7|and in our
+41|5|10|and between us
+41|5|14|so work;
+41|5|15|indeed, we are
+41|6|5|to whom it
+41|6|11|so take a
+41|6|14|And woe to
+41|9|11|That is the
+41|10|7|and determined therein
+41|10|13|without distinction -
+41|11|6|and said to
+41|11|13|They said, "We
+41|12|10|And We adorned
+41|12|15|That is the
+41|14|12|They said, "If
+41|15|12|Did they not
+41|15|22|But they were
+41|16|13|but the punishment
+41|16|16|and they will
+41|21|5|They will say,
+41|21|12|and He created
+41|21|14|the first time,
+41|21|16|and to Him
+41|22|11|but you assumed
+41|22|12|you assumed
+41|22|13|that Allāh does
+41|24|5|and if they
+41|25|10|and the word
+41|25|13|among nations
+41|25|15|which had passed
+41|25|22|Indeed, they [all]
+41|28|5|For them therein
+41|28|9|as recompense for
+41|30|7|the angels will
+41|30|10|[saying], "Do not
+41|30|12|and do not
+41|30|14|but receive good
+41|31|7|And you will
+41|34|5|Repel [evil] by
+41|35|5|and none is
+41|36|7|Indeed, He is
+41|37|6|Do not prostrate
+41|39|12|Indeed, He who
+41|39|17|Indeed, He is
+41|40|8|So, is he
+41|40|19|Do whatever you
+41|40|22|indeed, He is
+41|41|6|And indeed, it
+41|42|9|[it is] a
+41|43|10|Indeed, your Lord
+41|44|8|Is it a
+41|44|10|Say, "It is,
+41|44|16|And those who
+41|44|25|Those are being
+41|45|6|And if not
+41|45|13|And indeed they
+41|46|4|and whoever does
+41|46|7|And your Lord
+41|47|4|And fruits emerge
+41|47|18|And the Day
+41|48|7|and they will
+41|49|6|but if evil
+41|50|8|he will surely
+41|50|11|and I do
+41|50|23|But We will
+41|51|7|but when evil
+41|53|11|But is it
+41|54|7|Unquestionably He is,
+42|4|7|and He is
+42|5|5|and the angels
+42|5|13|Unquestionably, it is
+42|7|5|that you may
+42|7|10|and warn of
+42|7|16|A party will
+42|8|12|And the wrongdoers
+42|9|5|But Allāh -
+42|9|8|and He gives
+42|9|11|and He is
+42|10|8|[Say], "That is
+42|11|3|He has made
+42|11|11|He multiplies you
+42|11|13|There is nothing
+42|11|16|and He is
+42|12|4|He extends provision
+42|12|9|Indeed He is,
+42|13|8|and that which
+42|13|11|and what We
+42|13|17|to establish the
+42|13|23|Difficult for those
+42|13|29|Allāh chooses for
+42|14|10|And if not
+42|14|20|And indeed, those
+42|15|2|and remain on
+42|15|5|and do not
+42|15|8|but say, "I
+42|15|15|and I have
+42|15|18|Allāh is our
+42|15|21|For us are
+42|15|25|There is no
+42|15|29|Allāh will bring
+42|15|32|and to Him
+42|16|9|their argument is
+42|16|13|and upon them
+42|16|15|and for them
+42|17|6|And what will
+42|18|6|but those who
+42|18|13|Unquestionably, those who
+42|19|6|And He is
+42|20|9|And whoever desires
+42|21|12|But if not
+42|21|17|And indeed, the
+42|22|8|And those who
+42|22|15|having whatever they
+42|22|20|That is what
+42|23|9|Say, [O Muḥammad],
+42|23|18|And whoever commits
+42|23|25|Indeed, Allāh is
+42|24|6|But if Allāh
+42|24|12|And Allāh eliminates
+42|24|18|Indeed, He is
+42|26|8|But the disbelievers
+42|27|13|Indeed He is,
+42|28|10|And He is
+42|29|10|And He, for
+42|31|5|And you have
+42|33|8|Indeed in that
+42|36|7|But what is
+42|40|4|but whoever pardons
+42|40|10|Indeed, He does
+42|42|11|Those will have
+42|44|9|And you will
+42|45|10|And those who
+42|45|21|Unquestionably, the wrongdoers
+42|46|9|And whoever Allāh
+42|47|12|No refuge will
+42|48|6|upon you is
+42|48|10|And indeed, when
+42|48|18|but if evil
+42|49|4|He creates what
+42|49|7|He gives to whom He wills female
+42|50|8|Indeed, He is
+42|51|12|or that He
+42|51|15|to reveal, by
+42|51|19|Indeed, He is
+42|52|6|You did not
+42|52|22|And indeed, [O
+42|53|10|Unquestionably, to Allāh
+43|11|10|thus will you
+43|13|10|and say,
+43|13|11|"Exalted is He
+43|13|16|and we could
+43|15|5|Indeed, man is
+43|19|7|Did they witness
+43|19|9|Their testimony will
+43|20|6|They have of
+43|20|11|They are not
+43|23|9|except that its
+43|23|10|its affluent said,
+43|23|12|"Indeed, we found
+43|23|17|and we are,
+43|24|8|They said, "Indeed
+43|25|2|then see how
+43|32|4|It is We
+43|32|11|and have raised
+43|32|20|But the mercy
+43|33|6|We would have
+43|33|7|for those who
+43|33|11|ceilings and stairways
+43|33|14|-|other word order
+43|35|1|But all that
+43|35|8|And the Hereafter
+43|38|9|and what a
+43|43|4|Indeed, you are
+43|44|4|and you [all]
+43|48|9|and We seized
+43|51|15|then do you
+43|54|3|Indeed, they were
+43|58|5|They did not
+43|58|10|But, [in fact],
+43|61|7|This is a
+43|62|3|Indeed, he is
+43|63|4|he said, "I
+43|63|8|and to make
+43|63|14|so fear Allāh
+43|64|6|This is a
+43|65|4|so woe to
+43|71|6|And therein is
+43|71|12|and you will
+43|77|5|He will say,
+43|80|7|Yes, [We do],
+43|84|8|And He is
+43|87|6|So how are
+43|89|4|But they are
+44|3|5|Indeed, We were
+44|5|3|Indeed, We were
+44|6|3|Indeed, He is
+44|7|5|if you would
+44|8|6|[He is] your
+44|11|2|this is a
+44|15|4|Indeed, you [disbelievers]
+44|18|5|Indeed, I am
+44|19|5|Indeed, I have
+44|24|3|Indeed, they are
+44|28|1|And We caused
+44|31|2|Indeed, he was
+44|37|8|We destroyed them,
+44|37|9|[for] indeed, they
+44|42|4|Indeed, He is
+44|56|7|and He will
+44|57|3|That is what
+45|5|10|and gives life
+45|5|15|and [in His]
+45|6|6|Then in what
+45|8|11|So give him
+45|9|7|Those will have
+45|10|3|and what they
+45|10|16|And they will
+45|11|2|And those who
+45|13|10|Indeed in that
+45|15|4|and whoever does
+45|15|7|Then to your
+45|16|7|and We provided
+45|16|8|with good things
+45|16|10|and preferred them
+45|17|4|And they did
+45|17|14|Indeed, your Lord
+45|19|7|And indeed, the
+45|19|12|but Allāh is
+45|21|14|Evil is that
+45|23|9|and has set
+45|23|12|and his heart
+45|23|13|and put over
+45|23|17|So who will
+45|23|22|Then will you
+45|24|12|And they have
+45|24|17|they are only
+45|25|5|their argument is
+45|25|11|"Bring [back] our
+45|26|5|then He will
+45|26|13|but most of
+45|27|4|And the Day
+45|28|4|Every nation will
+45|28|9|[and told], "Today
+45|29|5|Indeed, We were
+45|30|9|That is what
+45|32|10|you said, 'We
+45|32|15|We assume only
+45|32|19|and we are
+45|35|9|So that Day
+45|37|5|and He is
+46|3|10|But those who
+46|4|12|or did they
+46|4|17|Bring me a
+46|4|22|or a [remaining]
+46|4|26|if you should
+46|8|3|Say, "If I
+46|8|12|He is most
+46|8|17|Sufficient is He
+46|8|22|and He is
+46|9|13|I only follow
+46|10|9|while a witness
+46|10|11|-|other word order
+46|10|16|and believed while
+46|10|18|Indeed, Allāh does
+46|11|11|And when they
+46|12|6|And this is
+46|15|4|His mother carried
+46|15|9|and his gestation
+46|15|13|[He grows] until,
+46|15|20|he says, "My
+46|15|23|to be grateful
+46|15|26|which You have
+46|15|31|and to work
+46|15|35|and make righteous
+46|15|39|Indeed, I have
+46|16|7|and overlook their
+46|16|13|[That is] the
+46|17|8|when generations before
+46|17|13|while they call
+46|17|16|[and to their son],
+46|17|18|Indeed, the promise
+46|17|22|But he says,
+46|18|14|Indeed, they [all]
+46|19|4|and [it is]
+46|20|13|so this Day
+46|20|17|because you were arrogant
+46|21|15|[saying], "Do not
+46|21|19|Indeed, I fear
+46|24|9|Rather, it is
+46|24|14|a wind, within
+46|25|10|Thus do We
+46|26|6|and We made
+46|26|9|and vision and hearts [i.e.,
+46|26|11|But their hearing
+46|26|15|-|other word order
+46|26|17|-|other word order
+46|26|21|when they were
+46|26|23|[continually] rejecting the
+46|26|26|and they were
+46|28|9|But they had
+46|28|12|And that was
+46|29|8|And when they
+46|29|12|And when it
+46|30|9|confirming what was
+46|30|10|what was before
+46|30|13|which guides to
+46|30|16|and to a
+46|32|14|Those are in
+46|33|16|Yes. Indeed,
+46|33|17|Indeed, He is
+46|34|9|They will say,
+46|34|12|He will say,
+46|35|10|It will be
+46|35|21|[This is] notification.
+46|35|22|And will [any]
+47|2|13|He will remove
+47|2|16|and amend their
+47|3|13|Thus does Allāh
+47|4|6|until, when you
+47|4|9|then secure
+47|4|11|and either [confer]
+47|4|13|afterwards or ransom
+47|4|16|until the war
+47|4|20|That [is the
+47|4|21|And if Allāh had
+47|4|30|And those who are
+47|10|11|Allāh destroyed
+47|10|14|and for the
+47|12|12|but those who
+47|15|5|wherein are rivers
+47|15|11|rivers of milk
+47|15|17|rivers of wine
+47|15|20|delicious to
+47|15|22|and rivers of
+47|15|26|in which they
+47|15|34|[Are its inhabitants]
+47|15|39|and are given
+47|16|16|Those are the
+47|18|7|But already
+47|18|10|Then how
+47|19|6|and ask forgiveness
+47|19|10|And Allāh knows
+47|20|6|But when a
+47|20|13|you see those
+47|20|18|looking at you
+47|20|20|with a look
+47|20|25|And more appropriate
+47|21|3|And when the
+47|24|3|or are there
+47|26|12|And Allāh knows
+47|30|5|but you will
+47|30|9|And Allāh knows
+47|32|7|and opposed the
+47|32|9|after guidance
+47|32|15|never will they
+47|32|19|and He will
+47|36|5|And if you
+47|38|7|but among you
+47|38|10|And whoever withholds
+47|38|16|and Allāh is
+47|38|20|And if you
+48|4|11|And to Allāh
+48|4|15|and ever is
+48|5|13|and ever is
+48|6|9|Upon them is
+48|6|12|and Allāh has
+48|6|19|and evil it
+48|7|4|And ever is
+48|9|5|and exalt Him
+48|10|6|The hand of
+48|10|10|So he who
+48|10|16|And he who
+48|11|10|They say with
+48|11|16|Say, "Then who
+48|11|31|Rather, ever
+48|12|10|and that was
+48|12|14|And you assumed
+48|14|4|He forgives
+48|14|10|And ever is
+48|15|9|They wish to
+48|15|14|Say, "Never
+48|15|17|Thus did Allāh
+48|15|22|So they will
+48|15|25|But [in fact]
+48|16|13|So if you
+48|16|19|but if you
+48|17|12|And whoever obeys
+48|17|22|but whoever
+48|18|9|and He knew
+48|18|13|so He sent
+48|18|16|and rewarded
+48|19|3|And ever is
+48|20|5|and has hastened
+48|20|8|and withheld
+48|20|12|that it may
+48|20|14|for the believers
+48|20|15|and [that] He
+48|21|8|And ever is
+48|23|7|And never will
+48|24|14|And ever is
+48|25|12|And if not
+48|25|26|[This was so]
+48|25|32|If they had
+48|26|9|But Allāh sent
+48|26|14|and upon the
+48|26|16|and imposed
+48|26|19|and they were
+48|26|23|And ever is
+48|27|6|You will surely
+48|27|13|with your heads
+48|27|18|He knew
+48|27|22|and has arranged
+48|28|11|And sufficient is
+48|29|3|and those with
+48|29|10|You see them
+48|29|13|seeking bounty
+48|29|18|Their sign
+48|29|24|That is their
+48|29|28|And their description
+48|29|36|and stand upon
+48|29|39|delighting the
+48|29|44|Allāh has promised
+49|1|9|but fear Allāh
+49|1|11|Indeed, Allāh is
+49|2|9|-|its "not" is in the part before
+49|2|13|like the loudness
+49|3|13|For them is
+49|5|9|But Allāh is
+49|6|7|investigate,
+49|6|8|lest you harm
+49|6|12|and become,
+49|7|5|If he were
+49|7|12|but Allāh has
+49|7|17|and has made it
+49|7|20|and has made hateful
+49|7|25|Those are the
+49|8|4|And Allāh is
+49|9|7|But if one
+49|9|20|And if it
+49|9|26|Indeed, Allāh loves
+49|10|6|And fear Allāh
+49|11|3|let not a
+49|11|8|perhaps they may be better than them; nor
+49|11|13|nor let women
+49|11|15|[other] women;
+49|11|17|perhaps they may be better than them. And
+49|11|22|And do not insult
+49|11|25|and do not call
+49|11|28|Wretched is
+49|11|33|And whoever does
+49|12|10|is sin.
+49|12|11|And do not
+49|12|13|-|its "not" is in the part before
+49|12|17|Would one of
+49|12|25|And fear Allāh
+49|12|27|indeed, Allāh is
+49|13|7|and made you peoples
+49|13|9|and tribes
+49|13|11|Indeed, the most
+49|13|16|Indeed, Allāh is
+49|14|3|Say, "You have
+49|14|6|but say [instead],
+49|14|14|And if you
+49|14|23|Indeed, Allāh is
+49|15|6|and then doubt
+49|15|9|but strive
+49|15|15|It is those
+49|16|12|and Allāh is
+49|17|4|Say, "Do not
+49|17|9|Rather, Allāh
+49|18|6|And Allāh is
+50|1|1|By the honored
+50|3|4|That is a
+50|4|6|and with Us
+50|11|2|and We have
+50|11|6|Thus is
+50|14|4|All denied
+50|15|3|But they are
+50|16|8|and We are
+50|19|4|that is what
+50|20|3|That is the
+50|34|2|This is the
+50|35|4|and with Us
+50|36|12|Is there any
+50|42|4|That is the
+50|44|5|that is a
+50|45|4|and you are
+50|45|8|But remind
+51|14|2|This is that
+51|16|4|Indeed, they were
+51|21|2|Then will you
+51|25|5|He answered,
+51|25|7|[you are] a
+51|28|3|They said,
+51|28|6|and gave him
+51|30|4|indeed, He is
+51|46|4|indeed, they
+51|50|3|Indeed, I am
+51|51|6|Indeed, I am
+51|53|2|Rather, they
+52|16|7|You are only
+52|20|4|and We will
+52|21|5|We will join
+52|21|8|and We will not
+52|21|10|of anything of
+52|21|14|Every person,
+52|28|5|Indeed, it is
+52|32|4|or are they
+52|33|3|Rather, they
+52|36|4|Rather, they
+52|37|4|Or are they
+52|38|5|Then let their
+52|42|3|But those who
+52|43|5|Exalted is
+52|48|5|And exalt
+53|23|4|you have named
+53|23|7|for which Allāh
+53|23|13|They follow not
+53|23|20|and there has
+53|26|5|whose intercession
+53|26|9|except [only]
+53|28|5|They follow not
+53|28|9|and indeed,
+53|30|4|Indeed, your Lord
+53|31|7|that He may
+53|32|7|Indeed, your Lord
+53|32|11|He was most
+53|32|24|So do not
+53|32|27|He is most
+53|52|4|Indeed, it was
+54|3|3|But for every
+54|5|2|but warning
+54|6|2|The Day the
+54|8|3|The disbelievers will
+54|15|3|so is there
+54|17|4|so is there
+54|22|4|so is there
+54|28|5|each [day of]
+54|32|4|so is there
+54|34|7|We saved them
+54|35|3|Thus do We
+54|40|4|so is there
+54|43|4|or have you
+54|51|3|so is there
+55|29|5|every day He
+55|33|12|You will not
+55|54|6|and the fruit
+56|57|2|so why do
+56|62|4|so will you
+56|70|4|so why are
+57|1|6|and He is
+57|2|4|He gives life
+57|2|6|and He is
+57|3|5|and He is
+57|4|12|He knows what
+57|4|27|and He is
+57|4|32|And Allāh,
+57|5|4|And to Allāh
+57|6|8|and He is
+57|7|8|For those who
+57|8|5|while the Messenger
+57|8|9|and He has
+57|9|12|And indeed,
+57|10|11|Not equal among
+57|10|20|Those are greater
+57|10|29|But to all
+57|10|33|And Allāh, of
+57|12|9|[it will be
+57|12|10|today are
+57|12|12|beneath which
+57|12|18|That is what
+57|13|10|It will be said,
+57|13|12|behind you
+57|13|15|And a wall
+57|13|20|its interior
+57|14|4|They will say,
+57|14|6|but you afflicted
+57|14|9|and awaited
+57|14|10|and doubted,
+57|14|17|And the Deceiver
+57|15|9|Your refuge
+57|15|11|It is most
+57|15|13|and wretched
+57|16|13|And let them
+57|16|15|like those who
+57|16|18|before,
+57|16|20|and a long
+57|16|25|and many of
+57|17|7|We have made
+57|18|7|it will be
+57|18|9|and they will
+57|19|7|and the martyrs,
+57|19|13|But those who
+57|20|7|and boasting
+57|20|8|to one another
+57|20|9|and competition
+57|20|13|like the example
+57|20|18|then it dries
+57|20|25|And in the
+57|20|33|And what is
+57|21|5|and a Garden
+57|21|6|whose width
+57|21|15|That is the
+57|21|21|and Allāh is
+57|22|9|except that it
+57|22|12|before We bring
+57|22|16|indeed that,
+57|23|9|And Allāh does
+57|24|5|And whoever turns
+57|25|11|And We sent
+57|25|16|and benefits
+57|25|18|and so that
+57|25|24|Indeed, Allāh is
+57|26|9|and among them
+57|26|11|but many of
+57|27|5|and followed [them]
+57|27|9|and gave him
+57|27|11|And We placed
+57|27|18|and monasticism,
+57|27|20|We did not
+57|27|23|except [that they
+57|27|27|But they did
+57|27|31|So We gave
+57|27|36|but many of
+57|28|5|and believe in
+57|28|7|He will [then]
+57|28|11|and make for
+57|28|16|and forgive you;
+57|28|18|and Allāh is
+57|29|11|and that [all]
+57|29|15|He gives it
+57|29|18|And Allāh is
+58|1|8|and directs her
+58|1|11|And Allāh hears
+58|1|14|indeed, Allāh is
+58|2|8|Their mothers are
+58|2|13|And indeed, they
+58|2|19|But indeed,
+58|3|4|and then [wish
+58|3|8|then [there must
+58|3|14|That is what
+58|3|17|and Allāh is
+58|4|10|and he who is
+58|4|16|That is for
+58|4|20|and those are
+58|4|23|And for the
+58|5|11|And We have
+58|5|15|And for the
+58|6|7|Allāh had enumerated
+58|6|10|and Allāh is,
+58|7|11|There are not
+58|7|19|nor are there
+58|7|24|and no less
+58|7|28|and no more
+58|7|30|except that He
+58|7|33|wherever they are.
+58|7|36|Then He will
+58|7|42|Indeed Allāh is,
+58|8|12|and converse among
+58|8|15|and disobedience to
+58|8|17|And when they
+58|8|25|and say among
+58|8|28|"Why does Allāh
+58|8|33|Sufficient for them
+58|8|35|which they will
+58|8|36|and wretched
+58|9|5|do not converse
+58|9|11|but converse
+58|9|14|And fear Allāh,
+58|10|13|And upon Allāh
+58|11|13|And when you
+58|11|26|And Allāh is
+58|12|11|That is better
+58|12|15|But if you
+58|13|7|Then when you
+58|13|20|And Allāh is
+58|15|5|Indeed, it was
+58|17|9|Those are the
+58|17|12|they will abide
+58|18|9|and think that
+58|18|13|Unquestionably, it
+58|19|6|Those are the
+58|19|9|Unquestionably, the
+58|21|5|Indeed, Allāh is
+58|22|12|even if they
+58|22|14|their fathers
+58|22|15|or their sons
+58|22|17|or their brothers
+58|22|21|Those - He
+58|22|26|and supported
+58|22|29|And We will
+58|22|37|Allāh is pleased
+58|22|42|those are the
+58|22|45|Unquestionably, the
+59|1|8|and He is
+59|2|12|You did not
+59|2|16|and they thought
+59|2|22|but [the decree
+59|2|28|and He cast
+59|2|32|[so] they destroyed
+59|2|37|So take warning,
+59|3|9|and for them
+59|4|5|And whoever
+59|6|6|you did not
+59|6|8|for it [in
+59|6|13|but Allāh gives
+59|6|20|and Allāh is
+59|7|8|it is for
+59|7|10|and for [his]
+59|7|12|and orphans
+59|7|14|and the [stranded]
+59|7|16|so that it
+59|7|20|among the rich
+59|7|23|And whatever
+59|7|31|And fear Allāh;
+59|7|33|indeed, Allāh is
+59|8|7|seeking bounty
+59|8|12|and supporting
+59|8|15|Those are the
+59|9|10|and find not
+59|9|15|of what they
+59|9|17|but give [them]
+59|9|24|And whoever is
+59|10|12|and put not
+59|10|17|toward those who
+59|10|19|Our Lord, indeed
+59|11|12|"If you are
+59|11|16|and we will
+59|11|21|and if you
+59|11|24|But Allāh
+59|13|7|That is because
+59|14|11|Their violence
+59|14|14|You think
+59|14|18|That is because
+59|15|5|they tasted
+59|16|6|But when he
+59|16|8|he says, "Indeed,
+59|16|12|Indeed, I fear
+59|17|7|And that is
+59|18|10|and fear Allāh.
+59|18|12|Indeed, Allāh is
+59|19|7|Those are the
+59|20|6|The companions of
+59|21|12|And these examples
+59|22|7|Knower of
+59|22|10|He is the
+59|23|15|Exalted is
+59|24|5|to Him belong
+59|24|8|Whatever is
+59|24|14|And He is
+60|1|8|extending to them
+60|1|11|while they have
+60|1|17|having driven
+60|1|20|[only] because
+60|1|24|If you have
+60|1|28|in My cause
+60|1|32|You confide
+60|1|41|And whoever does
+60|2|5|and extend against
+60|2|8|and their tongues
+60|2|10|and they wish
+60|3|5|the Day of
+60|3|7|He will judge
+60|3|9|And Allāh,
+60|4|9|when they said
+60|4|11|to their people,
+60|4|15|and from whatever
+60|4|20|We have denied
+60|4|22|and there has
+60|4|26|and hatred
+60|4|28|until you believe
+60|4|30|in Allāh alone"
+60|4|32|except for
+60|4|36|"I will surely
+60|4|37|for you, but
+60|4|38|but I have
+60|4|45|Our Lord,
+60|5|9|Indeed, it is
+60|6|12|And whoever turns
+60|7|10|And Allāh is
+60|7|12|and Allāh is
+60|8|17|Indeed, Allāh loves
+60|9|16|And whoever makes
+60|10|8|Allāh is most
+60|10|11|And if you
+60|10|18|they are not
+60|10|26|But give them
+60|10|29|And there is
+60|10|37|And hold not
+60|10|41|but ask for
+60|10|47|That is the
+60|10|50|He judges
+60|10|52|And Allāh is
+60|11|15|And fear Allāh,
+60|12|5|pledging to you
+60|12|12|nor will they steal,
+60|12|14|nor will they commit
+60|12|16|nor will they kill
+60|12|19|nor will they bring
+60|12|22|they have invented
+60|12|23|between their arms
+60|12|26|nor will they disobey
+60|12|30|then accept
+60|12|31|and ask
+60|12|34|Indeed, Allāh is
+61|1|8|and He is
+61|5|13|And when they
+61|5|18|And Allāh does
+61|6|11|confirming what
+61|6|12|what came before
+61|6|17|and bringing
+61|6|18|of a messenger
+61|6|19|to come after
+61|6|24|But when he
+61|7|11|And Allāh does
+61|11|9|That is best
+61|11|12|if you only
+61|12|14|That is the
+61|13|2|victory from
+61|13|7|and give
+61|14|16|The disciples said,
+61|14|21|And a faction
+61|14|28|So We
+62|2|7|reciting to
+62|2|10|and purifying
+62|2|11|and teaching
+62|2|14|although they
+62|3|5|And He is
+62|4|6|and Allāh is
+62|5|11|Wretched is
+62|5|18|And Allāh does
+62|6|4|if you claim
+62|6|14|if you should
+62|7|6|And Allāh is
+62|8|8|Then you will
+62|9|15|That is better
+62|9|18|if you only
+62|10|10|and remember
+62|10|13|that you may
+62|11|9|Say, "What
+62|11|18|and Allāh is
+63|1|8|And Allāh knows
+63|1|12|and Allāh testifies
+63|1|13|testifies that
+63|2|7|Indeed, it was
+63|4|4|and if they
+63|4|8|[They are] as
+63|4|11|they think
+63|4|15|They are the
+63|4|18|May Allāh
+63|4|20|how are
+63|6|12|Indeed, Allāh
+63|7|12|And to Allāh
+63|8|9|And to Allāh
+63|9|11|And whoever
+63|10|10|and he says,
+63|10|14|for a brief
+63|10|17|so I would
+63|10|18|and be of
+63|11|7|And Allāh is
+64|1|8|To Him belongs
+64|1|12|and He is
+64|2|7|And Allāh,
+64|3|7|and to Him
+64|4|10|And Allāh is
+64|6|11|And Allāh dispensed
+64|6|13|and Allāh is
+64|7|6|Say, "Yes,
+64|7|14|And that,
+64|8|6|And Allāh is
+64|9|4|that is the
+64|9|7|And whoever
+64|9|12|He will remove
+64|9|15|and admit him
+64|9|17|beneath which
+64|9|21|wherein they
+64|9|24|That is the
+64|10|9|and wretched
+64|11|7|And whoever
+64|11|12|And Allāh is
+64|12|4|but if you
+64|13|5|And upon Allāh
+64|14|10|But if you
+64|15|4|and Allāh has
+64|16|9|And whoever is
+64|17|9|And Allāh is
+65|1|9|and fear Allāh,
+65|1|12|Do not turn
+65|1|23|And those are
+65|1|26|And whoever
+65|1|33|You know not;
+65|2|8|And bring to
+65|2|9|two just men
+65|2|12|and establish
+65|2|15|That is instructed
+65|2|24|And whoever fears
+65|3|5|And whoever relies
+65|3|11|Indeed, Allāh
+65|3|15|Allāh has already
+65|4|14|And for those
+65|4|20|And whoever fears
+65|5|5|and whoever
+65|6|6|and do not
+65|6|10|And if they should
+65|6|19|And if they breastfeed
+65|6|24|and confer
+65|6|27|but if you
+65|7|5|and he whose
+65|7|13|Allāh does not
+65|7|20|Allāh will bring
+65|8|8|so We took
+65|8|11|and punished
+65|9|3|and the outcome
+65|10|5|so fear Allāh,
+65|10|11|Allāh has sent
+65|11|15|And whoever
+65|11|20|He will admit
+65|11|22|beneath which
+65|11|29|Allāh will have
+65|12|8|[His] command
+65|12|11|so you may
+65|12|18|and that Allāh
+66|1|11|And Allāh is
+66|2|6|And Allāh is
+66|2|8|and He is
+66|3|7|and when she
+66|3|18|And when he
+66|3|25|He said,
+66|4|7|But if you
+66|4|14|and Gabriel
+66|4|17|and the angels,
+66|5|9|submitting [to
+66|5|10|believing,
+66|5|11|devoutly obedient,
+66|5|13|worshipping,
+66|6|7|whose fuel
+66|6|10|over which are
+66|6|12|harsh and
+66|6|13|and severe;
+66|6|19|but do what
+66|7|6|You will only
+66|8|3|repent to
+66|8|8|Perhaps your Lord
+66|8|14|and admit you
+66|8|15|into gardens
+66|8|16|beneath which
+66|8|20|[on] the Day
+66|8|25|and those who
+66|8|28|Their light
+66|8|33|they will say,
+66|8|35|perfect for
+66|8|40|Indeed, You
+66|9|7|And their refuge
+66|9|9|and wretched
+66|10|9|They were under
+66|10|15|but betrayed
+66|10|16|so they [i.e.,
+66|10|22|and it was
+66|11|7|when she
+66|11|8|she said,
+66|11|16|and save me from Pharaoh
+66|11|20|and save me from the
+66|12|10|and she believed
+66|12|14|and was of
+67|1|4|and He is
+67|2|8|and He is
+67|3|5|You do not
+67|3|12|So return
+67|5|8|and have prepared
+67|6|5|and wretched
+67|8|4|Every time
+67|9|12|You are not
+67|11|2|so [it is]
+67|13|5|indeed, He is
+67|14|4|while He is
+67|15|12|and to Him
+67|17|9|Then you would
+67|18|5|and how
+67|19|7|None holds
+67|19|11|Indeed He is,
+67|20|10|The disbelievers
+67|21|7|But they have
+67|23|9|little are you
+67|29|7|And you will
+68|1|1|By the pen
+68|32|6|Indeed, we
+68|33|2|And the punishment
+68|33|5|if they only
+68|36|2|How do
+68|39|8|that indeed
+68|41|3|Then let them
+68|43|4|And they used
+68|44|5|We will progressively
+68|45|2|Indeed, My plan
+69|7|7|so you would
+69|17|3|And there will
+69|41|4|little do you
+69|42|3|little do you
+70|11|1|The criminal
+70|15|1|Indeed, it is
+70|39|1|Indeed, We
+70|44|4|That is the
+71|4|8|Indeed, the time
+71|4|15|if you only
+71|7|5|they put
+71|7|9|covered themselves
+71|7|11|persisted, and
+71|24|3|And, [my Lord],
+71|28|10|And do not
+72|2|5|And we will
+72|9|6|but whoever
+72|11|6|we were [of]
+72|13|6|And whoever
+72|14|5|And whoever
+72|17|2|And whoever
+72|23|5|And whoever
+73|4|3|and recite
+73|18|2|therefrom;
+73|18|3|ever is
+73|19|3|so whoever
+73|20|15|And Allāh determines
+73|20|19|He has known that you
+73|20|25|so recite what
+73|20|30|He has known that there
+73|20|43|and others fighting
+73|20|48|So recite what
+73|20|52|and establish
+73|20|60|And whatever
+73|20|72|And seek
+73|20|74|Indeed, Allāh is
+74|16|1|Indeed, he
+74|31|6|And We have not made their
+74|31|13|that those who
+74|31|17|and those who have
+74|31|21|and those who were
+74|31|26|-|other word order
+74|31|27|and that those
+74|31|32|-|other word order
+74|31|38|Thus does
+74|31|46|And none knows
+74|31|52|And it [i.e.,
+74|53|1|But they do
+74|54|1|Indeed, it
+74|56|6|He is worthy
+75|11|1|There is
+75|27|2|will cure
+76|13|4|They will not
+76|21|5|And they will
+76|21|9|and their Lord
+76|28|4|and when We
+76|29|3|so he who
+76|30|6|Indeed, Allāh
+76|31|5|but the wrongdoers
+77|38|3|We will have
+78|37|6|They possess
+78|38|5|they will not
+78|38|7|except for
+78|39|3|so he who
+78|40|4|on the Day
+78|40|10|and the disbeliever
+79|27|5|He [i.e.,
+80|11|1|Indeed, they
+82|19|6|and the command,
+83|14|2|the stain
+83|26|2|So for this
+84|15|1|Indeed, his
+85|9|5|And Allāh,
+85|10|8|will have the punishment of Hell,
+85|10|11|and they will
+85|11|11|That is the
+87|7|4|Indeed, He
+89|17|1|But you
+89|21|1|When the earth
+89|23|3|that Day, man
+96|15|1|If he
+96|19|1|Do not
+98|5|5|[being] sincere
+98|5|8|inclining to
+98|5|13|And that is
+98|6|12|Those are the
+98|8|3|will be gardens
+98|8|4|of perpetual residence
+98|8|9|wherein they
+98|8|12|Allāh being
+98|8|17|That is for
+104|4|1|He will
+110|3|4|Indeed, He

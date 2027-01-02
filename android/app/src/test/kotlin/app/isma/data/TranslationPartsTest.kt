@@ -30,7 +30,7 @@ class TranslationPartsTest {
     }
 
     private val lists = listOf(
-        PartsList("en", "english", notDoneYet = (3..114).toSet()),
+        PartsList("en", "english", notDoneYet = emptySet()),
         PartsList("id", "indonesian", notDoneYet = (1..114).toSet()),
     )
 

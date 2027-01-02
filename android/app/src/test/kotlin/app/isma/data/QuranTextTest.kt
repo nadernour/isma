@@ -280,9 +280,8 @@ class QuranTextTest {
         )
         // The number of the footnote stays the same as in the whole verse
         assertEquals(listOf(emptyList(), listOf("veil.")), meanings(2, 7).map { part -> part.footnotes.map { part.text.take(it.place).substringAfterLast(" ") } })
-        // Indonesian and the other surahs still have the whole verse
+        // Indonesian still has the whole verse
         assertEquals(1, meanings(2, 7, language = "id").distinct().size)
-        assertEquals(1, meanings(4, 12).distinct().size)
     }
 
     /** Through the whole surah, because a sheikh can join the last part of a verse to the next one. */
